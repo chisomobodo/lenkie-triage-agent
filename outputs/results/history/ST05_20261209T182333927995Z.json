@@ -1,0 +1,564 @@
+{
+ "pack_id": "ST05",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: accounts"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "ST05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£889,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 889,000 918,000",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "ST05/credit_report.pdf",
+     "page": 2,
+     "quote": "Tomasz Wren None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST05/credit_report.pdf",
+     "page": 2,
+     "quote": "Hilary Stanmore None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST05/credit_report.pdf",
+     "page": 2,
+     "quote": "Kofi Danvers None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST05/application_form.json",
+     "page": null,
+     "quote": "\"business_description\": \"Commercial printing and signage\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£22,967",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Oakfield Services INV9041 balance 25,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-28 CARD/DD - Bartlett Supplies balance 22,900.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Ainsley Parts balance 20,600.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "3.2% fall (£918,000 to £889,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 889,000 918,000",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 889,000 918,000",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "fail",
+   "value": "6 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-05-27 HMRC TIME TO PAY INSTALMENT",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-06-05 HMRC TIME TO PAY INSTALMENT",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-07-25 HMRC TIME TO PAY INSTALMENT",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "ST05/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £889,000 vs annualised bank inflows £808,000 (9.1% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [
+  "hmrc_overdue"
+ ],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£889,000",
+   "evidence": [
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 889,000 918,000",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£44,500",
+   "evidence": [
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 44,500 45,951",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£22,967",
+   "evidence": [
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Oakfield Services INV9041 balance 25,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-28 CARD/DD - Bartlett Supplies balance 22,900.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Ainsley Parts balance 20,600.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£40,000",
+   "evidence": [
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 16,000 17,600",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 24,000 26,400",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "ST05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "75",
+   "evidence": [
+    {
+     "document": "ST05/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 75 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "78, 77, 81",
+   "evidence": [
+    {
+     "document": "ST05/credit_report.pdf",
+     "page": 1,
+     "quote": "Tomasz Wren 78",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST05/credit_report.pdf",
+     "page": 1,
+     "quote": "Hilary Stanmore 77",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST05/credit_report.pdf",
+     "page": 1,
+     "quote": "Kofi Danvers 81",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Marlowe Print Services Ltd",
+ "company_number": "SY100005",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "ST05/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Marlowe Print Services Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£50,000",
+ "amount_requested_evidence": [
+  {
+   "document": "ST05/application_form.json",
+   "page": null,
+   "quote": "\"amount_requested\": 50000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is a five-year-old commercial printing and signage business with revenue of £889,000, profit before tax of £44,500, existing debt of £40,000 and an average bank balance of £22,967. All hard rules pass. The rules chose a standard review because there is no confirmed hard failure, contradiction or senior trigger. The one soft-rule failure is HMRC arrears evidence, with 6 items of explicit evidence. The analyst should look at those items first.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £40,000 is almost as large as profit before tax of £44,500. Repaying it from profit would take most of a year's profit, which leaves little room for new borrowing.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 44,500 45,951",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 16,000 17,600",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 24,000 26,400",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "The average bank balance of £22,967 is small next to existing debt of £40,000. The balance would not clear the debt on its own.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Oakfield Services INV9041 balance 25,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-28 CARD/DD - Bartlett Supplies balance 22,900.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST05/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Ainsley Parts balance 20,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 16,000 17,600",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 24,000 26,400",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "Accounts revenue of £889,000 is higher than annualised bank inflows of £808,000. The cross-check passes, but the analyst may want to know where the gap comes from, for example money received outside the account.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 889,000 918,000",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 1,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:33+00:00",
+  "input_hashes": {
+   "accounts.pdf": "8d8036af54f1f247",
+   "application_form.json": "a6aee7dcf9fd2189",
+   "bank_statements.csv": "2cee922223f89a1d",
+   "companies_house_record.pdf": "b528fffb4ca5f593",
+   "credit_report.pdf": "94786a9247a3d85a"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 3107,
+    "output_tokens": 648,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 6515,
+    "output_tokens": 643,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5210,
+    "output_tokens": 681,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2149,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1880,
+    "output_tokens": 430,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "ST05_sector_1",
+   "ST05_sector_2",
+   "ST05_review_1"
+  ]
+ }
+}

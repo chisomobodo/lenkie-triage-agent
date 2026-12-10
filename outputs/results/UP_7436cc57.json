@@ -1,0 +1,460 @@
+{
+ "pack_id": "UP_7436cc57",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Request more info",
+ "routed_to": "Applicant or broker (document request drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "registered-in or legal form missing"
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "incorporation or application date missing"
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£276,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": 2,
+     "quote": "Turnover 276,000 262,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "no current directors listed or no application date"
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "company status missing"
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_7436cc57/application_form.json",
+     "page": null,
+     "quote": "\"business_description\": \"Sheet-metal fabrication and powder coating\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£9,267",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Oakfield Services INV1942 balance 9,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-28 FASTER PAYMENT IN - Greenway Stores INV2577 balance 8,100.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Bartlett Supplies balance 10,300.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 5.3% (£262,000 to £276,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": 2,
+     "quote": "Turnover 276,000 262,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": 2,
+     "quote": "Turnover 276,000 262,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £276,000 vs annualised bank inflows £271,000 (1.8% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "UK limited company: Not assessed. Needed: Companies House record (not received). Reason: registered-in or legal form missing.",
+  "Trading at least 12 months: Not assessed. Needed: Companies House record (not received), application form (received). Reason: incorporation or application date missing.",
+  "Director bankruptcy or disqualification: Not assessed. Needed: credit report (received), Companies House record (not received). Reason: no current directors listed or no application date.",
+  "Company status: Not assessed. Needed: Companies House record (not received). Reason: company status missing."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£276,000",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": 2,
+     "quote": "Turnover 276,000 262,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£21,000",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 21,000 19,934",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£9,267",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Oakfield Services INV1942 balance 9,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-28 FASTER PAYMENT IN - Greenway Stores INV2577 balance 8,100.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Bartlett Supplies balance 10,300.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£12,500",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 5,000 5,500",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "company_credit_score",
+   "value": "74",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/accounts.pdf",
+     "page": 1,
+     "quote": "Company credit score: 74 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "68, 69, 66",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/accounts.pdf",
+     "page": 1,
+     "quote": "Leif Corrigan 68",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_7436cc57/accounts.pdf",
+     "page": 1,
+     "quote": "Mabel Strand 69",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_7436cc57/accounts.pdf",
+     "page": 1,
+     "quote": "Ossian Fairweather 66",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "text": "The company does sheet-metal fabrication and powder coating, with revenue of £276,000, profit before tax of £21,000, average bank balance of £9,267 and existing debt of £12,500. The rules request more information because four checks could not be assessed: UK limited company, trading at least 12 months, director bankruptcy or disqualification, and company status. All need the Companies House record, which has not been received. The analyst should look first at that document request.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Average bank balance of £9,267 is lower than existing debt of £12,500, so the typical cash held would not cover the current borrowing if it fell due. The rules only test that the balance is above £0.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Oakfield Services INV1942 balance 9,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-28 FASTER PAYMENT IN - Greenway Stores INV2577 balance 8,100.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Bartlett Supplies balance 10,300.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 5,000 5,500",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Oakfield Services INV1942 balance 9,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-28 FASTER PAYMENT IN - Greenway Stores INV2577 balance 8,100.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_7436cc57/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Bartlett Supplies balance 10,300.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "Company age is not available, yet accounts show prior-year revenue of £262,000 and a period ended 2026-03-31. The trading history is not confirmed until the Companies House record arrives, so the age of the business remains unverified.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": 2,
+     "quote": "Turnover 276,000 262,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": 2,
+     "quote": "Turnover 276,000 262,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_7436cc57/credit_report.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [
+   "Please provide the Companies House record."
+  ],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "Please provide the Companies House record.",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "mode": "live",
+  "run_time": "2026-11-27T17:33:52+00:00",
+  "input_hashes": {
+   "accounts.pdf": "1c0d5fe2fd5fb9a1",
+   "application_form.json": "4f1eb1a24582b0dc",
+   "bank_statements.csv": "d693865db1341983",
+   "credit_report.pdf": "a0073d4a7d937035"
+  },
+  "notes": [
+   "accounts.pdf: file name says accounts but content says credit_report",
+   "credit_report.pdf: file name says credit_report but content says accounts"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 7180,
+    "output_tokens": 614,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5214,
+    "output_tokens": 644,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ]
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2863,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 2087,
+    "output_tokens": 836,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

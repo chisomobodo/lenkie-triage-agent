@@ -1,0 +1,509 @@
+{
+ "pack_id": "UP_037e7f41",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Request more info",
+ "routed_to": "Applicant or broker (document request drafted)",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: bank statements"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "registered-in or legal form missing"
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "incorporation or application date missing"
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£150,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": "credit report CCJ section not usable"
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "no current directors listed or no application date"
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "company status missing"
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "sector unclear or not yet checked; refer with a flag, never decline"
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£5,933",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Ainsley Parts balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_037e7f41/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-28 CARD/DD - Stratton Materials balance 5,700.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_037e7f41/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Parkside Hotels INV9753 balance 5,800.00",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 1.4% (£148,000 to £150,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "accounts period end or application date missing"
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: revenue, dates or at least 3 months of bank data missing"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "UK limited company: Not assessed. Needed: Companies House record (not received). Reason: registered-in or legal form missing.",
+  "Trading at least 12 months: Not assessed. Needed: Companies House record (not received), application form (not received). Reason: incorporation or application date missing.",
+  "County court judgments: Not assessed. Needed: credit report (received). Reason: credit report CCJ section not usable.",
+  "Director bankruptcy or disqualification: Not assessed. Needed: credit report (received), Companies House record (not received). Reason: no current directors listed or no application date.",
+  "Company status: Not assessed. Needed: Companies House record (not received). Reason: company status missing.",
+  "Excluded sector: Not assessed. Needed: application form (not received). Reason: sector unclear or not yet checked; refer with a flag, never decline.",
+  "Age of accounts: Not assessed. Needed: accounts (received), application form (not received). Reason: accounts period end or application date missing.",
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (received), bank statements (received). Reason: skipped: revenue, dates or at least 3 months of bank data missing.",
+  "Amount requested: Not assessed. Needed: application form (not received). Reason: no amount found."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£11,000",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 11,000 10,853",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£5,933",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Ainsley Parts balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_037e7f41/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-28 CARD/DD - Stratton Materials balance 5,700.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_037e7f41/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Parkside Hotels INV9753 balance 5,800.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£18,000",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 7,200 7,920",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 10,800 11,880",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "company_credit_score",
+   "value": "71",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 71 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "57, 84, 53",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/credit_report.pdf",
+     "page": 1,
+     "quote": "Bea Lindqvist 57",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/credit_report.pdf",
+     "page": 1,
+     "quote": "Rafi Calloway 84",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/credit_report.pdf",
+     "page": 1,
+     "quote": "Nora Ashdown 53",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Quillon Retail Ltd",
+ "company_number": "SY100004",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_037e7f41/credit_report.pdf",
+   "page": null,
+   "quote": null,
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The rules request more information. The business's activity is not stated. Revenue is £150,000, profit before tax £11,000, average bank balance £5,933 and existing debt £18,000. Company credit score is 71; director scores are 57, 84 and 53. The application form and Companies House record have not been received. Legal form, trading history, status, sector, directors and the amount requested could not be assessed. The CCJ check also failed because the credit report section was unusable. Start with the requested documents and that CCJ section.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "System note: the business description was unclear for the excluded-sector check; an analyst should judge it",
+   "source": "system",
+   "evidence": []
+  },
+  {
+   "text": "Existing debt of £18,000 is larger than profit before tax of £11,000, so reported profit is smaller than current borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 11,000 10,853",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 7,200 7,920",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 10,800 11,880",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Existing debt of £18,000 is larger than the average bank balance of £5,933, so cash held is smaller than current borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Ainsley Parts balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_037e7f41/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-28 CARD/DD - Stratton Materials balance 5,700.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_037e7f41/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Parkside Hotels INV9753 balance 5,800.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 7,200 7,920",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 10,800 11,880",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Revenue of £150,000 sits exactly on the £150,000 minimum. The prior-year figure of £148,000 was below that level, so the revenue pass has no headroom.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Director credit scores (57, 84, 53) are widely spread and two are below the company score of 71. The credit profile is mixed.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_037e7f41/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 71 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/credit_report.pdf",
+     "page": 1,
+     "quote": "Bea Lindqvist 57",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/credit_report.pdf",
+     "page": 1,
+     "quote": "Rafi Calloway 84",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_037e7f41/credit_report.pdf",
+     "page": 1,
+     "quote": "Nora Ashdown 53",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [
+   "Please provide the application form.",
+   "Please provide the Companies House record."
+  ],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "Please provide the application form.; Please provide the Companies House record.",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "mode": "live",
+  "run_time": "2026-11-27T19:23:55+00:00",
+  "input_hashes": {
+   "accounts.pdf": "a81bd1c6da439439",
+   "bank_statements.pdf": "f9f6d8bef5375add",
+   "credit_report.pdf": "06f8c129d094af57"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "accounts": {
+    "input_tokens": 7167,
+    "output_tokens": 614,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 10368,
+    "output_tokens": 9638,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5206,
+    "output_tokens": 679,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reason": "no business description"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 3675,
+   "source": "live",
+   "usage": {
+    "input_tokens": 2349,
+    "output_tokens": 1003,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

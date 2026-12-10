@@ -1,0 +1,558 @@
+{
+ "pack_id": "UP_ebe6d9d8",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "bank line tagging was uncertain (model and keyword tags disagreed, or lines could not be tagged)"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "89",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2019-06-02\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£1,400,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Non-specialised wholesale of food, beverages and tobacco\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£60,726",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS BRIGHTSTONE TRADING balance 48,293.18",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-28 CARD PAYMENT AMAZON BUSINESS balance 65,905.40",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-28 BACS SALARIES balance 67,979.12",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "fail",
+   "value": "22.7% fall (£1,810,000 to £1,400,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-04-30",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £1,400,000 vs annualised bank inflows £1,576,322 (12.6% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [
+  "revenue_fall"
+ ],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£1,400,000",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£60,726",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS BRIGHTSTONE TRADING balance 48,293.18",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-28 CARD PAYMENT AMAZON BUSINESS balance 65,905.40",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-28 BACS SALARIES balance 67,979.12",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "7 years 5 months (89 months)",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2019-06-02\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "58",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 58",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "669, 817",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 669",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 817",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Northgate Fresh Foods Ltd",
+ "company_number": "TS415838",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_ebe6d9d8/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Northgate Fresh Foods Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£75,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_ebe6d9d8/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 75000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is a non-specialised wholesaler of food, beverages and tobacco, trading for 89 months. Revenue is £1,400,000 and average bank balance is £60,726. All hard rules pass, but the revenue fall soft rule fails: 22.7%, from £1,810,000 to £1,400,000. That flag sends the case to standard review by a credit analyst. Start with the cause of the revenue fall, then the missing profit before tax and existing debt figures.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Profit before tax and existing debt are both unavailable, so the analyst cannot compare profit with borrowings or judge how the revenue fall of £1,810,000 to £1,400,000 has affected profitability.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The company credit score of 58 sits alongside much stronger director credit scores of 669 and 817. The gap between company and director profiles is not explained by the rules and may merit a look at the company's own credit file.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 58",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 669",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 817",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "Average bank balance of £60,726 is modest set against revenue of £1,400,000, so the cash cushion available after the revenue decline is worth checking.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_ebe6d9d8/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS BRIGHTSTONE TRADING balance 48,293.18",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-28 CARD PAYMENT AMAZON BUSINESS balance 65,905.40",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-28 BACS SALARIES balance 67,979.12",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_ebe6d9d8/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,400,000 1,810,000",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 1,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T18:51:53+00:00",
+  "input_hashes": {
+   "accounts.pdf": "43c3c424c6ba3c6e",
+   "application.json": "16c748b5cc368ee6",
+   "bank_statement.csv": "90426da10d82a729",
+   "companies_house.json": "bc959bfd7d98eea5",
+   "credit_report.json": "4fc599f5607cdb3d"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3713,
+    "output_tokens": 557,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "live",
+    "live"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2246,
+   "source": "live",
+   "usage": {
+    "input_tokens": 1911,
+    "output_tokens": 1020,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

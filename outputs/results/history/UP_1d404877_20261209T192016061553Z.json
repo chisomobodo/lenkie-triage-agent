@@ -1,0 +1,520 @@
+{
+ "pack_id": "UP_1d404877",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "bank line tagging was uncertain (model and keyword tags disagreed, or lines could not be tagged)"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_1d404877/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1d404877/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "120",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_1d404877/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2016-11-30\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£1,100,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,100,000 1,240,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_1d404877/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1d404877/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_1d404877/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_1d404877/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Floor and wall covering\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£45,632",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_1d404877/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-28 BACS SALARIES balance 34,380.20",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1d404877/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-30 FPS CREDIT PARKWAY HOTELS INV2108 balance 57,039.55",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1d404877/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-30 FPS KINGFIELD SUPPLIES balance 45,476.74",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "11.3% fall (£1,240,000 to £1,100,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,100,000 1,240,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,100,000 1,240,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £1,100,000 vs annualised bank inflows £1,204,856 (9.5% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£1,100,000",
+   "evidence": [
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,100,000 1,240,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£45,632",
+   "evidence": [
+    {
+     "document": "UP_1d404877/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-28 BACS SALARIES balance 34,380.20",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1d404877/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-30 FPS CREDIT PARKWAY HOTELS INV2108 balance 57,039.55",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1d404877/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-30 FPS KINGFIELD SUPPLIES balance 45,476.74",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "10 years 0 months (120 months)",
+   "evidence": [
+    {
+     "document": "UP_1d404877/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2016-11-30\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "15",
+   "evidence": [
+    {
+     "document": "UP_1d404877/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 15",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "796, 774",
+   "evidence": [
+    {
+     "document": "UP_1d404877/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 796",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1d404877/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 774",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Ashford Interiors Ltd",
+ "company_number": "TS479190",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_1d404877/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Ashford Interiors Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£80,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_1d404877/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 80000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is a floor and wall covering business, trading for 10 years, with revenue of £1,100,000 and an average bank balance of £45,632. All hard and soft rules and both cross-checks pass, and no contradiction or senior trigger was found, so the rules give a standard review by a credit analyst. Start with the company credit score of 15, which sits against director scores of 796 and 774. Then note that profit before tax and existing debt are not available.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "The company credit score of 15 is far apart from the director credit scores of 796 and 774. The rules do not test this gap, so the analyst may want to understand what drives the company score.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_1d404877/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 15",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1d404877/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 796",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1d404877/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 774",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "Profit before tax and existing debt are both not available. Affordability against revenue of £1,100,000 and any existing borrowings cannot be judged from these facts.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,100,000 1,240,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Revenue fell from £1,240,000 to £1,100,000. This passes the revenue fall rule, but the direction of travel may be worth understanding alongside the bank inflows of £1,204,856.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,100,000 1,240,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1d404877/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,100,000 1,240,000",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T19:20:16+00:00",
+  "input_hashes": {
+   "accounts.pdf": "820687f078dfe707",
+   "application.json": "35c39fdad51daf33",
+   "bank_statement.csv": "04bc45c821e05a5a",
+   "companies_house.json": "0211b5b3b6bee79e",
+   "credit_report.json": "48de3ee91a4c6de6"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3708,
+    "output_tokens": 674,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2215,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1898,
+    "output_tokens": 837,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

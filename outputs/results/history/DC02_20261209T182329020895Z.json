@@ -1,0 +1,461 @@
+{
+ "pack_id": "DC02",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "fail",
+   "value": "8",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "DC02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 March 2026",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£160,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "DC02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 160,000 n/a",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "DC02/credit_report.pdf",
+     "page": 2,
+     "quote": "Priya Venn None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC02/credit_report.pdf",
+     "page": 2,
+     "quote": "Dominic Hart None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC02/credit_report.pdf",
+     "page": 2,
+     "quote": "Alma Rushworth None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC02/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Mobile coffee vans",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£10,300",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "DC02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Tarrant & Sons INV1400 balance 10,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "DC02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-28 CARD/DD - Ainsley Parts balance 10,100.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "DC02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Ridgeway Foods INV5861 balance 10,200.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "two years of revenue not available"
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-09-30",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "DC02/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: accounts period is shorter than 12 months"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "Revenue fall: Not assessed. Needed: accounts (received). Reason: two years of revenue not available.",
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (received), bank statements (received). Reason: skipped: accounts period is shorter than 12 months."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£160,000",
+   "evidence": [
+    {
+     "document": "DC02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 160,000 n/a",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£9,000",
+   "evidence": [
+    {
+     "document": "DC02/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 9,000 n/a",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£10,300",
+   "evidence": [
+    {
+     "document": "DC02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Tarrant & Sons INV1400 balance 10,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "DC02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-28 CARD/DD - Ainsley Parts balance 10,100.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "DC02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Ridgeway Foods INV5861 balance 10,200.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£4,000",
+   "evidence": [
+    {
+     "document": "DC02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 1,600 n/a",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 2,400 n/a",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "0 years 8 months (8 months)",
+   "evidence": [
+    {
+     "document": "DC02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 March 2026",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "69",
+   "evidence": [
+    {
+     "document": "DC02/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 69 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "87, 58, 68",
+   "evidence": [
+    {
+     "document": "DC02/credit_report.pdf",
+     "page": 1,
+     "quote": "Priya Venn 87",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC02/credit_report.pdf",
+     "page": 1,
+     "quote": "Dominic Hart 58",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC02/credit_report.pdf",
+     "page": 1,
+     "quote": "Alma Rushworth 68",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Fernlea Start-Up Ltd",
+ "company_number": "SY100026",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "DC02/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Fernlea Start-Up Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£25,000",
+ "amount_requested_evidence": [
+  {
+   "document": "DC02/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 25,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company runs mobile coffee vans, with revenue of £160,000, profit before tax of £9,000, average bank balance of £10,300 and existing debt of £4,000. The rules flag the application for decline because it has traded 8 months against the 12 required. The revenue fall and accounts-versus-bank checks could not be assessed. The analyst should first confirm what period the £160,000 revenue covers, given the company is only 8 months old.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: the company has traded for 8 months, below the 12-month minimum (DC02/companies_house_record.pdf, page 1)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: Trading at least 12 months",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:29+00:00",
+  "input_hashes": {
+   "accounts.pdf": "eecf67f81957f0e8",
+   "application_form.pdf": "d8676ff502274a82",
+   "bank_statements.csv": "522dee74907ee441",
+   "companies_house_record.pdf": "d924f7a53b58a4b3",
+   "credit_report.pdf": "87d41eab9641da33"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2733,
+    "output_tokens": 349,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3104,
+    "output_tokens": 642,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7256,
+    "output_tokens": 626,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5204,
+    "output_tokens": 666,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2420,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1968,
+    "output_tokens": 1200,
+    "stop_reason": "max_tokens"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "DC02_sector_1",
+   "DC02_sector_2",
+   "DC02_review_1"
+  ]
+ }
+}

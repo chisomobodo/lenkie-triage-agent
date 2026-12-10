@@ -1,0 +1,575 @@
+{
+ "pack_id": "DC11",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: credit report",
+  "a CCJ of £5,500 is within 10% of the £5,000 limit"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "DC11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£878,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "DC11/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 878,000 924,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "fail",
+   "value": "£5,500",
+   "threshold": "£5,000",
+   "evidence": [
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 2,
+     "quote": "Tomasz Wren GBP 5,500 Unsatisfied 16 Aug 2026 26 Aug 2026",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": "unsatisfied against Tomasz Wren"
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 2,
+     "quote": "Tomasz Wren None recorded",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 2,
+     "quote": "Hilary Stanmore None recorded",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 2,
+     "quote": "Kofi Danvers None recorded",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC11/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Drainage and water services",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£37,267",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "DC11/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-28 FASTER PAYMENT IN - Lowfield Garage INV5936 balance 38,100.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 FASTER PAYMENT IN - Tarrant & Sons INV8076 balance 39,200.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Fairhaven Packaging balance 34,500.00",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "5.0% fall (£924,000 to £878,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "DC11/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 878,000 924,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 878,000 924,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "DC11/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £878,000 vs annualised bank inflows £851,000 (3.1% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£878,000",
+   "evidence": [
+    {
+     "document": "DC11/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 878,000 924,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£73,500",
+   "evidence": [
+    {
+     "document": "DC11/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 73,500 77,350",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£37,267",
+   "evidence": [
+    {
+     "document": "DC11/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-28 FASTER PAYMENT IN - Lowfield Garage INV5936 balance 38,100.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 FASTER PAYMENT IN - Tarrant & Sons INV8076 balance 39,200.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Fairhaven Packaging balance 34,500.00",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£43,000",
+   "evidence": [
+    {
+     "document": "DC11/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 17,200 18,920",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 25,800 28,380",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "DC11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "58",
+   "evidence": [
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 58 / 100",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "53, 81, 77",
+   "evidence": [
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 1,
+     "quote": "Tomasz Wren 53",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 1,
+     "quote": "Hilary Stanmore 81",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 1,
+     "quote": "Kofi Danvers 77",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  }
+ ],
+ "company_name": "Skelder Water Services Ltd",
+ "company_number": "SY100035",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "DC11/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Skelder Water Services Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£55,000",
+ "amount_requested_evidence": [
+  {
+   "document": "DC11/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 55,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "the company is a private limited company providing drainage and water services, trading for 5 years 0 months. Revenue is £878,000, profit before tax is £73,500 and existing debt is £43,000. The rules flag the application for decline because of an unsatisfied county court judgment of £5,500 against a director, above the £5,000 threshold. The analyst should look first at that judgment and at the director credit score of 53.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Director credit scores are far apart: 53, 81 and 77. One director's score is well below the other two, so the analyst may want to see how the lower score affects the overall picture beyond the judgment.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 1,
+     "quote": "Tomasz Wren 53",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 1,
+     "quote": "Hilary Stanmore 81",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC11/credit_report.pdf",
+     "page": 1,
+     "quote": "Kofi Danvers 77",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "Average bank balance of £37,267 is lower than existing debt of £43,000, so the typical balance would not cover current borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "DC11/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-28 FASTER PAYMENT IN - Lowfield Garage INV5936 balance 38,100.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 FASTER PAYMENT IN - Tarrant & Sons INV8076 balance 39,200.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Fairhaven Packaging balance 34,500.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 17,200 18,920",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC11/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 25,800 28,380",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: unsatisfied CCJs totalling £5,500 in the last 12 months exceed the £5,000 limit (DC11/credit_report.pdf, page 2)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: County court judgments",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T18:26:24+00:00",
+  "input_hashes": {
+   "accounts.pdf": "cd995bae77c15f56",
+   "application_form.pdf": "13204c2f46d5f558",
+   "bank_statements.pdf": "5a96681371a90613",
+   "companies_house_record.pdf": "3e6314d376b09ee3",
+   "credit_report.pdf": "a52d3878389dbc83"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2734,
+    "output_tokens": 342,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3106,
+    "output_tokens": 646,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7176,
+    "output_tokens": 600,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 15657,
+    "output_tokens": 6719,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 4847,
+    "output_tokens": 681,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {
+   "ccj": {
+    "verdict": "agree",
+    "why": "",
+    "calls": [
+     "DC11_second_ccj_p2"
+    ],
+    "source": [
+     "saved"
+    ],
+    "first": [
+     [
+      "5500.0",
+      "unsatisfied",
+      "2026-08-16",
+      "tomaszwren"
+     ]
+    ],
+    "reread": [
+     [
+      "5500.0",
+      "unsatisfied",
+      "2026-08-16",
+      "tomaszwren"
+     ]
+    ]
+   }
+  },
+  "review": {
+   "input_chars": 2188,
+   "source": "live",
+   "usage": {
+    "input_tokens": 1900,
+    "output_tokens": 1024,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "DC11_sector_1",
+   "DC11_sector_2",
+   "DC11_second_ccj_p2"
+  ]
+ }
+}

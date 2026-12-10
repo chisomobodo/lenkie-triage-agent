@@ -1,0 +1,523 @@
+{
+ "pack_id": "ST01",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "ST01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£558,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 558,000 535,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 2,
+     "quote": "Imran Okafor-Bell None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 2,
+     "quote": "Tessa Marlowe None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 2,
+     "quote": "Gareth Quill None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST01/application_form.json",
+     "page": null,
+     "quote": "\"business_description\": \"Independent restaurant and catering serving local customers\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£16,867",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "ST01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-30 FASTER PAYMENT IN - Oakfield Services INV2322 balance 21,100.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-29 CARD/DD - Stratton Materials balance 14,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-30 PAYROLL - STAFF WAGES balance 15,100.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 4.3% (£535,000 to £558,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 558,000 535,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 558,000 535,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "ST01/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £558,000 vs annualised bank inflows £564,000 (1.1% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£558,000",
+   "evidence": [
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 558,000 535,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£50,000",
+   "evidence": [
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 50,000 47,939",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£16,867",
+   "evidence": [
+    {
+     "document": "ST01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-30 FASTER PAYMENT IN - Oakfield Services INV2322 balance 21,100.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-29 CARD/DD - Stratton Materials balance 14,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-30 PAYROLL - STAFF WAGES balance 15,100.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£49,500",
+   "evidence": [
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 19,800 21,780",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 29,700 32,670",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "ST01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "73",
+   "evidence": [
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 73 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "59, 69, 74",
+   "evidence": [
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 1,
+     "quote": "Imran Okafor-Bell 59",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 1,
+     "quote": "Tessa Marlowe 69",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 1,
+     "quote": "Gareth Quill 74",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Harbour Lane Kitchens Ltd",
+ "company_number": "SY100001",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "ST01/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Harbour Lane Kitchens Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£40,000",
+ "amount_requested_evidence": [
+  {
+   "document": "ST01/application_form.json",
+   "page": null,
+   "quote": "\"amount_requested\": 40000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "An independent restaurant and catering business serving local customers, trading for 60 months. Revenue is £558,000, profit before tax £50,000, average bank balance £16,867 and existing debt £49,500. The rules refer it for standard review to a credit analyst because every hard rule, soft rule and cross-check passed, with no failure, contradiction or senior trigger. The analyst should first look at existing debt against profit before tax, then the director credit scores.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £49,500 is almost the same size as profit before tax of £50,000, so repayment of current borrowings could take up most of a year's profit. The rules do not test debt against profit.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 50,000 47,939",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 19,800 21,780",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 29,700 32,670",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Director credit scores range from 59 to 74. The lowest, 59, sits well below the company credit score of 73, so one director's personal credit profile is weaker than the company's.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 73 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 1,
+     "quote": "Imran Okafor-Bell 59",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 1,
+     "quote": "Tessa Marlowe 69",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST01/credit_report.pdf",
+     "page": 1,
+     "quote": "Gareth Quill 74",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:33+00:00",
+  "input_hashes": {
+   "accounts.pdf": "41728540a48bc116",
+   "application_form.json": "c8d5725ed4966774",
+   "bank_statements.csv": "81c2dc2dfc9c6776",
+   "companies_house_record.pdf": "d5cb3d7c5af8a3a1",
+   "credit_report.pdf": "82b408dad8956710"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 3112,
+    "output_tokens": 658,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7210,
+    "output_tokens": 627,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5220,
+    "output_tokens": 656,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2192,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1892,
+    "output_tokens": 735,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "ST01_sector_1",
+   "ST01_sector_2",
+   "ST01_review_1"
+  ]
+ }
+}

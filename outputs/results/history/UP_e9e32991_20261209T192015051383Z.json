@@ -1,0 +1,517 @@
+{
+ "pack_id": "UP_e9e32991",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_e9e32991/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "fail",
+   "value": "7",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2026-04-22\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "unknown",
+   "value": "£96,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 96,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": "accounts cover less than 12 months; annual revenue not determinable"
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_e9e32991/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_e9e32991/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Retail sale of flowers, plants, seeds and fertilisers\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£12,286",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD PAYMENT AMAZON BUSINESS balance 10,724.12",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-30 CARD SETTLEMENT WORLDPAY balance 14,521.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-29 FPS CROWN LOGISTICS balance 11,612.34",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "two years of revenue not available"
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-10-31",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: accounts period is shorter than 12 months"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "Annual revenue minimum: Not assessed. Needed: accounts (received), bank statements (received). Reason: accounts cover less than 12 months; annual revenue not determinable.",
+  "Revenue fall: Not assessed. Needed: accounts (received). Reason: two years of revenue not available.",
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (received), bank statements (received). Reason: skipped: accounts period is shorter than 12 months."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£96,000",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 96,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£12,286",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD PAYMENT AMAZON BUSINESS balance 10,724.12",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-30 CARD SETTLEMENT WORLDPAY balance 14,521.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-29 FPS CROWN LOGISTICS balance 11,612.34",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "0 years 7 months (7 months)",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2026-04-22\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "40",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 40",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "685",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 685",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Bloom & Gather Studio Ltd",
+ "company_number": "TS455433",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_e9e32991/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Bloom & Gather Studio Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£20,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_e9e32991/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 20000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "the company retails flowers, plants, seeds and fertilisers and has traded for 7 months. Revenue is £96,000, average bank balance £12,286, company credit score 40 and director credit score 685. The rules flag the application for decline because trading is 7 months against the 12 required. Annual revenue, revenue fall and the accounts-versus-bank comparison could not be assessed because the accounts cover under 12 months. The analyst should first look at the short accounts period and the company credit score of 40.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "The company credit score of 40 sits far apart from the director credit score of 685. The two signals point in very different directions, and the rules do not explain the gap.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 40",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 685",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "Profit before tax and existing debt are both unavailable, so the analyst cannot compare borrowings or profit with the £96,000 revenue.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 96,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The £96,000 revenue is already below the £150,000 annual minimum, even though it covers only 7 months and the rule is unassessed. The accounts-versus-bank cross-check was also skipped, so the revenue figure is not verified against the £12,286 average bank balance.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 96,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_e9e32991/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD PAYMENT AMAZON BUSINESS balance 10,724.12",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-30 CARD SETTLEMENT WORLDPAY balance 14,521.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-29 FPS CROWN LOGISTICS balance 11,612.34",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2026-04-22\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_e9e32991/management_accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 96,000",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: the company has traded for 7 months, below the 12-month minimum (UP_e9e32991/companies_house.json, page unknown)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: Trading at least 12 months",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T19:20:15+00:00",
+  "input_hashes": {
+   "application.json": "a90194e4269664f7",
+   "bank_statement.csv": "48ada57b680d9b31",
+   "companies_house.json": "805173ac9dfb1e6e",
+   "credit_report.json": "42343d916075aa93",
+   "management_accounts.pdf": "b77cfef0926bef81"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3673,
+    "output_tokens": 725,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2780,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 2082,
+    "output_tokens": 1111,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

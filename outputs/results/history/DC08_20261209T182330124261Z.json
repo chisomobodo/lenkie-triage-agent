@@ -1,0 +1,471 @@
+{
+ "pack_id": "DC08",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "DC08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£775,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "DC08/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 775,000 758,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "DC08/credit_report.pdf",
+     "page": 2,
+     "quote": "Priya Venn None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC08/credit_report.pdf",
+     "page": 2,
+     "quote": "Dominic Hart None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC08/credit_report.pdf",
+     "page": 2,
+     "quote": "Alma Rushworth None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "fail",
+   "value": "gambling",
+   "threshold": "not in an excluded sector",
+   "evidence": [
+    {
+     "document": "DC08/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Online sports betting and casino platform",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£23,567",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "DC08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-30 DD - COMMERCIAL RENT balance 21,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "DC08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD/DD - Ainsley Parts balance 30,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "DC08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-28 FASTER PAYMENT IN - Summit Office Supplies INV5287 balance 19,500.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 2.2% (£758,000 to £775,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "DC08/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 775,000 758,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC08/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 775,000 758,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "DC08/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £775,000 vs annualised bank inflows £727,000 (6.2% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£775,000",
+   "evidence": [
+    {
+     "document": "DC08/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 775,000 758,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£81,500",
+   "evidence": [
+    {
+     "document": "DC08/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 81,500 79,712",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£23,567",
+   "evidence": [
+    {
+     "document": "DC08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-30 DD - COMMERCIAL RENT balance 21,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "DC08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD/DD - Ainsley Parts balance 30,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "DC08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-28 FASTER PAYMENT IN - Summit Office Supplies INV5287 balance 19,500.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£58,500",
+   "evidence": [
+    {
+     "document": "DC08/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 23,400 25,740",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC08/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 35,100 38,610",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "DC08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "66",
+   "evidence": [
+    {
+     "document": "DC08/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 66 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "65, 72, 63",
+   "evidence": [
+    {
+     "document": "DC08/credit_report.pdf",
+     "page": 1,
+     "quote": "Priya Venn 65",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC08/credit_report.pdf",
+     "page": 1,
+     "quote": "Dominic Hart 72",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC08/credit_report.pdf",
+     "page": 1,
+     "quote": "Alma Rushworth 63",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Lucky Hollow Gaming Ltd",
+ "company_number": "SY100032",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "DC08/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Lucky Hollow Gaming Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£60,000",
+ "amount_requested_evidence": [
+  {
+   "document": "DC08/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 60,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company runs an online sports betting and casino platform. It has traded for 60 months, with revenue of £775,000, profit before tax of £81,500, average bank balance of £23,567 and existing debt of £58,500. The rules flag the application for decline because gambling is an excluded sector; every other hard rule and all soft rules and cross-checks pass. The analyst should first check the sector classification behind that failed rule.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: the business description indicates an excluded sector (gambling) (DC08/application_form.pdf, page 1)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: Excluded sector",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:30+00:00",
+  "input_hashes": {
+   "accounts.pdf": "48b84bb65f04eb2a",
+   "application_form.pdf": "3e85cd29e02f5416",
+   "bank_statements.csv": "64ca7bed88bae3c5",
+   "companies_house_record.pdf": "c697381efc21d79f",
+   "credit_report.pdf": "c39376e892d4f698"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2731,
+    "output_tokens": 358,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3106,
+    "output_tokens": 646,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7204,
+    "output_tokens": 643,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5208,
+    "output_tokens": 668,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "yes",
+    "yes"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2207,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1903,
+    "output_tokens": 724,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "DC08_sector_1",
+   "DC08_sector_2",
+   "DC08_review_1"
+  ]
+ }
+}

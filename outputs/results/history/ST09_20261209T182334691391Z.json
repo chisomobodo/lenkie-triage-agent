@@ -1,0 +1,560 @@
+{
+ "pack_id": "ST09",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: bank statements"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "ST09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£815,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 815,000 885,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 2,
+     "quote": "Colm Aldridge None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 2,
+     "quote": "Sunita Pryce None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 2,
+     "quote": "Wesley Thorne None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST09/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Local courier and light haulage",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£50,033",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "ST09/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Bartlett Supplies balance 55,100.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST09/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 FASTER PAYMENT IN - Summit Office Supplies INV68 balance 48,900.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST09/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 CARD/DD - Holm Wholesale balance 46,100.00",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "7.9% fall (£885,000 to £815,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 815,000 885,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 815,000 885,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2025-11-16",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "ST09/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £815,000 vs annualised bank inflows £794,000 (2.6% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£815,000",
+   "evidence": [
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 815,000 885,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£80,500",
+   "evidence": [
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 80,500 87,414",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£50,033",
+   "evidence": [
+    {
+     "document": "ST09/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Bartlett Supplies balance 55,100.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST09/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 FASTER PAYMENT IN - Summit Office Supplies INV68 balance 48,900.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST09/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 CARD/DD - Holm Wholesale balance 46,100.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£37,000",
+   "evidence": [
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 14,800 16,280",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 22,200 24,420",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "ST09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "60",
+   "evidence": [
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 60 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "81, 64, 84",
+   "evidence": [
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 1,
+     "quote": "Colm Aldridge 81",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 1,
+     "quote": "Sunita Pryce 64",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 1,
+     "quote": "Wesley Thorne 84",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Rowan Bridge Logistics Ltd",
+ "company_number": "SY100009",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "ST09/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Rowan Bridge Logistics Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£55,000",
+ "amount_requested_evidence": [
+  {
+   "document": "ST09/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 55,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company is a local courier and light haulage business, trading for 5 years 0 months, with revenue of £815,000 and profit before tax of £80,500. Existing debt is £37,000 and average bank balance is £50,033. All hard and soft rules and both cross-checks pass, with no confirmed failure, contradiction or senior trigger, so the rules refer it for standard review by a credit analyst. Look first at the company credit score of 60 and the spread in director credit scores (81, 64, 84).",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "The company credit score of £60 is not the unit; it is a score of 60, which is noticeably lower than two of the three director scores (81 and 84) and close to the lowest director score of 64. The company-level profile looks weaker than the directors' profiles, and the rules do not examine this gap.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 60 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 1,
+     "quote": "Colm Aldridge 81",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 1,
+     "quote": "Sunita Pryce 64",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/credit_report.pdf",
+     "page": 1,
+     "quote": "Wesley Thorne 84",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Revenue fell from £885,000 to £815,000. This is within the rules' threshold, but the direction of travel is worth understanding alongside profit before tax of £80,500, as a further fall would squeeze profit further.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 815,000 885,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 80,500 87,414",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 815,000 885,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 815,000 885,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Existing debt of £37,000 compared with profit before tax of £80,500 means the debt is roughly under half of one year's pre-tax profit; the analyst may want to see how the debt is serviced and what any new borrowing would add.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 80,500 87,414",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 14,800 16,280",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST09/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 22,200 24,420",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:34+00:00",
+  "input_hashes": {
+   "accounts.pdf": "081f919a0e451ea5",
+   "application_form.pdf": "fb7755a1db46e6ad",
+   "bank_statements.pdf": "4c5ab065ed45d694",
+   "companies_house_record.pdf": "9daa719663def7d6",
+   "credit_report.pdf": "8190485946ab506d"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2730,
+    "output_tokens": 353,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3109,
+    "output_tokens": 652,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7216,
+    "output_tokens": 627,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 10368,
+    "output_tokens": 9013,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5214,
+    "output_tokens": 680,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2149,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1880,
+    "output_tokens": 515,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "ST09_sector_1",
+   "ST09_sector_2",
+   "ST09_review_1"
+  ]
+ }
+}

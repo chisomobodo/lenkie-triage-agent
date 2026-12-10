@@ -1,0 +1,588 @@
+{
+ "pack_id": "ST08",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: credit report",
+  "CCJs totalling £5,000 are within 10% of the £5,000 limit"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "ST08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£391,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 391,000 402,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£5,000",
+   "threshold": "£5,000",
+   "evidence": [
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 2,
+     "quote": "Dunmore Fabrication Ltd GBP 2,500 Unsatisfied 16 Jun 2026 24 Jun 2026",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 2,
+     "quote": "Dunmore Fabrication Ltd GBP 2,500 Unsatisfied 16 Aug 2026 31 Aug 2026",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 2,
+     "quote": "Priya Venn None recorded",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 2,
+     "quote": "Dominic Hart None recorded",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 2,
+     "quote": "Alma Rushworth None recorded",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST08/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Metal fabrication and welding services",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£12,200",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "ST08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Stratton Materials balance 10,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-27 FASTER PAYMENT IN - Parkside Hotels INV4079 balance 11,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Norcross Distribution balance 14,400.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "2.7% fall (£402,000 to £391,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 391,000 402,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 391,000 402,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "ST08/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £391,000 vs annualised bank inflows £381,000 (2.6% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£391,000",
+   "evidence": [
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 391,000 402,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£23,000",
+   "evidence": [
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 23,000 23,647",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£12,200",
+   "evidence": [
+    {
+     "document": "ST08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Stratton Materials balance 10,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-27 FASTER PAYMENT IN - Parkside Hotels INV4079 balance 11,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Norcross Distribution balance 14,400.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£44,000",
+   "evidence": [
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 17,600 19,360",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 26,400 29,040",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "ST08/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "75",
+   "evidence": [
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 75 / 100",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "84, 81, 58",
+   "evidence": [
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 1,
+     "quote": "Priya Venn 84",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 1,
+     "quote": "Dominic Hart 81",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 1,
+     "quote": "Alma Rushworth 58",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  }
+ ],
+ "company_name": "Dunmore Fabrication Ltd",
+ "company_number": "SY100008",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "ST08/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Dunmore Fabrication Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£45,000",
+ "amount_requested_evidence": [
+  {
+   "document": "ST08/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 45,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company provides metal fabrication and welding services. It has traded for 5 years, with revenue of £391,000, profit before tax of £23,000, existing debt of £44,000 and an average bank balance of £12,200. The rules sent it to standard review because they found no confirmed hard failure, contradiction or senior trigger. The analyst should first look at the county court judgment of £5,000, which sits exactly on the £5,000 threshold, then at the £44,000 of existing debt against profit before tax.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "The county court judgment value of £5,000 equals the £5,000 threshold. It passes, but with no margin. The analyst may want to check the details of the judgment.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 2,
+     "quote": "Dunmore Fabrication Ltd GBP 2,500 Unsatisfied 16 Jun 2026 24 Jun 2026",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 2,
+     "quote": "Dunmore Fabrication Ltd GBP 2,500 Unsatisfied 16 Aug 2026 31 Aug 2026",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "Existing debt of £44,000 is larger than profit before tax of £23,000. This shows borrowings are bigger than one year's profit.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 17,600 19,360",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 26,400 29,040",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 23,000 23,647",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The average bank balance of £12,200 is well below existing debt of £44,000, which shows limited cash on hand compared with current borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Stratton Materials balance 10,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-27 FASTER PAYMENT IN - Parkside Hotels INV4079 balance 11,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST08/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Norcross Distribution balance 14,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 17,600 19,360",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST08/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 26,400 29,040",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "One director credit score of 58 is well below the other two scores of 84 and 81, so the directors' credit profiles are uneven.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 1,
+     "quote": "Priya Venn 84",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 1,
+     "quote": "Dominic Hart 81",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST08/credit_report.pdf",
+     "page": 1,
+     "quote": "Alma Rushworth 58",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:34+00:00",
+  "input_hashes": {
+   "accounts.pdf": "3dfacb156856ef6e",
+   "application_form.pdf": "645c6f7a83fcdb75",
+   "bank_statements.csv": "84777cd4584a8459",
+   "companies_house_record.pdf": "40c9277318d2ff1b",
+   "credit_report.pdf": "58aa509e5d5d04a0"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2730,
+    "output_tokens": 353,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3104,
+    "output_tokens": 613,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7169,
+    "output_tokens": 600,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 4847,
+    "output_tokens": 801,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2142,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1881,
+    "output_tokens": 954,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "ST08_sector_1",
+   "ST08_sector_2",
+   "ST08_review_1"
+  ]
+ }
+}

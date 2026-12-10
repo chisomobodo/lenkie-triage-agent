@@ -1,0 +1,573 @@
+{
+ "pack_id": "DC04",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "DC04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£182,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 182,000 189,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "fail",
+   "value": "£6,200",
+   "threshold": "£5,000",
+   "evidence": [
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 2,
+     "quote": "Blythe Wharf Motors Ltd GBP 6,200 Unsatisfied 16 Jun 2026 05 Jul 2026",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": "unsatisfied against Blythe Wharf Motors Ltd"
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 2,
+     "quote": "Bea Lindqvist None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 2,
+     "quote": "Rafi Calloway None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 2,
+     "quote": "Nora Ashdown None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC04/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Used car sales and servicing",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£7,200",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "DC04/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Bartlett Supplies balance 7,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC04/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 FASTER PAYMENT IN - Greenway Stores INV8690 balance 8,000.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC04/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 DD - COMMERCIAL RENT balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "3.7% fall (£189,000 to £182,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 182,000 189,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 182,000 189,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "DC04/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £182,000 vs annualised bank inflows £175,000 (3.8% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£182,000",
+   "evidence": [
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 182,000 189,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£14,500",
+   "evidence": [
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 14,500 15,057",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£7,200",
+   "evidence": [
+    {
+     "document": "DC04/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Bartlett Supplies balance 7,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC04/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 FASTER PAYMENT IN - Greenway Stores INV8690 balance 8,000.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC04/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 DD - COMMERCIAL RENT balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£12,500",
+   "evidence": [
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 5,000 5,500",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 7,500 8,250",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "DC04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "71",
+   "evidence": [
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 71 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "88, 66, 67",
+   "evidence": [
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 1,
+     "quote": "Bea Lindqvist 88",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 1,
+     "quote": "Rafi Calloway 66",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 1,
+     "quote": "Nora Ashdown 67",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Blythe Wharf Motors Ltd",
+ "company_number": "SY100028",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "DC04/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Blythe Wharf Motors Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£50,000",
+ "amount_requested_evidence": [
+  {
+   "document": "DC04/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 50,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "the company sells and services used cars. It has traded for 60 months, with revenue of £182,000 and profit before tax of £14,500. The rules flag the application for decline because of county court judgments of £6,200 that are unsatisfied against the company. That is above the £5,000 threshold. All other hard and soft rules and both cross-checks pass. The analyst should look first at the judgment: when it was issued, who the creditor is, and whether it is being paid.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £12,500 is close to profit before tax of £14,500, so current borrowings would take most of a year's profit to repay.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 5,000 5,500",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 7,500 8,250",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 14,500 15,057",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Average bank balance of £7,200 is smaller than existing debt of £12,500, so cash held does not cover current borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "DC04/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Bartlett Supplies balance 7,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC04/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 FASTER PAYMENT IN - Greenway Stores INV8690 balance 8,000.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC04/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 DD - COMMERCIAL RENT balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 5,000 5,500",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 7,500 8,250",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Director credit scores are uneven (88, 66, 67). Two are below the company credit score of 71, and only one is above it.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 1,
+     "quote": "Bea Lindqvist 88",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 1,
+     "quote": "Rafi Calloway 66",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 1,
+     "quote": "Nora Ashdown 67",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC04/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 71 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: unsatisfied CCJs totalling £6,200 in the last 12 months exceed the £5,000 limit (DC04/credit_report.pdf, page 2)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: County court judgments",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:29+00:00",
+  "input_hashes": {
+   "accounts.pdf": "f2b950f82eeb1c96",
+   "application_form.pdf": "3893d5c18f2865bc",
+   "bank_statements.pdf": "8496dfd683f611e0",
+   "companies_house_record.pdf": "af853499dddd5660",
+   "credit_report.pdf": "384603e89293948a"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2735,
+    "output_tokens": 351,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3109,
+    "output_tokens": 623,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7204,
+    "output_tokens": 627,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 10368,
+    "output_tokens": 6615,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5262,
+    "output_tokens": 738,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2186,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1896,
+    "output_tokens": 736,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "DC04_sector_1",
+   "DC04_sector_2",
+   "DC04_review_1"
+  ]
+ }
+}

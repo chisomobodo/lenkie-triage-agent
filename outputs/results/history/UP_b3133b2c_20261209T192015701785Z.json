@@ -1,0 +1,517 @@
+{
+ "pack_id": "UP_b3133b2c",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: senior review",
+ "routed_to": "Senior analyst or credit manager",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "bank line tagging was uncertain (model and keyword tags disagreed, or lines could not be tagged)",
+  "a lender not on the lender list was counted"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_b3133b2c/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "118",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2017-01-09\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£3,200,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 3,200,000 2,950,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_b3133b2c/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Freight transport by road\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£128,842",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS CREDIT BLAKE & CO INV6740 balance 119,334.46",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_b3133b2c/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD PAYMENT FUEL balance 156,371.86",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_b3133b2c/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-30 FPS CREDIT BLAKE & CO INV7869 balance 110,821.07",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 8.5% (£2,950,000 to £3,200,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 3,200,000 2,950,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 3,200,000 2,950,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "1: NORTHERN ASSET FINANCE",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £3,200,000 vs annualised bank inflows £3,436,827 (7.4% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£3,200,000",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 3,200,000 2,950,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£128,842",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS CREDIT BLAKE & CO INV6740 balance 119,334.46",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_b3133b2c/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD PAYMENT FUEL balance 156,371.86",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_b3133b2c/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-30 FPS CREDIT BLAKE & CO INV7869 balance 110,821.07",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "9 years 10 months (118 months)",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2017-01-09\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "82",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 82",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "762, 788",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 762",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_b3133b2c/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 788",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Calder Freight Services Ltd",
+ "company_number": "TS431676",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_b3133b2c/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Calder Freight Services Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£250,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_b3133b2c/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 250000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is a road freight business, trading for 118 months, with revenue of £3,200,000 and an average bank balance of £128,842. All hard and soft rules and both cross-checks pass. The rules refer the application for senior review only because the amount requested, £250,000, is over £100,000. The analyst should first look at affordability: profit before tax and existing debt are not available, and one other lender, NORTHERN ASSET FINANCE, appears in the bank data.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Profit before tax and existing debt are both not available, so the £250,000 request cannot be compared with profit or current borrowings against revenue of £3,200,000. Affordability needs to be established from other documents.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 3,200,000 2,950,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "One other lender, NORTHERN ASSET FINANCE, is seen in the bank data, but existing debt is not available. The size of that facility and its repayments are unknown, so total commitments if the £250,000 were added cannot be judged.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The amount requested, £250,000, is larger than the average bank balance of £128,842. Check how the business would cover repayments and whether balances move a lot within the period.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_b3133b2c/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS CREDIT BLAKE & CO INV6740 balance 119,334.46",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_b3133b2c/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD PAYMENT FUEL balance 156,371.86",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_b3133b2c/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-30 FPS CREDIT BLAKE & CO INV7869 balance 110,821.07",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": true,
+  "routing_reason": "amount £250,000 is over £100,000",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T19:20:15+00:00",
+  "input_hashes": {
+   "accounts.pdf": "344201c0b0b73263",
+   "application.json": "cf561ede8ade1b6a",
+   "bank_statement.csv": "8acdb3b52d0c61ac",
+   "companies_house.json": "ff3e6bece8f04bdd",
+   "credit_report.json": "28904ec608634619"
+  },
+  "notes": [
+   "lender 'NORTHERN ASSET FINANCE' is not in the known-lender list (counted; human to confirm)",
+   "model says lender_repayment but keyword rule says none: 'DD NORTHERN ASSET FINANCE'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3723,
+    "output_tokens": 573,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2249,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1918,
+    "output_tokens": 843,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

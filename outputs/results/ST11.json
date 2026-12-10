@@ -1,0 +1,576 @@
+{
+ "pack_id": "ST11",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "ST11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£769,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 769,000 742,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 2,
+     "quote": "Tomasz Wren None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 2,
+     "quote": "Hilary Stanmore None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 2,
+     "quote": "Kofi Danvers None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST11/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Accountancy and tax services; many clients are cryptocurrency traders",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£19,567",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "ST11/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 FASTER PAYMENT IN - Summit Office Supplies INV73 balance 15,100.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 CARD/DD - Bartlett Supplies balance 23,700.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 CARD/DD - Norcross Distribution balance 19,900.00",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 3.6% (£742,000 to £769,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 769,000 742,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 769,000 742,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "ST11/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £769,000 vs annualised bank inflows £704,000 (8.5% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£769,000",
+   "evidence": [
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 769,000 742,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£58,500",
+   "evidence": [
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 58,500 56,446",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£19,567",
+   "evidence": [
+    {
+     "document": "ST11/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 FASTER PAYMENT IN - Summit Office Supplies INV73 balance 15,100.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 CARD/DD - Bartlett Supplies balance 23,700.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 CARD/DD - Norcross Distribution balance 19,900.00",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£34,500",
+   "evidence": [
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 13,800 15,180",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 20,700 22,770",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "ST11/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "83",
+   "evidence": [
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 83 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "61, 63, 58",
+   "evidence": [
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 1,
+     "quote": "Tomasz Wren 61",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 1,
+     "quote": "Hilary Stanmore 63",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 1,
+     "quote": "Kofi Danvers 58",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Calder Mews Accountants Ltd",
+ "company_number": "SY100011",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "ST11/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Calder Mews Accountants Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£30,000",
+ "amount_requested_evidence": [
+  {
+   "document": "ST11/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 30,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company provides accountancy and tax services, and many of its clients are cryptocurrency traders. Revenue is £769,000, profit before tax is £58,500, existing debt is £34,500 and the average bank balance is £19,567. It has traded for 60 months. The rules refer it for standard review by a credit analyst because they found no confirmed hard failure, contradiction or senior trigger. The analyst should first look at the crypto-trader client base and the director credit scores of 61, 63 and 58.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Many clients are cryptocurrency traders. The sector is not excluded, but the company's fee income may depend on how active and stable that market is. The analyst may want to check how concentrated the client base is.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST11/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Accountancy and tax services; many clients are cryptocurrency traders",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Accountancy and tax services; many clients are cryptocurrency traders",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The director credit scores of 61, 63 and 58 are well below the company credit score of 83. This suggests the personal credit pictures are weaker than the company's, and the scores are worth reviewing.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 83 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 1,
+     "quote": "Tomasz Wren 61",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 1,
+     "quote": "Hilary Stanmore 63",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/credit_report.pdf",
+     "page": 1,
+     "quote": "Kofi Danvers 58",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Profit before tax of £58,500 against revenue of £769,000 leaves a narrow margin. A drop in client activity could reduce profit quickly.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 769,000 742,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 58,500 56,446",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The average bank balance of £19,567 is lower than existing debt of £34,500. This suggests the cash held may not cover current borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST11/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 FASTER PAYMENT IN - Summit Office Supplies INV73 balance 15,100.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 CARD/DD - Bartlett Supplies balance 23,700.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 CARD/DD - Norcross Distribution balance 19,900.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 13,800 15,180",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST11/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 20,700 22,770",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:27:45+00:00",
+  "input_hashes": {
+   "accounts.pdf": "52c5b5a85dcd85d9",
+   "application_form.pdf": "1abebfba7ccb81e7",
+   "bank_statements.pdf": "65841771cbe3661a",
+   "companies_house_record.pdf": "217532337753489a",
+   "credit_report.pdf": "1e9e8f3aae11d503"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2744,
+    "output_tokens": 377,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3108,
+    "output_tokens": 650,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7217,
+    "output_tokens": 643,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 16098,
+    "output_tokens": 7332,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5212,
+    "output_tokens": 682,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2202,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1900,
+    "output_tokens": 1026,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "ST11_sector_1",
+   "ST11_sector_2",
+   "ST11_review_1"
+  ]
+ }
+}

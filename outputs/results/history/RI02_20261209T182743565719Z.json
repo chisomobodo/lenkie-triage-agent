@@ -1,0 +1,416 @@
+{
+ "pack_id": "RI02",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Request more info",
+ "routed_to": "Applicant or broker (document request drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "RI02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "RI02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": "£150,000",
+   "evidence": [],
+   "note": "no revenue figure"
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "RI02/credit_report.pdf",
+     "page": 2,
+     "quote": "Priya Venn None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI02/credit_report.pdf",
+     "page": 2,
+     "quote": "Dominic Hart None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI02/credit_report.pdf",
+     "page": 2,
+     "quote": "Alma Rushworth None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "RI02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "RI02/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Supplier of dental consumables",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£11,833",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "RI02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Meadowbank Care INV7105 balance 14,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-29 CARD/DD - Ainsley Parts balance 9,800.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-28 CARD/DD - Holm Wholesale balance 11,500.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "two years of revenue not available"
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "accounts period end or application date missing"
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: revenue, dates or at least 3 months of bank data missing"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "Annual revenue minimum: Not assessed. Needed: accounts (not received), bank statements (received). Reason: no revenue figure.",
+  "Revenue fall: Not assessed. Needed: accounts (not received). Reason: two years of revenue not available.",
+  "Age of accounts: Not assessed. Needed: accounts (not received), application form (received). Reason: accounts period end or application date missing.",
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (not received), bank statements (received). Reason: skipped: revenue, dates or at least 3 months of bank data missing."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£11,833",
+   "evidence": [
+    {
+     "document": "RI02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Meadowbank Care INV7105 balance 14,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-29 CARD/DD - Ainsley Parts balance 9,800.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-28 CARD/DD - Holm Wholesale balance 11,500.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "RI02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "82",
+   "evidence": [
+    {
+     "document": "RI02/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 82 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "73, 84, 81",
+   "evidence": [
+    {
+     "document": "RI02/credit_report.pdf",
+     "page": 1,
+     "quote": "Priya Venn 73",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI02/credit_report.pdf",
+     "page": 1,
+     "quote": "Dominic Hart 84",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI02/credit_report.pdf",
+     "page": 1,
+     "quote": "Alma Rushworth 81",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Elmstead Dental Supplies Ltd",
+ "company_number": "SY100020",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "RI02/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Elmstead Dental Supplies Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£55,000",
+ "amount_requested_evidence": [
+  {
+   "document": "RI02/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 55,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company is a five-year-old (60 months) private limited company supplying dental consumables. Average bank balance is £11,833, company credit score 82, director scores 73, 84 and 81. The rules ask for more information because accounts were not received, so revenue, revenue fall, age of accounts and the accounts-versus-bank comparison could not be assessed. The analyst should first check the drafted request for the accounts and confirm revenue against the £150,000 minimum once they arrive.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [
+   "Please provide the accounts."
+  ],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "Please provide the accounts.",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:27:43+00:00",
+  "input_hashes": {
+   "application_form.pdf": "aea9a29b17e62fa0",
+   "bank_statements.csv": "9fade07d98dc8e0f",
+   "companies_house_record.pdf": "672d4a496e343681",
+   "credit_report.pdf": "74356596b06802a2"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2736,
+    "output_tokens": 355,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3105,
+    "output_tokens": 646,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5208,
+    "output_tokens": 668,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2777,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 2060,
+    "output_tokens": 227,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "RI02_sector_1",
+   "RI02_sector_2",
+   "RI02_review_1"
+  ]
+ }
+}

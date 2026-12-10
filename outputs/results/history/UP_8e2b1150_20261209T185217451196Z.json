@@ -1,0 +1,433 @@
+{
+ "pack_id": "UP_8e2b1150",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Request more info",
+ "routed_to": "Applicant or broker (document request drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_8e2b1150/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "70",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2021-01-18\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": "£150,000",
+   "evidence": [],
+   "note": "no revenue figure"
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_8e2b1150/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "sector unclear or not yet checked; refer with a flag, never decline"
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£9,399",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-29 SUMUP PAYOUT balance 10,546.62",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_8e2b1150/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-31 FPS BRIGHTSTONE TRADING balance 11,061.58",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_8e2b1150/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-30 FPS BRIGHTSTONE TRADING balance 6,590.28",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "two years of revenue not available"
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "accounts period end or application date missing"
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: revenue, dates or at least 3 months of bank data missing"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "Annual revenue minimum: Not assessed. Needed: accounts (not received), bank statements (received). Reason: no revenue figure.",
+  "Excluded sector: Not assessed. Needed: application form (received). Reason: sector unclear or not yet checked; refer with a flag, never decline.",
+  "Revenue fall: Not assessed. Needed: accounts (not received). Reason: two years of revenue not available.",
+  "Age of accounts: Not assessed. Needed: accounts (not received), application form (received). Reason: accounts period end or application date missing.",
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (not received), bank statements (received). Reason: skipped: revenue, dates or at least 3 months of bank data missing."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£9,399",
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-29 SUMUP PAYOUT balance 10,546.62",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_8e2b1150/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-31 FPS BRIGHTSTONE TRADING balance 11,061.58",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_8e2b1150/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-30 FPS BRIGHTSTONE TRADING balance 6,590.28",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 10 months (70 months)",
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2021-01-18\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "62",
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 62",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "700, 735",
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 700",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_8e2b1150/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 735",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Oakfield Pet Care Ltd",
+ "company_number": "TS502947",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_8e2b1150/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Oakfield Pet Care Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£30,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_8e2b1150/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 30000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is an active private limited company in England and Wales, described as other personal service activities n.e.c., trading for 5 years 10 months (70 months). Average bank balance is £9,399; company credit score is 62; director scores are 700 and 735. Accounts have not been received, so revenue, profit and debt are unavailable. The revenue minimum, revenue fall, accounts age and sector checks could not be done, so the rules request more information. Look first at the drafted accounts request.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "System note: the business description was unclear for the excluded-sector check; an analyst should judge it",
+   "source": "system",
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Other personal service activities n.e.c.\"]",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "The company credit score of 62 sits alongside much higher director credit scores of 700 and 735. The two figures look very different, so the analyst may want to check what each score measures and why they diverge.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_8e2b1150/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 62",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_8e2b1150/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 700",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_8e2b1150/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 735",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [
+   "Please provide the accounts."
+  ],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "Please provide the accounts.",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T18:52:17+00:00",
+  "input_hashes": {
+   "application.json": "b3b7694fce0f0c60",
+   "bank_statement.csv": "8fd519c97f2f857a",
+   "companies_house.json": "49706e08c4fc3f9d",
+   "credit_report.json": "c2284c06b565c51a"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "unclear",
+    "unclear"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "live",
+    "live"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 3008,
+   "source": "live",
+   "usage": {
+    "input_tokens": 2140,
+    "output_tokens": 769,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

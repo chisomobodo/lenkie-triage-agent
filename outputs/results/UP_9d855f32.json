@@ -1,0 +1,411 @@
+{
+ "pack_id": "UP_9d855f32",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Request more info",
+ "routed_to": "Applicant or broker (document request drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_9d855f32/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_9d855f32/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£150,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": "credit report CCJ section not usable"
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "no check result for a director"
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_9d855f32/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_9d855f32/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Retail shop selling homewares",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "fewer than 3 month-end balances"
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 1.4% (£148,000 to £150,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "bank statement not available or its lines were not tagged"
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "bank statement not available or its lines were not tagged"
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "bank statement not available or its lines were not tagged"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: revenue, dates or at least 3 months of bank data missing"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "County court judgments: Not assessed. Needed: credit report (not received). Reason: credit report CCJ section not usable.",
+  "Director bankruptcy or disqualification: Not assessed. Needed: credit report (not received), Companies House record (received). Reason: no check result for a director.",
+  "Average month-end balance: Not assessed. Needed: bank statements (not received). Reason: fewer than 3 month-end balances.",
+  "Returned payments: Not assessed. Needed: bank statements (not received). Reason: bank statement not available or its lines were not tagged.",
+  "Other lenders: Not assessed. Needed: bank statements (not received). Reason: bank statement not available or its lines were not tagged.",
+  "HMRC arrears evidence: Not assessed. Needed: bank statements (not received). Reason: bank statement not available or its lines were not tagged.",
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (received), bank statements (not received). Reason: skipped: revenue, dates or at least 3 months of bank data missing."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£11,000",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 11,000 10,853",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "existing_debt",
+   "value": "£18,000",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 7,200 7,920",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "director_credit_scores",
+   "value": null,
+   "evidence": []
+  }
+ ],
+ "summary": {
+  "text": "The company is a five-year-old private limited company running a homewares retail shop. Revenue is £150,000, up from £148,000, with profit before tax of £11,000 and existing debt of £18,000. The rules request more information because the credit report and bank statements were not received, so the county court judgment, director, balance, returned payment, other lender and HMRC checks are unassessed. Start with the document request for the bank statements and credit report.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £18,000 is larger than profit before tax of £11,000, so the profit shown would not cover the borrowings in a single year.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 11,000 10,853",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 7,200 7,920",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Revenue of £150,000 sits exactly at the £150,000 minimum threshold, so the revenue rule passes with no margin. The rise from £148,000 means the previous year would have been below the threshold.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_9d855f32/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Company and director credit scores are not available, so there is no view of credit history alongside the thin comparison of debt to profit.",
+   "source": "model",
+   "evidence": []
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [
+   "Please provide the bank statements.",
+   "Please provide the credit report."
+  ],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "Please provide the bank statements.; Please provide the credit report.",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "mode": "live",
+  "run_time": "2026-11-27T18:13:34+00:00",
+  "input_hashes": {
+   "accounts.pdf": "a81bd1c6da439439",
+   "application_form.pdf": "141a9ee694ed9dfc",
+   "companies_house_record.pdf": "1a0cd3e1ecb21948"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2737,
+    "output_tokens": 345,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3105,
+    "output_tokens": 644,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7167,
+    "output_tokens": 600,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "live",
+    "live"
+   ]
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 3359,
+   "source": "live",
+   "usage": {
+    "input_tokens": 2256,
+    "output_tokens": 405,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

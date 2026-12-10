@@ -1,0 +1,517 @@
+{
+ "pack_id": "DC03",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: accounts",
+  "revenue £140,000 is within 10% of the £150,000 minimum"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "DC03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "fail",
+   "value": "£140,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 140,000 135,000",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "DC03/credit_report.pdf",
+     "page": 2,
+     "quote": "Colm Aldridge None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC03/credit_report.pdf",
+     "page": 2,
+     "quote": "Sunita Pryce None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC03/credit_report.pdf",
+     "page": 2,
+     "quote": "Wesley Thorne None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC03/application_form.json",
+     "page": null,
+     "quote": "\"business_description\": \"Florist and event flowers\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£6,367",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "DC03/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Fairhaven Packaging balance 6,300.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC03/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 CARD/DD - Ainsley Parts balance 7,000.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC03/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Ainsley Parts balance 5,800.00",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 3.7% (£135,000 to £140,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 140,000 135,000",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 140,000 135,000",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "DC03/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £140,000 vs annualised bank inflows £138,000 (1.4% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£140,000",
+   "evidence": [
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 140,000 135,000",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£9,000",
+   "evidence": [
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 9,000 8,678",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£6,367",
+   "evidence": [
+    {
+     "document": "DC03/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Fairhaven Packaging balance 6,300.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC03/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 CARD/DD - Ainsley Parts balance 7,000.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC03/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Ainsley Parts balance 5,800.00",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£23,000",
+   "evidence": [
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 9,200 10,120",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 13,800 15,180",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "DC03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "63",
+   "evidence": [
+    {
+     "document": "DC03/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 63 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "80, 88, 70",
+   "evidence": [
+    {
+     "document": "DC03/credit_report.pdf",
+     "page": 1,
+     "quote": "Colm Aldridge 80",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC03/credit_report.pdf",
+     "page": 1,
+     "quote": "Sunita Pryce 88",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC03/credit_report.pdf",
+     "page": 1,
+     "quote": "Wesley Thorne 70",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Plover Street Florists Ltd",
+ "company_number": "SY100027",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "DC03/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Plover Street Florists Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£20,000",
+ "amount_requested_evidence": [
+  {
+   "document": "DC03/application_form.json",
+   "page": null,
+   "quote": "\"amount_requested\": 20000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is a florist and event flowers business, trading for 5 years 0 months. Revenue is £140,000 and profit before tax is £9,000. Existing debt is £23,000 and average bank balance is £6,367. The rules flag the application for decline because annual revenue of £140,000 is below the £150,000 minimum. All other hard and soft rules passed. The analyst should first check the revenue shortfall against the threshold.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £23,000 is larger than profit before tax of £9,000, so the business's yearly profit would not cover its current borrowings in one year.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 9,000 8,678",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 9,200 10,120",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 13,800 15,180",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: annual revenue of £140,000 is below the £150,000 minimum (DC03/accounts.pdf, page 2)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: Annual revenue minimum",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T18:27:07+00:00",
+  "input_hashes": {
+   "accounts.pdf": "9be47fc66b56b34d",
+   "application_form.json": "1178155b5da70b8a",
+   "bank_statements.pdf": "88f728265844615a",
+   "companies_house_record.pdf": "a0b02853215b7f9e",
+   "credit_report.pdf": "ff68f1d4b9efe57a"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 3105,
+    "output_tokens": 644,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 6515,
+    "output_tokens": 600,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 15394,
+    "output_tokens": 6600,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5206,
+    "output_tokens": 676,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {
+   "min_annual_revenue": {
+    "verdict": "agree",
+    "why": "",
+    "calls": [
+     "DC03_second_min_annual_revenue_p2"
+    ],
+    "source": [
+     "saved"
+    ],
+    "first": 140000.0,
+    "reread": 140000.0
+   }
+  },
+  "review": {
+   "input_chars": 2174,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1899,
+    "output_tokens": 276,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "DC03_sector_1",
+   "DC03_sector_2",
+   "DC03_second_min_annual_revenue_p2"
+  ]
+ }
+}

@@ -1,5 +1,7 @@
 # Generated output: results, saved model answers and the audit log
-outputs/
+outputs/*
+!outputs/results/
+outputs/results/*.tmp
 uploads/
 batch_out/
 

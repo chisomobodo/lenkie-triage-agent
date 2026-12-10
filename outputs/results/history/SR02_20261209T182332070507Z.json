@@ -1,0 +1,555 @@
+{
+ "pack_id": "SR02",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: senior review",
+ "routed_to": "Senior analyst or credit manager",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: accounts"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "SR02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£900,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 900,000 850,000",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 2,
+     "quote": "Imran Okafor-Bell None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 2,
+     "quote": "Tessa Marlowe None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 2,
+     "quote": "Gareth Quill None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR02/application_form.json",
+     "page": null,
+     "quote": "\"business_description\": \"Wholesale of building materials\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£40,500",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "SR02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 DD - COMMERCIAL RENT balance 43,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-26 FASTER PAYMENT IN - Calder Trading INV4011 balance 39,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-29 FASTER PAYMENT IN - Brightside Schools INV4179 balance 39,300.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 5.9% (£850,000 to £900,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 900,000 850,000",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 900,000 850,000",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "SR02/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £900,000 vs annualised bank inflows £870,000 (3.3% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£900,000",
+   "evidence": [
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 900,000 850,000",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£70,000",
+   "evidence": [
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 70,000 66,111",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£40,500",
+   "evidence": [
+    {
+     "document": "SR02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 DD - COMMERCIAL RENT balance 43,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-26 FASTER PAYMENT IN - Calder Trading INV4011 balance 39,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-29 FASTER PAYMENT IN - Brightside Schools INV4179 balance 39,300.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£20,500",
+   "evidence": [
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 8,200 9,020",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 12,300 13,530",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "SR02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "59",
+   "evidence": [
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 59 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "56, 85, 84",
+   "evidence": [
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 1,
+     "quote": "Imran Okafor-Bell 56",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 1,
+     "quote": "Tessa Marlowe 85",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 1,
+     "quote": "Gareth Quill 84",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Stonebridge Wholesale Ltd",
+ "company_number": "SY100013",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "SR02/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Stonebridge Wholesale Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£150,000",
+ "amount_requested_evidence": [
+  {
+   "document": "SR02/application_form.json",
+   "page": null,
+   "quote": "\"amount_requested\": 150000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is a five-year-old private limited company wholesaling building materials, with revenue of £900,000 and profit before tax of £70,000. All hard and soft rules pass. The rules refer it for senior review because the amount of £150,000 is over £100,000. The analyst should first look at how £150,000 compares with profit before tax of £70,000, the average bank balance of £40,500 and existing debt of £20,500, then at the credit scores.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "The amount of £150,000 is larger than profit before tax of £70,000, so the size of the request against annual earnings may need checking.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 70,000 66,111",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "The amount of £150,000 is well above the average bank balance of £40,500, which shows limited cash held in the account compared with the amount.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 DD - COMMERCIAL RENT balance 43,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-26 FASTER PAYMENT IN - Calder Trading INV4011 balance 39,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-29 FASTER PAYMENT IN - Brightside Schools INV4179 balance 39,300.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "Existing debt of £20,500 would sit alongside the new amount of £150,000, so total borrowing and how the two would be serviced should be reviewed.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 8,200 9,020",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 12,300 13,530",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "Credit scores are uneven. The company score is 59 and one director scores 56, while the other two directors score 85 and 84.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 59 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 1,
+     "quote": "Imran Okafor-Bell 56",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 1,
+     "quote": "Tessa Marlowe 85",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR02/credit_report.pdf",
+     "page": 1,
+     "quote": "Gareth Quill 84",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": true,
+  "routing_reason": "amount £150,000 is over £100,000",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:32+00:00",
+  "input_hashes": {
+   "accounts.pdf": "ae0c2b38849ec11a",
+   "application_form.json": "df259bfcafa11a1f",
+   "bank_statements.csv": "8512134d92d56b1e",
+   "companies_house_record.pdf": "80aa9303fd23fdb6",
+   "credit_report.pdf": "f5de1a6f531531a7"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 3111,
+    "output_tokens": 656,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 6515,
+    "output_tokens": 643,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5218,
+    "output_tokens": 691,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2156,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1885,
+    "output_tokens": 946,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "SR02_sector_1",
+   "SR02_sector_2",
+   "SR02_review_1"
+  ]
+ }
+}

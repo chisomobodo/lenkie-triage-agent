@@ -1,0 +1,472 @@
+{
+ "pack_id": "RI03",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Request more info",
+ "routed_to": "Applicant or broker (document request drafted)",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: bank statements"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "RI03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "RI03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£620,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "RI03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 620,000 573,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 2,
+     "quote": "Colm Aldridge None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 2,
+     "quote": "Sunita Pryce None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 2,
+     "quote": "Wesley Thorne None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "RI03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "RI03/application_form.json",
+     "page": null,
+     "quote": "\"business_description\": \"Event hire and catering\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "fewer than 3 month-end balances"
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 8.2% (£573,000 to £620,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "RI03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 620,000 573,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 620,000 573,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "RI03/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: revenue, dates or at least 3 months of bank data missing"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "Average month-end balance: Not assessed. Needed: bank statements (received). Reason: fewer than 3 month-end balances.",
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (received), bank statements (received). Reason: skipped: revenue, dates or at least 3 months of bank data missing."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£620,000",
+   "evidence": [
+    {
+     "document": "RI03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 620,000 573,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£72,500",
+   "evidence": [
+    {
+     "document": "RI03/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 72,500 67,004",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "existing_debt",
+   "value": "£30,500",
+   "evidence": [
+    {
+     "document": "RI03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 12,200 13,420",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 18,300 20,130",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "RI03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "67",
+   "evidence": [
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 67 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "61, 76, 57",
+   "evidence": [
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 1,
+     "quote": "Colm Aldridge 61",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 1,
+     "quote": "Sunita Pryce 76",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 1,
+     "quote": "Wesley Thorne 57",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Priory Gate Events Ltd",
+ "company_number": "SY100021",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "RI03/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Priory Gate Events Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£30,000",
+ "amount_requested_evidence": [
+  {
+   "document": "RI03/application_form.json",
+   "page": null,
+   "quote": "\"amount_requested\": 30000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is an event hire and catering business, trading for 60 months, with revenue of £620,000, profit before tax of £72,500 and existing debt of £30,500. Every rule that could be assessed passed. However, the average month-end balance check and the accounts-versus-bank comparison could not be done, because only 2 months of bank statements arrived and at least 3 are needed. Look first at the drafted request for more bank statements.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Director credit scores are spread widely (61, 76, 57), and one is lower than the company credit score of 67. No rule covers credit scores, so the analyst may want to see which director holds the lowest score and what role that person has.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 67 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 1,
+     "quote": "Colm Aldridge 61",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 1,
+     "quote": "Sunita Pryce 76",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI03/credit_report.pdf",
+     "page": 1,
+     "quote": "Wesley Thorne 57",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [
+   "Please provide at least 3 months of bank statements; we received 2."
+  ],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "Please provide at least 3 months of bank statements; we received 2.",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:27:43+00:00",
+  "input_hashes": {
+   "accounts.pdf": "62da3755ef9d6958",
+   "application_form.json": "b6576f7d8b47a865",
+   "bank_statements.pdf": "1fcc40336a5a998a",
+   "companies_house_record.pdf": "d0d150bf83c9d193",
+   "credit_report.pdf": "e01733eb44f0dd88"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 3105,
+    "output_tokens": 644,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7175,
+    "output_tokens": 600,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 4072,
+    "output_tokens": 2283,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5206,
+    "output_tokens": 676,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2538,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 2007,
+    "output_tokens": 773,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "RI03_sector_1",
+   "RI03_sector_2",
+   "RI03_review_1"
+  ]
+ }
+}

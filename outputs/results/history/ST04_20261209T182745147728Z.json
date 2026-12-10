@@ -1,0 +1,609 @@
+{
+ "pack_id": "ST04",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: bank statements",
+  "revenue £150,000 is within 10% of the £150,000 minimum"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "ST04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£150,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 2,
+     "quote": "Bea Lindqvist None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 2,
+     "quote": "Rafi Calloway None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 2,
+     "quote": "Nora Ashdown None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST04/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Retail shop selling homewares",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£5,933",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Ainsley Parts balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-28 CARD/DD - Stratton Materials balance 5,700.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Parkside Hotels INV9753 balance 5,800.00",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 1.4% (£148,000 to £150,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "ST04/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £150,000 vs annualised bank inflows £143,000 (4.7% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£150,000",
+   "evidence": [
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£11,000",
+   "evidence": [
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 11,000 10,853",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£5,933",
+   "evidence": [
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Ainsley Parts balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-28 CARD/DD - Stratton Materials balance 5,700.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Parkside Hotels INV9753 balance 5,800.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£18,000",
+   "evidence": [
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 7,200 7,920",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 10,800 11,880",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "ST04/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "71",
+   "evidence": [
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 71 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "57, 84, 53",
+   "evidence": [
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 1,
+     "quote": "Bea Lindqvist 57",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 1,
+     "quote": "Rafi Calloway 84",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 1,
+     "quote": "Nora Ashdown 53",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Quillon Retail Ltd",
+ "company_number": "SY100004",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "ST04/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Quillon Retail Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£30,000",
+ "amount_requested_evidence": [
+  {
+   "document": "ST04/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 30,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company is a five-year-old private limited company running a homewares retail shop. Revenue is £150,000, profit before tax is £11,000, average bank balance is £5,933 and existing debt is £18,000. All hard and soft rules and both cross-checks passed, with no confirmed failure, contradiction or senior trigger, so the rules gave a standard review routed to a credit analyst. Look first at the director credit scores of 57, 84 and 53, and at existing debt against profit before tax.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £18,000 is larger than profit before tax of £11,000, so annual profit alone would not cover the borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 11,000 10,853",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 7,200 7,920",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 10,800 11,880",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Director credit scores vary widely (57, 84 and 53), with two well below the company credit score of 71. The rules do not cover this spread.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 71 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 1,
+     "quote": "Bea Lindqvist 57",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 1,
+     "quote": "Rafi Calloway 84",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/credit_report.pdf",
+     "page": 1,
+     "quote": "Nora Ashdown 53",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Revenue of £150,000 sits exactly at the £150,000 minimum threshold, so the pass has no margin. Annualised bank inflows are £143,000, below accounts revenue.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Average bank balance of £5,933 is small against revenue of £150,000 and existing debt of £18,000. It passes the above £0 rule but may indicate limited cash headroom.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 150,000 148,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Ainsley Parts balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-28 CARD/DD - Stratton Materials balance 5,700.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Parkside Hotels INV9753 balance 5,800.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 7,200 7,920",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 10,800 11,880",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 CARD/DD - Ainsley Parts balance 6,300.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-28 CARD/DD - Stratton Materials balance 5,700.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST04/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Parkside Hotels INV9753 balance 5,800.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:27:45+00:00",
+  "input_hashes": {
+   "accounts.pdf": "a81bd1c6da439439",
+   "application_form.pdf": "141a9ee694ed9dfc",
+   "bank_statements.pdf": "f9f6d8bef5375add",
+   "companies_house_record.pdf": "1a0cd3e1ecb21948",
+   "credit_report.pdf": "06f8c129d094af57"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2737,
+    "output_tokens": 345,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3105,
+    "output_tokens": 644,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7167,
+    "output_tokens": 600,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 10368,
+    "output_tokens": 7993,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5206,
+    "output_tokens": 679,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2162,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1888,
+    "output_tokens": 505,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "ST04_sector_1",
+   "ST04_sector_2",
+   "ST04_review_1"
+  ]
+ }
+}

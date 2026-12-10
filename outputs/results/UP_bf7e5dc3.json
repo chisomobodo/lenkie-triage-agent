@@ -1,0 +1,557 @@
+{
+ "pack_id": "UP_bf7e5dc3",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: bank statements"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£262,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 262,000 249,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 2,
+     "quote": "Elin Brackenridge None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 2,
+     "quote": "Dara Whitlock None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 2,
+     "quote": "Rufus Maddern None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/application_form.json",
+     "page": null,
+     "quote": "\"business_description\": \"Mobile pet grooming and dog walking services\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£700",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Hollin Estates INV3288 balance 1,800.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 FASTER PAYMENT IN - Summit Office Supplies INV28 balance -600.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 FASTER PAYMENT IN - Lowfield Garage INV5162 balance 900.00",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 5.2% (£249,000 to £262,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 262,000 249,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 262,000 249,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £262,000 vs annualised bank inflows £258,000 (1.5% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£262,000",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 262,000 249,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£17,500",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 17,500 16,631",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£700",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Hollin Estates INV3288 balance 1,800.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 FASTER PAYMENT IN - Summit Office Supplies INV28 balance -600.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 FASTER PAYMENT IN - Lowfield Garage INV5162 balance 900.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£9,500",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 3,800 4,180",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "66",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 66 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "53, 83, 66",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 1,
+     "quote": "Elin Brackenridge 53",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 1,
+     "quote": "Dara Whitlock 83",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 1,
+     "quote": "Rufus Maddern 66",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "text": "The company runs mobile pet grooming and dog walking, trading for 5 years 0 months. Revenue is £262,000 and profit before tax is £17,500, with existing debt of £9,500. Every hard and soft rule passed, and the accounts and bank inflows agree, so the rules found no failure, contradiction or senior trigger and gave a standard review. The analyst should first look at the average bank balance of £700 and the spread of director credit scores (53, 83, 66).",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Average bank balance of £700 is very small against revenue of £262,000. It passes the rule (above £0), but it suggests little cash buffer.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Hollin Estates INV3288 balance 1,800.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 FASTER PAYMENT IN - Summit Office Supplies INV28 balance -600.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 FASTER PAYMENT IN - Lowfield Garage INV5162 balance 900.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 262,000 249,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Hollin Estates INV3288 balance 1,800.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 FASTER PAYMENT IN - Summit Office Supplies INV28 balance -600.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 FASTER PAYMENT IN - Lowfield Garage INV5162 balance 900.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "Director credit scores vary widely (53, 83, 66). The lowest score of 53 sits well below the company credit score of 66.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 1,
+     "quote": "Elin Brackenridge 53",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 1,
+     "quote": "Dara Whitlock 83",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 1,
+     "quote": "Rufus Maddern 66",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 66 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Existing debt of £9,500 is about half of profit before tax of £17,500 (debt is smaller than profit, so it is not large by comparison). Together with the very low average bank balance of £700, the analyst may want to check how the debt is serviced.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 3,800 4,180",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 17,500 16,631",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Hollin Estates INV3288 balance 1,800.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 FASTER PAYMENT IN - Summit Office Supplies INV28 balance -600.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "UP_bf7e5dc3/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-30 FASTER PAYMENT IN - Lowfield Garage INV5162 balance 900.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "mode": "live",
+  "run_time": "2026-11-27T17:34:07+00:00",
+  "input_hashes": {
+   "accounts.pdf": "526bcbd5461695f5",
+   "application_form.json": "3aeb3f7736e8dd2f",
+   "bank_statements.pdf": "4519ab79dca02a04",
+   "companies_house_record.pdf": "96c8a12032f1bc3d",
+   "credit_report.pdf": "a338053d90e87659"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 3109,
+    "output_tokens": 623,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7207,
+    "output_tokens": 627,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 10368,
+    "output_tokens": 8080,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5214,
+    "output_tokens": 683,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ]
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2153,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1889,
+    "output_tokens": 443,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

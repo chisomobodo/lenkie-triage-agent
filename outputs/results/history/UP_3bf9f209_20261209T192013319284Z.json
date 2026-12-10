@@ -1,0 +1,545 @@
+{
+ "pack_id": "UP_3bf9f209",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: senior review",
+ "routed_to": "Senior analyst or credit manager",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "bank line tagging was uncertain (model and keyword tags disagreed, or lines could not be tagged)"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_3bf9f209/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "81",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2020-02-26\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£1,050,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,050,000 980,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_3bf9f209/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Retail sale of computers, peripheral units and software\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£12,225",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/bank_statement.pdf",
+     "page": 4,
+     "quote": "2026-09-29 FPS CREDIT PARKWAY HOTELS INV9586 balance 11,297.73",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/bank_statement.pdf",
+     "page": 5,
+     "quote": "2026-10-31 FPS CREDIT NORTHSIDE COUNCIL INV4232 balance 14,287.56",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/bank_statement.pdf",
+     "page": 6,
+     "quote": "2026-11-28 CARD PAYMENT AMAZON BUSINESS balance 11,089.15",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 7.1% (£980,000 to £1,050,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,050,000 980,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,050,000 980,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-02-28",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "fail",
+   "value": "accounts revenue £1,050,000 vs annualised bank inflows £210,000 (80.0% apart)",
+   "threshold": "over 25% apart",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,050,000 980,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£1,050,000",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,050,000 980,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£12,225",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/bank_statement.pdf",
+     "page": 4,
+     "quote": "2026-09-29 FPS CREDIT PARKWAY HOTELS INV9586 balance 11,297.73",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/bank_statement.pdf",
+     "page": 5,
+     "quote": "2026-10-31 FPS CREDIT NORTHSIDE COUNCIL INV4232 balance 14,287.56",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/bank_statement.pdf",
+     "page": 6,
+     "quote": "2026-11-28 CARD PAYMENT AMAZON BUSINESS balance 11,089.15",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "6 years 9 months (81 months)",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2020-02-26\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "64",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 64",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "576, 704",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 576",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_3bf9f209/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 704",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Meridian Tech Resale Ltd",
+ "company_number": "TS510866",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_3bf9f209/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Meridian Tech Resale Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£50,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_3bf9f209/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 50000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company retails computers, peripheral units and software and has traded for 6 years 9 months. Revenue is £1,050,000, up from £980,000. Every hard and soft rule passes. The referral comes from one failed cross-check: accounts revenue of £1,050,000 against annualised bank inflows of £210,000, which are 80.0% apart. The analyst should look first at why the two sources differ, including whether the bank statements cover all of the company's trading accounts.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Average bank balance of £12,225 sits oddly beside accounts revenue of £1,050,000. A balance this modest for a business of that reported size fits the weak bank-side picture and adds to the doubt over which figures are reliable.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,050,000 980,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/bank_statement.pdf",
+     "page": 4,
+     "quote": "2026-09-29 FPS CREDIT PARKWAY HOTELS INV9586 balance 11,297.73",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/bank_statement.pdf",
+     "page": 5,
+     "quote": "2026-10-31 FPS CREDIT NORTHSIDE COUNCIL INV4232 balance 14,287.56",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/bank_statement.pdf",
+     "page": 6,
+     "quote": "2026-11-28 CARD PAYMENT AMAZON BUSINESS balance 11,089.15",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Profit before tax and existing debt are both not available, so the analyst cannot compare borrowings or repayment capacity against profit or revenue. This matters more because the revenue figure is itself in question.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_3bf9f209/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 1,050,000 980,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The two director credit scores are far apart (576 and 704). The lower score may deserve a closer look alongside the company credit score of 64.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_3bf9f209/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 576",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_3bf9f209/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 704",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_3bf9f209/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 64",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "contradiction: Accounts vs bank comparison",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T19:20:13+00:00",
+  "input_hashes": {
+   "accounts.pdf": "ffafabbbf5b9e951",
+   "application.json": "b6bfd72db72c425d",
+   "bank_statement.pdf": "eb1d44f04ca1489b",
+   "companies_house.json": "a88f9f10b410c420",
+   "credit_report.json": "667cd5b7265ad360"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3708,
+    "output_tokens": 550,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {
+    "input_tokens": 20003,
+    "output_tokens": 15143,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "eba74821fec6"
+   },
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2283,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1919,
+    "output_tokens": 1047,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

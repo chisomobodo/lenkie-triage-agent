@@ -1,0 +1,598 @@
+{
+ "pack_id": "ST02",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: credit report"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "ST02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£351,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 351,000 381,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 2,
+     "quote": "Priya Venn None recorded",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 2,
+     "quote": "Dominic Hart None recorded",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 2,
+     "quote": "Alma Rushworth None recorded",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST02/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Residential building and refurbishment contractor",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£8,033",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "ST02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-29 CARD/DD - Bartlett Supplies balance 6,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-25 FASTER PAYMENT IN - Greenway Stores INV8474 balance 9,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Meadowbank Care INV9668 balance 9,100.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "7.9% fall (£381,000 to £351,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 351,000 381,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 351,000 381,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "ST02/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £351,000 vs annualised bank inflows £334,000 (4.8% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£351,000",
+   "evidence": [
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 351,000 381,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£32,500",
+   "evidence": [
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 32,500 35,277",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£8,033",
+   "evidence": [
+    {
+     "document": "ST02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-29 CARD/DD - Bartlett Supplies balance 6,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-25 FASTER PAYMENT IN - Greenway Stores INV8474 balance 9,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Meadowbank Care INV9668 balance 9,100.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£58,500",
+   "evidence": [
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 23,400 25,740",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 35,100 38,610",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "ST02/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "67",
+   "evidence": [
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 67 / 100",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "74, 74, 78",
+   "evidence": [
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 1,
+     "quote": "Priya Venn 74",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 1,
+     "quote": "Dominic Hart 74",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 1,
+     "quote": "Alma Rushworth 78",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  }
+ ],
+ "company_name": "Brindle Ridge Construction Ltd",
+ "company_number": "SY100002",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "ST02/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Brindle Ridge Construction Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£75,000",
+ "amount_requested_evidence": [
+  {
+   "document": "ST02/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 75,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company is a residential building and refurbishment contractor, trading for 5 years 0 months. Revenue is £351,000 and profit before tax is £32,500. Average bank balance is £8,033 and existing debt is £58,500. The rules found no hard failure, contradiction or senior trigger, so the application goes to standard review with the credit analyst. Look first at the debt of £58,500 against profit before tax of £32,500 and the average bank balance of £8,033.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £58,500 is larger than profit before tax of £32,500, so annual profit would not cover the current borrowings in one year.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 32,500 35,277",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 23,400 25,740",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 35,100 38,610",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Average bank balance of £8,033 is small next to existing debt of £58,500, which suggests limited cash cushion against current borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-29 CARD/DD - Bartlett Supplies balance 6,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-25 FASTER PAYMENT IN - Greenway Stores INV8474 balance 9,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST02/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Meadowbank Care INV9668 balance 9,100.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 23,400 25,740",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 35,100 38,610",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Company credit score of 67 is lower than all three director credit scores (74, 74, 78), so the company's own credit profile looks weaker than that of its directors.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 67 / 100",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 1,
+     "quote": "Priya Venn 74",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 1,
+     "quote": "Dominic Hart 74",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "ST02/credit_report.pdf",
+     "page": 1,
+     "quote": "Alma Rushworth 78",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "Revenue fell from £381,000 to £351,000. This is under the rule threshold, but it is still a decline the analyst may want to understand in the context of the existing debt.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 351,000 381,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 23,400 25,740",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 35,100 38,610",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 351,000 381,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST02/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 351,000 381,000",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:27:44+00:00",
+  "input_hashes": {
+   "accounts.pdf": "cad68eee4cb03097",
+   "application_form.pdf": "9e791062adee4e47",
+   "bank_statements.csv": "d17bb164e605ef58",
+   "companies_house_record.pdf": "96acac20c6d0409e",
+   "credit_report.pdf": "201899e66f2e21c5"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2741,
+    "output_tokens": 359,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3105,
+    "output_tokens": 644,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7193,
+    "output_tokens": 600,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 4847,
+    "output_tokens": 663,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2165,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1884,
+    "output_tokens": 478,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "ST02_sector_1",
+   "ST02_sector_2",
+   "ST02_review_1"
+  ]
+ }
+}

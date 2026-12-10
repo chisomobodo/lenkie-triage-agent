@@ -1,0 +1,590 @@
+{
+ "pack_id": "ST07",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "revenue fall is within 10% of the 20% limit"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST07/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "ST07/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£200,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 200,000 250,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 2,
+     "quote": "Imran Okafor-Bell None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 2,
+     "quote": "Tessa Marlowe None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 2,
+     "quote": "Gareth Quill None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST07/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "ST07/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Bespoke joinery and fitted furniture",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£4,367",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "ST07/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 CARD/DD - Holm Wholesale balance 3,900.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-27 FASTER PAYMENT IN - Greenway Stores INV5347 balance 5,400.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Stratton Materials balance 3,800.00",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "20.0% fall (£250,000 to £200,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 200,000 250,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 200,000 250,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "ST07/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £200,000 vs annualised bank inflows £195,000 (2.5% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£200,000",
+   "evidence": [
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 200,000 250,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£14,000",
+   "evidence": [
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 14,000 17,500",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£4,367",
+   "evidence": [
+    {
+     "document": "ST07/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 CARD/DD - Holm Wholesale balance 3,900.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-27 FASTER PAYMENT IN - Greenway Stores INV5347 balance 5,400.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Stratton Materials balance 3,800.00",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£17,000",
+   "evidence": [
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 6,800 7,480",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 10,200 11,220",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "ST07/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "58",
+   "evidence": [
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 58 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "64, 81, 83",
+   "evidence": [
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 1,
+     "quote": "Imran Okafor-Bell 64",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 1,
+     "quote": "Tessa Marlowe 81",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 1,
+     "quote": "Gareth Quill 83",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Pellam Joinery Ltd",
+ "company_number": "SY100007",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "ST07/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Pellam Joinery Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£60,000",
+ "amount_requested_evidence": [
+  {
+   "document": "ST07/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 60,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company is a bespoke joinery and fitted furniture business, trading for 5 years, with revenue of £200,000, profit before tax of £14,000 and existing debt of £17,000. The rules route it to standard review because no hard failure, contradiction or senior trigger was found. The analyst should first look at the revenue fall from £250,000 to £200,000, which sits right at the limit, and at how the £17,000 of debt compares with profit and bank balance.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £17,000 is larger than profit before tax of £14,000, so annual profit alone would not clear the borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 14,000 17,500",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 6,800 7,480",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 10,200 11,220",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The revenue fall from £250,000 to £200,000 is 20.0%, exactly at the 20% threshold. It passes the rule but has no margin, so the reason for the fall is worth understanding.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 200,000 250,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 200,000 250,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 200,000 250,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Average bank balance of £4,367 is well below existing debt of £17,000, which suggests limited cash cover for the borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST07/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 CARD/DD - Holm Wholesale balance 3,900.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-27 FASTER PAYMENT IN - Greenway Stores INV5347 balance 5,400.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Stratton Materials balance 3,800.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 6,800 7,480",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 10,200 11,220",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The company credit score of 58 is noticeably lower than the director scores of 64, 81 and 83, so the company's own credit profile looks weaker than its directors'.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 58 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 1,
+     "quote": "Imran Okafor-Bell 64",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 1,
+     "quote": "Tessa Marlowe 81",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "ST07/credit_report.pdf",
+     "page": 1,
+     "quote": "Gareth Quill 83",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:34+00:00",
+  "input_hashes": {
+   "accounts.pdf": "be570517d269c04e",
+   "application_form.pdf": "69bded2eec392aa4",
+   "bank_statements.pdf": "c0f12747a0ee1ea6",
+   "companies_house_record.pdf": "51b6f132080f132b",
+   "credit_report.pdf": "f75814091ab7a133"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2734,
+    "output_tokens": 357,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3108,
+    "output_tokens": 621,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7195,
+    "output_tokens": 627,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 15833,
+    "output_tokens": 7138,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5212,
+    "output_tokens": 688,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2153,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1886,
+    "output_tokens": 877,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "ST07_sector_1",
+   "ST07_sector_2",
+   "ST07_review_1"
+  ]
+ }
+}

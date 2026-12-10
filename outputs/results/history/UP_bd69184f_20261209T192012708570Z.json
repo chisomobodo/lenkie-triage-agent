@@ -1,0 +1,527 @@
+{
+ "pack_id": "UP_bd69184f",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_bd69184f/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_bd69184f/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "105",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2018-02-11\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£540,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 540,000 515,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "fail",
+   "value": "£12,400",
+   "threshold": "£5,000",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "company ccj: {\"date\": \"2026-07-18\", \"amount\": 12400, \"status\": \"unsatisfied\"}",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": "unsatisfied against Westmoor Roofing Ltd"
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_bd69184f/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_bd69184f/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Roofing activities\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£14,420",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS CREDIT STERLING HOMES INV2475 balance 13,225.12",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_bd69184f/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-29 FPS CREDIT STERLING HOMES INV7868 balance 17,509.68",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_bd69184f/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-29 FPS CREDIT HOLLIS GROUP INV1837 balance 12,523.80",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 4.9% (£515,000 to £540,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 540,000 515,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 540,000 515,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-02-28",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £540,000 vs annualised bank inflows £605,576 (12.1% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£540,000",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 540,000 515,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£35,802",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": 1,
+     "quote": "Operating profit 35,802 32,222",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£14,420",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS CREDIT STERLING HOMES INV2475 balance 13,225.12",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_bd69184f/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-29 FPS CREDIT STERLING HOMES INV7868 balance 17,509.68",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_bd69184f/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-29 FPS CREDIT HOLLIS GROUP INV1837 balance 12,523.80",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "8 years 9 months (105 months)",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2018-02-11\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "28",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 28",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "873, 660",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 873",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 660",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Westmoor Roofing Ltd",
+ "company_number": "TS463352",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_bd69184f/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Westmoor Roofing Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£35,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_bd69184f/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 35000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "the company carries out roofing activities and has traded for 8 years 9 months. Revenue is £540,000, profit before tax is £35,802 and average bank balance is £14,420. The rules flag the application for decline because of an unsatisfied county court judgment of £12,400 against the company, above the £5,000 threshold. All other hard rules pass. The analyst should first check the judgment's details, including when it was issued and why it remains unsatisfied.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "The company credit score of 28 sits far apart from the director credit scores of 873 and 660. The company's own file looks much weaker than the directors' personal files, and the cause is not explained by the rule results.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 28",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 873",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 660",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "The unsatisfied judgment of £12,400 is large when set against profit before tax of £35,802. This shows the unpaid amount is a sizeable share of a year's profit, which may point to cash pressure.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": 1,
+     "quote": "Operating profit 35,802 32,222",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bd69184f/credit_report.json",
+     "page": null,
+     "quote": "company ccj: {\"date\": \"2026-07-18\", \"amount\": 12400, \"status\": \"unsatisfied\"}",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "Existing debt is not available, so total borrowings cannot be compared with revenue of £540,000 or profit before tax of £35,802. The judgment may not be the only unseen obligation.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 540,000 515,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": 1,
+     "quote": "Operating profit 35,802 32,222",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_bd69184f/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: unsatisfied CCJs totalling £12,400 in the last 12 months exceed the £5,000 limit (UP_bd69184f/credit_report.json, page unknown)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: County court judgments",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T19:20:12+00:00",
+  "input_hashes": {
+   "accounts.pdf": "3820676d9134908c",
+   "application.json": "586c4e898e340699",
+   "bank_statement.csv": "b6503692981a849e",
+   "companies_house.json": "1b377309896a8d94",
+   "credit_report.json": "332d0abe71287a3d"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3704,
+    "output_tokens": 560,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2251,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1911,
+    "output_tokens": 1144,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

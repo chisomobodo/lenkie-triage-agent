@@ -1,0 +1,502 @@
+{
+ "pack_id": "UP_39365836",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_39365836/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_39365836/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "62",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_39365836/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2021-09-01\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£760,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 760,000 690,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_39365836/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_39365836/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_39365836/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "fail",
+   "value": "gambling (read from the Companies House record)",
+   "threshold": "not in an excluded sector",
+   "evidence": [
+    {
+     "document": "UP_39365836/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Gambling and betting activities\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£56,342",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_39365836/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-29 FPS CREDIT STERLING HOMES INV6457 balance 58,198.06",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_39365836/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-30 FPS OAKWAY MATERIALS balance 56,784.96",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_39365836/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-29 FPS CREDIT FENWICK ESTATES INV5735 balance 54,043.95",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 10.1% (£690,000 to £760,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 760,000 690,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 760,000 690,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £760,000 vs annualised bank inflows £807,991 (6.3% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£760,000",
+   "evidence": [
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 760,000 690,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£56,342",
+   "evidence": [
+    {
+     "document": "UP_39365836/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-29 FPS CREDIT STERLING HOMES INV6457 balance 58,198.06",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_39365836/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-30 FPS OAKWAY MATERIALS balance 56,784.96",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_39365836/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-29 FPS CREDIT FENWICK ESTATES INV5735 balance 54,043.95",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 2 months (62 months)",
+   "evidence": [
+    {
+     "document": "UP_39365836/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2021-09-01\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "68",
+   "evidence": [
+    {
+     "document": "UP_39365836/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 68",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "815, 692",
+   "evidence": [
+    {
+     "document": "UP_39365836/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 815",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_39365836/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 692",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Lucky Lantern Media Ltd",
+ "company_number": "TS471271",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_39365836/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Lucky Lantern Media Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£50,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_39365836/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 50000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company's Companies House record describes gambling and betting activities. Revenue is £760,000, average bank balance is £56,342, and it has traded for 62 months. It passes every other hard rule and all soft rules, but fails the excluded sector rule, so the rules flag the application for decline. The analyst should first look at the Companies House description that triggered the sector rule.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Profit before tax and existing debt are both not available, so the file cannot show how revenue of £760,000 compares with profit or borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 760,000 690,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_39365836/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The company credit score of 68 sits alongside much higher director scores of 815 and 692. The two directors also differ noticeably from each other. The figures look odd together and are worth a check.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_39365836/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 68",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_39365836/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 815",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_39365836/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 692",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: the business description indicates an excluded sector (gambling (read from the Companies House record)) (UP_39365836/companies_house.json, page unknown)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: Excluded sector",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T18:53:43+00:00",
+  "input_hashes": {
+   "accounts.pdf": "cc966a853ff917e0",
+   "application.json": "4fe90834d82709ac",
+   "bank_statement.csv": "72315e2ec8b295a5",
+   "companies_house.json": "4cc7609a27762818",
+   "credit_report.json": "01e34124025fbd01"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3707,
+    "output_tokens": 545,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "yes",
+    "yes"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "live",
+    "live"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2256,
+   "source": "live",
+   "usage": {
+    "input_tokens": 1907,
+    "output_tokens": 758,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

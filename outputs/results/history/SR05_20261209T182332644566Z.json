@@ -1,0 +1,579 @@
+{
+ "pack_id": "SR05",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: senior review",
+ "routed_to": "Senior analyst or credit manager",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: bank statements"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "SR05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£1,000,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 1,000,000 950,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 2,
+     "quote": "Bea Lindqvist None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 2,
+     "quote": "Rafi Calloway None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 2,
+     "quote": "Nora Ashdown None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR05/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Business support and facilities services",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£22,633",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 DD - COMMERCIAL RENT balance 19,400.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 CARD/DD - Holm Wholesale balance 28,000.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Ainsley Parts balance 20,500.00",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 5.3% (£950,000 to £1,000,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 1,000,000 950,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 1,000,000 950,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "SR05/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "fail",
+   "value": "accounts revenue £1,000,000 vs annualised bank inflows £200,000 (80.0% apart)",
+   "threshold": "over 25% apart",
+   "evidence": [
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 1,000,000 950,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£1,000,000",
+   "evidence": [
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 1,000,000 950,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£90,000",
+   "evidence": [
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 90,000 85,500",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£22,633",
+   "evidence": [
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 DD - COMMERCIAL RENT balance 19,400.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 CARD/DD - Holm Wholesale balance 28,000.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Ainsley Parts balance 20,500.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£24,500",
+   "evidence": [
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 9,800 10,780",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 14,700 16,170",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "SR05/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "67",
+   "evidence": [
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 67 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "85, 67, 70",
+   "evidence": [
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 1,
+     "quote": "Bea Lindqvist 85",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 1,
+     "quote": "Rafi Calloway 67",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 1,
+     "quote": "Nora Ashdown 70",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Garrow Point Services Ltd",
+ "company_number": "SY100016",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "SR05/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Garrow Point Services Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£80,000",
+ "amount_requested_evidence": [
+  {
+   "document": "SR05/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 80,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company provides business support and facilities services. It has traded for 5 years 0 months, with revenue of £1,000,000 and profit before tax of £90,000. All hard and soft rules pass, but the accounts revenue of £1,000,000 is 80.0% apart from annualised bank inflows of £200,000, so the rules refer the case for senior review. Start by establishing why the accounts and bank statements disagree, for example whether the statements cover every trading account.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £24,500 is larger than the average bank balance of £22,633, so the average balance would not cover the borrowings.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 DD - COMMERCIAL RENT balance 19,400.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 CARD/DD - Holm Wholesale balance 28,000.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Ainsley Parts balance 20,500.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 9,800 10,780",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 14,700 16,170",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The average bank balance of £22,633 is very small next to accounts revenue of £1,000,000. This sits oddly with a business of that size and may show that the statements supplied do not show all trading activity.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR05/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 1,000,000 950,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-30 DD - COMMERCIAL RENT balance 19,400.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-30 CARD/DD - Holm Wholesale balance 28,000.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "SR05/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Ainsley Parts balance 20,500.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "The company credit score of 67 is below one director score of 85 and level with another director score of 67. The director scores of 85, 67 and 70 vary widely.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 67 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 1,
+     "quote": "Bea Lindqvist 85",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 1,
+     "quote": "Rafi Calloway 67",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR05/credit_report.pdf",
+     "page": 1,
+     "quote": "Nora Ashdown 70",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "contradiction: Accounts vs bank comparison",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:32+00:00",
+  "input_hashes": {
+   "accounts.pdf": "f77cac5cb3b2e162",
+   "application_form.pdf": "7d004ce5ea49d8d3",
+   "bank_statements.pdf": "cdf2d0799d9eed42",
+   "companies_house_record.pdf": "35cdb3a4c16a8ddd",
+   "credit_report.pdf": "6710a6e8c411d5a6"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2728,
+    "output_tokens": 343,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3106,
+    "output_tokens": 646,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7175,
+    "output_tokens": 605,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 10368,
+    "output_tokens": 6546,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5208,
+    "output_tokens": 680,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2210,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1904,
+    "output_tokens": 861,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "SR05_sector_1",
+   "SR05_sector_2",
+   "SR05_review_1"
+  ]
+ }
+}

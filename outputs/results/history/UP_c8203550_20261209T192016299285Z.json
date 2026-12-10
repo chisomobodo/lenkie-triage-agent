@@ -1,0 +1,504 @@
+{
+ "pack_id": "UP_c8203550",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "low",
+ "confidence_reasons": [
+  "hard rule not assessed: Average month-end balance",
+  "extraction stayed inconsistent for: bank statements",
+  "scanned document read by the model: bank statements",
+  "Accounts vs bank comparison was not done",
+  "Returned payments was not assessed",
+  "Other lenders was not assessed",
+  "HMRC arrears evidence was not assessed"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_c8203550/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_c8203550/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "116",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_c8203550/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2017-03-27\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£520,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 520,000 498,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_c8203550/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_c8203550/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Manufacture of bread; fresh pastry goods and cakes\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "fewer than 3 month-end balances"
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 4.4% (£498,000 to £520,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 520,000 498,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 520,000 498,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "bank statement not available or its lines were not tagged"
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "bank statement not available or its lines were not tagged"
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "bank statement not available or its lines were not tagged"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: revenue, dates or at least 3 months of bank data missing"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "Average month-end balance: Not assessed. Needed: bank statements (received but its extraction was inconsistent). Reason: fewer than 3 month-end balances.",
+  "Returned payments: Not assessed. Needed: bank statements (received but its extraction was inconsistent). Reason: bank statement not available or its lines were not tagged.",
+  "Other lenders: Not assessed. Needed: bank statements (received but its extraction was inconsistent). Reason: bank statement not available or its lines were not tagged.",
+  "HMRC arrears evidence: Not assessed. Needed: bank statements (received but its extraction was inconsistent). Reason: bank statement not available or its lines were not tagged.",
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (received), bank statements (received but its extraction was inconsistent). Reason: skipped: revenue, dates or at least 3 months of bank data missing."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£520,000",
+   "evidence": [
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 520,000 498,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": null,
+   "evidence": []
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "9 years 8 months (116 months)",
+   "evidence": [
+    {
+     "document": "UP_c8203550/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2017-03-27\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "70",
+   "evidence": [
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 70",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "578, 714",
+   "evidence": [
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 578",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 714",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Tidewater Bakery Ltd",
+ "company_number": "TS542542",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_c8203550/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Tidewater Bakery Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£35,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_c8203550/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 35000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is a private limited company that makes bread, fresh pastry goods and cakes. It has traded for 9 years 8 months, with revenue of £520,000, up from £498,000. All hard rules that could be tested passed. The rules gave a standard review at low confidence because bank statement extraction was inconsistent, so the balance, returned payment, other lender and HMRC arrears checks could not be done. The analyst should first get usable bank data, then look at the credit scores.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "System note: bank statements needs a manual read (extraction stayed inconsistent after a retry)",
+   "source": "system",
+   "evidence": []
+  },
+  {
+   "text": "The two director credit scores are far apart: 578 and 714. The lower score of 578 may point to personal credit concerns about one director that no rule has tested.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 578",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 714",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "The company credit score is 70, shown beside director scores of 578 and 714. The facts give no scale or band for these numbers, so the analyst should check how the company score compares with the director scores.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 70",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 578",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_c8203550/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 714",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "text": "Profit before tax and existing debt are both unavailable. Affordability and borrowing cannot be set against revenue of £520,000 until these figures are obtained.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 520,000 498,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_c8203550/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T19:20:16+00:00",
+  "input_hashes": {
+   "accounts.pdf": "9805e68e2e7482e0",
+   "application.json": "6e1d0ab1f6771228",
+   "bank_statement_scan.pdf": "03abf6c75473b6fd",
+   "companies_house.json": "fad99447a3df9964",
+   "credit_report.json": "dc06c8baf27819a3"
+  },
+  "notes": [
+   "bank_statements: reader status inconsistent: [\"schema/format error: 1 validation error for Model\\ntransactions\\n  Field required [type=missing, input_value={'readable': True, 'closing_balances': []}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\"]"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3704,
+    "output_tokens": 545,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {
+    "input_tokens": 8828,
+    "output_tokens": 16000,
+    "stop_reason": "max_tokens",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "eba74821fec6"
+   },
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 3245,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 2224,
+    "output_tokens": 884,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

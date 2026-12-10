@@ -1,0 +1,531 @@
+{
+ "pack_id": "UP_1aec982b",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: senior review",
+ "routed_to": "Senior analyst or credit manager",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "bank line tagging was uncertain (model and keyword tags disagreed, or lines could not be tagged)",
+  "Accounts vs bank comparison was not done"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_1aec982b/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1aec982b/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "150",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2014-05-19\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£2,100,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 2,100,000 2,000,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1aec982b/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_1aec982b/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_1aec982b/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Machining\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£118,935",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS CREDIT STERLING HOMES INV8450 balance 113,911.77",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1aec982b/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-31 FPS PRIMEFLOW DISTRIBUTION balance 123,302.35",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1aec982b/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-30 FPS CREDIT BLAKE & CO INV3294 balance 119,590.86",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 5.0% (£2,000,000 to £2,100,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 2,100,000 2,000,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 2,100,000 2,000,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "fail",
+   "value": "period ended 2025-06-30",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: accounts are too old to compare with the bank data"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [
+  "accounts_age"
+ ],
+ "not_assessed": [
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (received), bank statements (received). Reason: skipped: accounts are too old to compare with the bank data."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£2,100,000",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 2,100,000 2,000,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£118,935",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-30 FPS CREDIT STERLING HOMES INV8450 balance 113,911.77",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1aec982b/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-31 FPS PRIMEFLOW DISTRIBUTION balance 123,302.35",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1aec982b/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-30 FPS CREDIT BLAKE & CO INV3294 balance 119,590.86",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "12 years 6 months (150 months)",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2014-05-19\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "76",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 76",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "671, 826",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 671",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1aec982b/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 826",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Penmar Precision Engineering Ltd",
+ "company_number": "TS447514",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_1aec982b/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Penmar Precision Engineering Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£120,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_1aec982b/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 120000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company is a machining business trading for 12 years 6 months, with revenue of £2,100,000 (up from £2,000,000) and an average bank balance of £118,935. All hard rules pass. The rules refer it for senior review because the amount of £120,000 is over £100,000. The accounts are for the period ended 2025-06-30, so they were not compared with the bank data. Start with that skipped comparison, then the missing profit and debt figures.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Profit before tax and existing debt are both not available. Against revenue of £2,100,000 and a requested £120,000, the analyst cannot see what profit is available to repay the loan or what borrowings already exist.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 2,100,000 2,000,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The revenue figures (£2,000,000 to £2,100,000) cannot be checked against the bank data, because the accounts comparison was skipped. The accounts period ended 2025-06-30, so the reported growth is unverified and may not reflect current trading.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 2,100,000 2,000,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 2,100,000 2,000,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 2,100,000 2,000,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_1aec982b/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The two directors' credit scores are far apart (671 and 826). The analyst may want to see what lies behind the lower score.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_1aec982b/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 671",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_1aec982b/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 826",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": true,
+  "routing_reason": "amount £120,000 is over £100,000",
+  "downgraded_rules": [],
+  "soft_flag_count": 1,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T22:23:15+00:00",
+  "input_hashes": {
+   "accounts.pdf": "eac2d503cc7fb529",
+   "application.json": "79b1f9f3ce786c15",
+   "bank_statement.csv": "25870463ae3072f5",
+   "companies_house.json": "217c0ceff7f8d50e",
+   "credit_report.json": "3b0589b88eb16372"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3717,
+    "output_tokens": 711,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2384,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1948,
+    "output_tokens": 876,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

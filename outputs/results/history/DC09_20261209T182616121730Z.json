@@ -1,0 +1,531 @@
+{
+ "pack_id": "DC09",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: bank statements"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "DC09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£586,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 586,000 651,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "DC09/credit_report.pdf",
+     "page": 2,
+     "quote": "Colm Aldridge None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC09/credit_report.pdf",
+     "page": 2,
+     "quote": "Sunita Pryce None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC09/credit_report.pdf",
+     "page": 2,
+     "quote": "Wesley Thorne None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "DC09/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Contract catering",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "fail",
+   "value": "-£3,000",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "DC09/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Wyndham Events INV2503 balance -4,200.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC09/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-28 PAYROLL - STAFF WAGES balance -1,800.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC09/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Hollin Estates INV8810 balance -3,000.00",
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "10.0% fall (£651,000 to £586,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 586,000 651,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 586,000 651,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "DC09/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £586,000 vs annualised bank inflows £588,000 (0.3% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£586,000",
+   "evidence": [
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 586,000 651,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£44,000",
+   "evidence": [
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 44,000 48,880",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "-£3,000",
+   "evidence": [
+    {
+     "document": "DC09/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Wyndham Events INV2503 balance -4,200.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC09/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-28 PAYROLL - STAFF WAGES balance -1,800.00",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "DC09/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Hollin Estates INV8810 balance -3,000.00",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£53,500",
+   "evidence": [
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 21,400 23,540",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 32,100 35,310",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "DC09/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "83",
+   "evidence": [
+    {
+     "document": "DC09/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 83 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "78, 83, 81",
+   "evidence": [
+    {
+     "document": "DC09/credit_report.pdf",
+     "page": 1,
+     "quote": "Colm Aldridge 78",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC09/credit_report.pdf",
+     "page": 1,
+     "quote": "Sunita Pryce 83",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC09/credit_report.pdf",
+     "page": 1,
+     "quote": "Wesley Thorne 81",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Marsh End Catering Ltd",
+ "company_number": "SY100033",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "DC09/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Marsh End Catering Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£30,000",
+ "amount_requested_evidence": [
+  {
+   "document": "DC09/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 30,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company provides contract catering and has traded for 60 months. Revenue is £586,000, profit before tax is £44,000 and existing debt is £53,500. The rules flag the application for decline because the average month-end balance is -£3,000, against a threshold of above £0. All other hard rules and all soft rules pass. The analyst should first look at the bank statements to see why the balance is negative.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £53,500 is larger than profit before tax of £44,000, so a year of pre-tax profit would not cover current borrowings. This is not covered by any rule result.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 44,000 48,880",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 21,400 23,540",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "DC09/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 32,100 35,310",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: the average of the last three month-end balances is -£3,000, which is not positive (DC09/bank_statements.pdf, page 4)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: Average month-end balance",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T18:26:16+00:00",
+  "input_hashes": {
+   "accounts.pdf": "c74bcb8a15bed518",
+   "application_form.pdf": "cdd58bce78ee722c",
+   "bank_statements.pdf": "b070c04f2869a172",
+   "companies_house_record.pdf": "237e52ca62449f39",
+   "credit_report.pdf": "44ffa88c759e01f9"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2725,
+    "output_tokens": 337,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3105,
+    "output_tokens": 644,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7163,
+    "output_tokens": 614,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 10368,
+    "output_tokens": 7571,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5206,
+    "output_tokens": 676,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {
+   "average_balance": {
+    "verdict": "agree",
+    "why": "",
+    "calls": [
+     "DC09_second_average_balance_2026-08_p4",
+     "DC09_second_average_balance_2026-09_p5",
+     "DC09_second_average_balance_2026-10_p6"
+    ],
+    "source": [
+     "saved",
+     "saved",
+     "saved"
+    ],
+    "first": {
+     "2026-08-31": -4200.0,
+     "2026-09-30": -1800.0,
+     "2026-10-31": -3000.0
+    },
+    "reread": {
+     "2026-08-31": -4200.0,
+     "2026-09-30": -1800.0,
+     "2026-10-31": -3000.0
+    }
+   }
+  },
+  "review": {
+   "input_chars": 2156,
+   "source": "live",
+   "usage": {
+    "input_tokens": 1889,
+    "output_tokens": 730,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "DC09_sector_1",
+   "DC09_sector_2",
+   "DC09_second_average_balance_2026-08_p4",
+   "DC09_second_average_balance_2026-09_p5",
+   "DC09_second_average_balance_2026-10_p6"
+  ]
+ }
+}

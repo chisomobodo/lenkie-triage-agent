@@ -1,0 +1,530 @@
+{
+ "pack_id": "RI06",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Request more info",
+ "routed_to": "Applicant or broker (document request drafted)",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "scanned document read by the model: accounts"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "RI06/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI06/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "RI06/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "unknown",
+   "value": null,
+   "threshold": "£150,000",
+   "evidence": [],
+   "note": "no revenue figure"
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "RI06/credit_report.pdf",
+     "page": 2,
+     "quote": "Joss Penhallow None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI06/credit_report.pdf",
+     "page": 2,
+     "quote": "Mira Lockhart None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI06/credit_report.pdf",
+     "page": 2,
+     "quote": "Ellis Verity None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "RI06/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "RI06/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Interior fit-out contractor",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£11,833",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "RI06/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Summit Office Supplies INV6296 balance 14,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI06/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD/DD - Bartlett Supplies balance 9,800.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI06/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Wyndham Events INV4002 balance 11,500.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "two years of revenue not available"
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "RI06/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "unknown",
+   "value": null,
+   "threshold": null,
+   "evidence": [],
+   "note": "skipped: revenue, dates or at least 3 months of bank data missing"
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [
+  "Annual revenue minimum: Not assessed. Needed: accounts (received), bank statements (received). Reason: no revenue figure.",
+  "Revenue fall: Not assessed. Needed: accounts (received). Reason: two years of revenue not available.",
+  "Accounts vs bank comparison: Not assessed. Needed: accounts (received), bank statements (received). Reason: skipped: revenue, dates or at least 3 months of bank data missing."
+ ],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": null,
+   "evidence": [
+    {
+     "document": "RI06/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "RI06/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£11,833",
+   "evidence": [
+    {
+     "document": "RI06/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Summit Office Supplies INV6296 balance 14,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI06/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD/DD - Bartlett Supplies balance 9,800.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI06/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Wyndham Events INV4002 balance 11,500.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£57,000",
+   "evidence": [
+    {
+     "document": "RI06/accounts.pdf",
+     "page": 2,
+     "quote": "Bank loans due within one year 22,800 25,080",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "RI06/accounts.pdf",
+     "page": 2,
+     "quote": "Bank loans due after more than one year 34,200 37,620",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "RI06/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "69",
+   "evidence": [
+    {
+     "document": "RI06/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 69 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "73, 76, 74",
+   "evidence": [
+    {
+     "document": "RI06/credit_report.pdf",
+     "page": 1,
+     "quote": "Joss Penhallow 73",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI06/credit_report.pdf",
+     "page": 1,
+     "quote": "Mira Lockhart 76",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "RI06/credit_report.pdf",
+     "page": 1,
+     "quote": "Ellis Verity 74",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Harrow Beck Interiors Ltd",
+ "company_number": "SY100024",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "RI06/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Harrow Beck Interiors Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£45,000",
+ "amount_requested_evidence": [
+  {
+   "document": "RI06/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 45,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "the company is an interior fit-out contractor, trading for 5 years 0 months (60 months), with a company credit score of 69 and director scores of 73, 76 and 74. Average bank balance is £11,833; existing debt is £57,000. Revenue and profit before tax are not available, so the rules could not assess the £150,000 revenue minimum, revenue fall or the accounts-versus-bank comparison. The rules request accounts showing turnover. Look first at whether the accounts received omit turnover.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £57,000 cannot be set against revenue or profit before tax because neither figure is available, so the debt burden and repayment capacity are unclear. The average bank balance of £11,833 is small next to that debt.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "RI06/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "RI06/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "RI06/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-31 FASTER PAYMENT IN - Summit Office Supplies INV6296 balance 14,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI06/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD/DD - Bartlett Supplies balance 9,800.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI06/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 FASTER PAYMENT IN - Wyndham Events INV4002 balance 11,500.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "RI06/accounts.pdf",
+     "page": 2,
+     "quote": "Bank loans due within one year 22,800 25,080",
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "RI06/accounts.pdf",
+     "page": 2,
+     "quote": "Bank loans due after more than one year 34,200 37,620",
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  },
+  {
+   "text": "The latest accounts period ended 2026-03-31, yet no turnover or profit figures could be taken from them. This is unusual for filed accounts and may mean a limited-detail or abridged set, so the document type is worth checking.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "RI06/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "RI06/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    },
+    {
+     "document": "RI06/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "not_checkable_scan"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [
+   "Please provide accounts that show turnover (revenue); the accounts we received do not."
+  ],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "Please provide accounts that show turnover (revenue); the accounts we received do not.",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:31+00:00",
+  "input_hashes": {
+   "accounts.pdf": "25cf76f698e38482",
+   "application_form.pdf": "4fd89ae59d7ce98e",
+   "bank_statements.csv": "1ce2dc897ad9fe48",
+   "companies_house_record.pdf": "04e12067dd8b0162",
+   "credit_report.pdf": "42b0f903c04f7f95"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2733,
+    "output_tokens": 354,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3107,
+    "output_tokens": 648,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 4941,
+    "output_tokens": 559,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5210,
+    "output_tokens": 675,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2666,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 2039,
+    "output_tokens": 419,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "RI06_sector_1",
+   "RI06_sector_2",
+   "RI06_review_1"
+  ]
+ }
+}

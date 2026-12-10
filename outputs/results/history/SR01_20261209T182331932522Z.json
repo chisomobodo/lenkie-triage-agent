@@ -1,0 +1,574 @@
+{
+ "pack_id": "SR01",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: senior review",
+ "routed_to": "Senior analyst or credit manager",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "amount £100,001 is within 10% of the £100,000 senior-review limit"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "SR01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£687,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 687,000 715,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 2,
+     "quote": "Joss Penhallow None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 2,
+     "quote": "Mira Lockhart None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 2,
+     "quote": "Ellis Verity None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR01/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Food manufacturing and distribution",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£25,233",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "SR01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Norcross Distribution balance 26,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 FASTER PAYMENT IN - Oakfield Services INV5025 balance 21,700.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Stratton Materials balance 27,400.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "3.9% fall (£715,000 to £687,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 687,000 715,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 687,000 715,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "SR01/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £687,000 vs annualised bank inflows £705,000 (2.6% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£687,000",
+   "evidence": [
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 687,000 715,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£56,500",
+   "evidence": [
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 56,500 58,802",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£25,233",
+   "evidence": [
+    {
+     "document": "SR01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Norcross Distribution balance 26,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 FASTER PAYMENT IN - Oakfield Services INV5025 balance 21,700.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Stratton Materials balance 27,400.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£54,000",
+   "evidence": [
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 21,600 23,760",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 32,400 35,640",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "SR01/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "64",
+   "evidence": [
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 64 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "68, 67, 66",
+   "evidence": [
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 1,
+     "quote": "Joss Penhallow 68",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 1,
+     "quote": "Mira Lockhart 67",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 1,
+     "quote": "Ellis Verity 66",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Oakhaven Foods Ltd",
+ "company_number": "SY100012",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "SR01/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Oakhaven Foods Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£100,001",
+ "amount_requested_evidence": [
+  {
+   "document": "SR01/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 100,001",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "the company is a private limited food manufacturing and distribution business, trading for 5 years, with revenue of £687,000 and profit before tax of £56,500. All hard and soft rules passed, and accounts and bank inflows agree. The rules refer the application for senior review only because the amount of £100,001 is over £100,000. The analyst should first look at how that amount compares with profit before tax of £56,500, existing debt of £54,000 and the average bank balance of £25,233.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "The amount of £100,001 is larger than profit before tax of £56,500, so the request exceeds a full year of profit shown in the accounts.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 56,500 58,802",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Existing debt of £54,000 is close to profit before tax of £56,500, so current borrowings already take up nearly all of one year's profit before any new lending.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 21,600 23,760",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 32,400 35,640",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 56,500 58,802",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The average bank balance of £25,233 is lower than existing debt of £54,000 and well below the amount of £100,001, so cash held at month-ends is small next to the borrowings involved.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Norcross Distribution balance 26,600.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 FASTER PAYMENT IN - Oakfield Services INV5025 balance 21,700.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR01/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Stratton Materials balance 27,400.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 21,600 23,760",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 32,400 35,640",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The company credit score of 64 is lower than all three director credit scores (68, 67, 66), so the business scores slightly weaker than its directors.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 64 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 1,
+     "quote": "Joss Penhallow 68",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 1,
+     "quote": "Mira Lockhart 67",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR01/credit_report.pdf",
+     "page": 1,
+     "quote": "Ellis Verity 66",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": true,
+  "routing_reason": "amount £100,001 is over £100,000",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:31+00:00",
+  "input_hashes": {
+   "accounts.pdf": "313b14a29563b4bf",
+   "application_form.pdf": "4b0566fc98182d3f",
+   "bank_statements.csv": "90e744932d6eb22d",
+   "companies_house_record.pdf": "6ad03bda6ba6a170",
+   "credit_report.pdf": "38f3b1b43ef90de5"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2734,
+    "output_tokens": 351,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3105,
+    "output_tokens": 644,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7171,
+    "output_tokens": 600,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5206,
+    "output_tokens": 637,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2143,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1880,
+    "output_tokens": 942,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "SR01_sector_1",
+   "SR01_sector_2",
+   "SR01_review_1"
+  ]
+ }
+}

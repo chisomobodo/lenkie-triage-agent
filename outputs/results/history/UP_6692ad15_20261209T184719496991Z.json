@@ -1,0 +1,486 @@
+{
+ "pack_id": "UP_6692ad15",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Auto-decline",
+ "routed_to": "None (lead closed; plain-English reason drafted)",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "revenue £149,200 is within 10% of the £150,000 minimum"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_6692ad15/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_6692ad15/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "66",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2021-05-10\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "fail",
+   "value": "£149,200",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 149,200 141,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_6692ad15/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_6692ad15/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Unlicensed restaurants and cafes\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£11,366",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-29 SUMUP PAYOUT balance 9,543.03",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_6692ad15/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-31 SUMUP PAYOUT balance 12,370.46",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_6692ad15/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-29 SUMUP PAYOUT balance 12,183.12",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 5.8% (£141,000 to £149,200)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 149,200 141,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 149,200 141,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-04-30",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £149,200 vs annualised bank inflows £155,000 (3.9% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£149,200",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 149,200 141,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£11,366",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-09-29 SUMUP PAYOUT balance 9,543.03",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_6692ad15/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-10-31 SUMUP PAYOUT balance 12,370.46",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_6692ad15/bank_statement.csv",
+     "page": 1,
+     "quote": "2026-11-29 SUMUP PAYOUT balance 12,183.12",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 6 months (66 months)",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2021-05-10\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "57",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 57",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "588",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 588",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "Little Fern Cafe Ltd",
+ "company_number": "TS518785",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_6692ad15/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"Little Fern Cafe Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£15,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_6692ad15/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 15000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company runs unlicensed restaurants and cafes. It is a private limited company that has traded 66 months, with revenue of £149,200 and an average bank balance of £11,366. The rules flag the application for decline because revenue is below the £150,000 annual minimum. All other hard and soft rules and both cross-checks pass. The analyst should first look at the revenue figure against the threshold. They should then look at the missing profit before tax and existing debt figures.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Profit before tax and existing debt are both unavailable, so profit and borrowings cannot be compared with revenue of £149,200. The rules do not cover this gap.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 149,200 141,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_6692ad15/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The company credit score is 57 and the director credit score is 588. These are on different scales and the rules do not test them. The analyst should check which bands they fall into.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_6692ad15/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 57",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_6692ad15/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 588",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [
+   "Declined: annual revenue of £149,200 is below the £150,000 minimum (UP_6692ad15/accounts.pdf, page 1)."
+  ],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "confirmed hard-rule failure: Annual revenue minimum",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T18:47:19+00:00",
+  "input_hashes": {
+   "accounts.pdf": "2b545e91d2017359",
+   "application.json": "f30ad887ddbb0df1",
+   "bank_statement.csv": "76af0079e9440cc5",
+   "companies_house.json": "cd5dd3f580f4d4fd",
+   "credit_report.json": "334590599228ff4f"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3704,
+    "output_tokens": 545,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "live",
+    "live"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2237,
+   "source": "live",
+   "usage": {
+    "input_tokens": 1906,
+    "output_tokens": 931,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

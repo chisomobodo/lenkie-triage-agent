@@ -1,0 +1,612 @@
+{
+ "pack_id": "SR03",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: senior review",
+ "routed_to": "Senior analyst or credit manager",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "SR03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£225,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 225,000 300,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 2,
+     "quote": "Priya Venn None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 2,
+     "quote": "Dominic Hart None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 2,
+     "quote": "Alma Rushworth None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "SR03/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Pub and function venue",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£6,833",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Fairhaven Packaging balance 6,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD/DD - Stratton Materials balance 8,300.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Norcross Distribution balance 6,200.00",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "fail",
+   "value": "25.0% fall (£300,000 to £225,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 225,000 300,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 225,000 300,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "fail",
+   "value": "4",
+   "threshold": "4 or more",
+   "evidence": [
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-10 UNPAID DD - Norcross Distribution - INSUFFICIENT FUNDS",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-07 UNPAID DD - Norcross Distribution - INSUFFICIENT FUNDS",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-13 UNPAID DD - Norcross Distribution - INSUFFICIENT FUNDS",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-21 UNPAID DD - Holm Wholesale - INSUFFICIENT FUNDS",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "SR03/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £225,000 vs annualised bank inflows £220,000 (2.2% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [
+  "revenue_fall",
+  "returned_payments"
+ ],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£225,000",
+   "evidence": [
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 225,000 300,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£6,000",
+   "evidence": [
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 6,000 8,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£6,833",
+   "evidence": [
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Fairhaven Packaging balance 6,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD/DD - Stratton Materials balance 8,300.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Norcross Distribution balance 6,200.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£15,500",
+   "evidence": [
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 6,200 6,820",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 9,300 10,230",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "SR03/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "79",
+   "evidence": [
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 79 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "62, 62, 81",
+   "evidence": [
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 1,
+     "quote": "Priya Venn 62",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 1,
+     "quote": "Dominic Hart 62",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 1,
+     "quote": "Alma Rushworth 81",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "company_name": "Lyndale Hospitality Ltd",
+ "company_number": "SY100014",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "SR03/companies_house_record.pdf",
+   "page": 1,
+   "quote": "Company name Lyndale Hospitality Ltd",
+   "page_check": "confirmed"
+  }
+ ],
+ "amount_requested": "£60,000",
+ "amount_requested_evidence": [
+  {
+   "document": "SR03/application_form.pdf",
+   "page": 1,
+   "quote": "Amount requested GBP 60,000",
+   "page_check": "confirmed"
+  }
+ ],
+ "summary": {
+  "text": "The company is a pub and function venue, trading for 5 years 0 months, with revenue of £225,000 and profit before tax of £6,000. Average bank balance is £6,833 and existing debt is £15,500. All hard rules pass, but two soft flags were raised: a 25.0% revenue fall (£300,000 to £225,000) and 4 returned payments. The rules refer the application for senior review. The analyst should look first at the revenue fall and the returned payments.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "Existing debt of £15,500 is larger than profit before tax of £6,000, so profit alone would not cover the borrowings. The company would depend on other cash flow to service them.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 6,000 8,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 6,200 6,820",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 9,300 10,230",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Director credit scores are uneven: two directors score 62 and one scores 81. The company score is 79. The two lower personal scores sit below the company score, which is worth a closer look.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 79 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 1,
+     "quote": "Priya Venn 62",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 1,
+     "quote": "Dominic Hart 62",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/credit_report.pdf",
+     "page": 1,
+     "quote": "Alma Rushworth 81",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Average bank balance of £6,833 is small against revenue of £225,000 and existing debt of £15,500. It is above the £0 hard-rule threshold, but the balance is less than half the existing debt.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 225,000 300,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Fairhaven Packaging balance 6,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD/DD - Stratton Materials balance 8,300.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Norcross Distribution balance 6,200.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 6,200 6,820",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due after more than one year 9,300 10,230",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-08-28 CARD/DD - Fairhaven Packaging balance 6,000.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-09-30 CARD/DD - Stratton Materials balance 8,300.00",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "SR03/bank_statements.csv",
+     "page": 1,
+     "quote": "2026-10-31 CARD/DD - Norcross Distribution balance 6,200.00",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "2 soft flags: Revenue fall, Returned payments",
+  "downgraded_rules": [],
+  "soft_flag_count": 2,
+  "model": "claude-sonnet-5-5",
+  "mode": "replay",
+  "run_time": "2026-12-09T18:23:32+00:00",
+  "input_hashes": {
+   "accounts.pdf": "892944bae793cdcf",
+   "application_form.pdf": "c677ed26462bffe5",
+   "bank_statements.csv": "e25b8a4b287d885e",
+   "companies_house_record.pdf": "0ba67ec0f499a930",
+   "credit_report.pdf": "71da4cb23551efac"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2726,
+    "output_tokens": 345,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3104,
+    "output_tokens": 642,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7175,
+    "output_tokens": 600,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {},
+   "credit_report": {
+    "input_tokens": 5204,
+    "output_tokens": 666,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "application form"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2139,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1882,
+    "output_tokens": 450,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": [
+   "SR03_sector_1",
+   "SR03_sector_2",
+   "SR03_review_1"
+  ]
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "pack_id": "UP_0e027bb1",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: senior review",
+ "routed_to": "Senior analyst or credit manager",
+ "confidence": "medium",
+ "confidence_reasons": [
+  "bank line tagging was uncertain (model and keyword tags disagreed, or lines could not be tagged)"
+ ],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, England and Wales",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/companies_house.json",
+     "page": null,
+     "quote": "\"jurisdiction\": \"england-wales\"",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_0e027bb1/companies_house.json",
+     "page": null,
+     "quote": "\"type\": \"ltd\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "73",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2020-10-05\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£900,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 900,000 870,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_0e027bb1/credit_report.json",
+     "page": null,
+     "quote": "\"bankruptcy\": null, \"disqualified\": false",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/companies_house.json",
+     "page": null,
+     "quote": "\"company_status\": \"active\"",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector (read from the Companies House record)",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/companies_house.json",
+     "page": null,
+     "quote": "\"sic_descriptions\": [\"Public houses and bars\"]",
+     "page_check": "not_applicable"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£55,673",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 4,
+     "quote": "2026-09-30 CARD SETTLEMENT WORLDPAY balance 59,490.57",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 5,
+     "quote": "2026-10-31 FPS PRIMEFLOW DISTRIBUTION balance 56,735.19",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 6,
+     "quote": "2026-11-30 CARD SETTLEMENT WORLDPAY balance 50,794.33",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 3.4% (£870,000 to £900,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 900,000 870,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 900,000 870,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "fail",
+   "value": "4",
+   "threshold": "4 or more",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 4,
+     "quote": "2026-09-12 UNPAID DD RETURNED BUSINESS INSURANCE",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 4,
+     "quote": "2026-09-23 UNPAID DD RETURNED WATER PLUS",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 5,
+     "quote": "2026-10-11 UNPAID DD RETURNED BRITISH GAS BUSINESS",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 5,
+     "quote": "2026-10-28 UNPAID DD RETURNED BUSINESS INSURANCE",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "fail",
+   "value": "6 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 1,
+     "quote": "2026-06-20 HMRC TIME TO PAY INSTALMENT",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 2,
+     "quote": "2026-07-20 HMRC TIME TO PAY INSTALMENT",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 3,
+     "quote": "2026-08-20 HMRC TIME TO PAY INSTALMENT",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-06-30",
+   "threshold": "more than 12 months before 2026-11-30",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £900,000 vs annualised bank inflows £1,006,160 (11.8% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [
+  "returned_payments",
+  "hmrc_overdue"
+ ],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£900,000",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/accounts.pdf",
+     "page": 1,
+     "quote": "Turnover 900,000 870,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£55,673",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 4,
+     "quote": "2026-09-30 CARD SETTLEMENT WORLDPAY balance 59,490.57",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 5,
+     "quote": "2026-10-31 FPS PRIMEFLOW DISTRIBUTION balance 56,735.19",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_0e027bb1/bank_statement.pdf",
+     "page": 6,
+     "quote": "2026-11-30 CARD SETTLEMENT WORLDPAY balance 50,794.33",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": null,
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "6 years 1 months (73 months)",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/companies_house.json",
+     "page": null,
+     "quote": "\"date_of_creation\": \"2020-10-05\"",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "49",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/credit_report.json",
+     "page": null,
+     "quote": "company \"score\": 49",
+     "page_check": "not_applicable"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "577, 595",
+   "evidence": [
+    {
+     "document": "UP_0e027bb1/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 577",
+     "page_check": "not_applicable"
+    },
+    {
+     "document": "UP_0e027bb1/credit_report.json",
+     "page": null,
+     "quote": "director \"personal_score\": 595",
+     "page_check": "not_applicable"
+    }
+   ]
+  }
+ ],
+ "company_name": "The Copper Still Bar Group Ltd",
+ "company_number": "TS439595",
+ "company_name_note": null,
+ "company_name_evidence": [
+  {
+   "document": "UP_0e027bb1/companies_house.json",
+   "page": null,
+   "quote": "\"company_name\": \"The Copper Still Bar Group Ltd\"",
+   "page_check": "not_applicable"
+  }
+ ],
+ "amount_requested": "£60,000",
+ "amount_requested_evidence": [
+  {
+   "document": "UP_0e027bb1/application.json",
+   "page": null,
+   "quote": "\"amount_requested_gbp\": 60000",
+   "page_check": "not_applicable"
+  }
+ ],
+ "summary": {
+  "text": "The company runs public houses and bars and has traded for 73 months. Revenue is £900,000, up from £870,000, and the average bank balance is £55,673. The rules refer the application for senior review because two soft flags were raised: 4 returned payments and 6 items of explicit HMRC evidence. The analyst should look first at the HMRC items and the returned payments, then at the company credit score of 49.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "2 soft flags: Returned payments, HMRC arrears evidence",
+  "downgraded_rules": [],
+  "soft_flag_count": 2,
+  "model": "claude-sonnet-5-5",
+  "mode": "live",
+  "run_time": "2026-12-09T22:23:13+00:00",
+  "input_hashes": {
+   "accounts.pdf": "25240e2ee6568e35",
+   "application.json": "11a50a6b065d126c",
+   "bank_statement.pdf": "5a0c55a847e31cae",
+   "companies_house.json": "0da71dda4e8074fe",
+   "credit_report.json": "c86b77fb6e6ba815"
+  },
+  "notes": [
+   "model says none but keyword rule says hmrc_evidence: 'HMRC PAYE NIC'",
+   "model says none but keyword rule says hmrc_evidence: 'HMRC VAT'"
+  ],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "companies_house_record": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "accounts": {
+    "input_tokens": 3708,
+    "output_tokens": 734,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "bafef85e2b08"
+   },
+   "bank_statements": {
+    "input_tokens": 19580,
+    "output_tokens": 15006,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "eba74821fec6"
+   },
+   "credit_report": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "saved",
+    "saved"
+   ],
+   "description_from": "Companies House record"
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2230,
+   "source": "saved",
+   "usage": {
+    "input_tokens": 1903,
+    "output_tokens": 742,
+    "stop_reason": "tool_use",
+    "model": "claude-sonnet-5-5",
+    "prompt_hash": "8a511381193d"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}

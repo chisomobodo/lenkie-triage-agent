@@ -1,0 +1,574 @@
+{
+ "pack_id": "UP_63cc5218",
+ "policy_version": "1.0-illustrative",
+ "policy_hash": "f8a75e25ad6220b6",
+ "outcome": "Refer: standard review",
+ "routed_to": "Credit analyst",
+ "confidence": "high",
+ "confidence_reasons": [],
+ "hard_rules": [
+  {
+   "rule_id": "uk_company",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Private limited company, United Kingdom",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_63cc5218/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Registered in United Kingdom",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Legal form Private limited company",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_trading_months",
+   "kind": "hard",
+   "status": "pass",
+   "value": "60",
+   "threshold": "12",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "min_annual_revenue",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£412,000",
+   "threshold": "£150,000",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 412,000 389,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "ccj",
+   "kind": "hard",
+   "status": "pass",
+   "value": "none over the limits",
+   "threshold": "£5,000",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "director_history",
+   "kind": "hard",
+   "status": "pass",
+   "value": "no bankruptcy or disqualification in the period",
+   "threshold": "6 years",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 2,
+     "quote": "Ingrid Haldane None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 2,
+     "quote": "Callum Roper None recorded",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 2,
+     "quote": "Zara Pellow None recorded",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "company_status",
+   "kind": "hard",
+   "status": "pass",
+   "value": "Active",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_63cc5218/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Company status Active",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "excluded_sector",
+   "kind": "hard",
+   "status": "pass",
+   "value": "not an excluded sector",
+   "threshold": null,
+   "evidence": [
+    {
+     "document": "UP_63cc5218/application_form.pdf",
+     "page": 1,
+     "quote": "Description of business Commercial laundry and linen hire for hotels and restaurants",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "average_balance",
+   "kind": "hard",
+   "status": "pass",
+   "value": "£16,467",
+   "threshold": "above £0",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-29 CARD/DD - Ainsley Parts balance 17,800.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 CARD/DD - Ainsley Parts balance 15,200.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Fairhaven Packaging balance 16,400.00",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "soft_rules": [
+  {
+   "rule_id": "revenue_fall",
+   "kind": "soft",
+   "status": "pass",
+   "value": "no fall: revenue rose 5.9% (£389,000 to £412,000)",
+   "threshold": "over 20%",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 412,000 389,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 412,000 389,000",
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "returned_payments",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "4 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "other_lenders",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0",
+   "threshold": "3 or more",
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "hmrc_overdue",
+   "kind": "soft",
+   "status": "pass",
+   "value": "0 item(s) of explicit HMRC evidence",
+   "threshold": "any explicit evidence",
+   "evidence": [],
+   "note": "only the bank statements are searched in this prototype"
+  },
+  {
+   "rule_id": "accounts_age",
+   "kind": "soft",
+   "status": "pass",
+   "value": "period ended 2026-03-31",
+   "threshold": "more than 12 months before 2026-11-16",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": null,
+     "quote": null,
+     "page_check": "confirmed"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "contradictions": [
+  {
+   "rule_id": "accounts_bank_mismatch",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "accounts revenue £412,000 vs annualised bank inflows £405,000 (1.7% apart)",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  },
+  {
+   "rule_id": "company_details",
+   "kind": "contradiction",
+   "status": "pass",
+   "value": "name and number agree across documents",
+   "threshold": null,
+   "evidence": [],
+   "note": ""
+  }
+ ],
+ "soft_flags": [],
+ "not_assessed": [],
+ "key_figures": [
+  {
+   "name": "revenue",
+   "value": "£412,000",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 412,000 389,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "profit_before_tax",
+   "value": "£33,500",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 33,500 31,629",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "average_bank_balance",
+   "value": "£16,467",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-29 CARD/DD - Ainsley Parts balance 17,800.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 CARD/DD - Ainsley Parts balance 15,200.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Fairhaven Packaging balance 16,400.00",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "existing_debt",
+   "value": "£21,500",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 8,600 9,460",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_age",
+   "value": "5 years 0 months (60 months)",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/companies_house_record.pdf",
+     "page": 1,
+     "quote": "Date of incorporation 16 November 2021",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "company_credit_score",
+   "value": "69",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 69 / 100",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "name": "director_credit_scores",
+   "value": "82, 86, 56",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Ingrid Haldane 82",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Callum Roper 86",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Zara Pellow 56",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "text": "The company provides commercial laundry and linen hire to hotels and restaurants. It has traded for 5 years, with revenue of £412,000, profit before tax of £33,500, existing debt of £21,500 and an average bank balance of £16,467. Every hard rule, soft rule and cross-check passed, so the rules found no confirmed failure, contradiction or senior trigger and refer it for standard review by a credit analyst. Look first at the director credit score of 56, which is well below the other two.",
+  "source": "model",
+  "figure_check": "passed"
+ },
+ "red_flags": [
+  {
+   "text": "One director's credit score is 56, while the other two directors score 82 and 86. The rules do not test for this spread, so the analyst may want to look at what sits behind the lower score.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Ingrid Haldane 82",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Callum Roper 86",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Zara Pellow 56",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Existing debt of £21,500 is larger than the average bank balance of £16,467. The balance passed the rule only because it is above £0, so the analyst may want to see how the debt is serviced from day-to-day cash.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-29 CARD/DD - Ainsley Parts balance 17,800.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 CARD/DD - Ainsley Parts balance 15,200.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Fairhaven Packaging balance 16,400.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 3,
+     "quote": "Bank loans due within one year 8,600 9,460",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 4,
+     "quote": "2026-08-29 CARD/DD - Ainsley Parts balance 17,800.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 5,
+     "quote": "2026-09-29 CARD/DD - Ainsley Parts balance 15,200.00",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/bank_statements.pdf",
+     "page": 6,
+     "quote": "2026-10-31 CARD/DD - Fairhaven Packaging balance 16,400.00",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "Profit before tax of £33,500 is a small part of revenue of £412,000. This leaves limited room if costs rise or revenue softens, even though revenue grew.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 412,000 389,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 2,
+     "quote": "Profit before taxation 33,500 31,629",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 412,000 389,000",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/accounts.pdf",
+     "page": 2,
+     "quote": "Turnover 412,000 389,000",
+     "page_check": "confirmed"
+    }
+   ]
+  },
+  {
+   "text": "The company credit score of 69 is lower than two of the three director scores (82 and 86). It is not covered by any rule, so the analyst may want to read the underlying report.",
+   "source": "model",
+   "evidence": [
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Company credit score: 69 / 100",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Ingrid Haldane 82",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Callum Roper 86",
+     "page_check": "confirmed"
+    },
+    {
+     "document": "UP_63cc5218/credit_report.pdf",
+     "page": 1,
+     "quote": "Zara Pellow 56",
+     "page_check": "confirmed"
+    }
+   ]
+  }
+ ],
+ "drafts": {
+  "decline_sentences": [],
+  "request_list": [],
+  "status": "DRAFT, not sent"
+ },
+ "audit": {
+  "amount_over_limit": false,
+  "routing_reason": "no confirmed hard failure, contradiction or senior trigger",
+  "downgraded_rules": [],
+  "soft_flag_count": 0,
+  "mode": "live",
+  "run_time": "2026-11-27T17:08:16+00:00",
+  "input_hashes": {
+   "accounts.pdf": "bf23d9b57a449483",
+   "application_form.pdf": "702a4a19c0eb9a56",
+   "bank_statements.pdf": "7a7ae1a2aa89ec4c",
+   "companies_house_record.pdf": "01fcb918436be88c",
+   "credit_report.pdf": "7d64645c9e07b92e"
+  },
+  "notes": [],
+  "reader_usage_when_saved": {
+   "application_form": {
+    "input_tokens": 2749,
+    "output_tokens": 373,
+    "stop_reason": "tool_use"
+   },
+   "companies_house_record": {
+    "input_tokens": 3105,
+    "output_tokens": 644,
+    "stop_reason": "tool_use"
+   },
+   "accounts": {
+    "input_tokens": 7205,
+    "output_tokens": 643,
+    "stop_reason": "tool_use"
+   },
+   "bank_statements": {
+    "input_tokens": 15912,
+    "output_tokens": 7497,
+    "stop_reason": "tool_use"
+   },
+   "credit_report": {
+    "input_tokens": 5206,
+    "output_tokens": 670,
+    "stop_reason": "tool_use"
+   }
+  },
+  "sector_check": {
+   "reads": [
+    "no",
+    "no"
+   ],
+   "why": [
+    "",
+    ""
+   ],
+   "source": [
+    "live",
+    "live"
+   ]
+  },
+  "second_read": {},
+  "review": {
+   "input_chars": 2174,
+   "source": "live",
+   "usage": {
+    "input_tokens": 1898,
+    "output_tokens": 1081,
+    "stop_reason": "tool_use"
+   },
+   "red_flags_dropped": []
+  },
+  "saved_answers_without_recorded_input": []
+ }
+}
