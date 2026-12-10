@@ -1,0 +1,16 @@
+{
+ "pack_id": "ST06",
+ "application_date": "2026-11-16",
+ "company_name": "Ashgrove Cafe Group Ltd",
+ "company_number": "SY100006",
+ "amount_requested": 35000,
+ "purpose": "Cover stock purchases ahead of a busy season",
+ "business_description": "Cafes and takeaway coffee",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Sam Alder",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

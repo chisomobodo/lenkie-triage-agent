@@ -1,0 +1,30 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "provider": "Synthetic Credit Bureau (fictional)",
+  "report_date": "2026-11-28",
+  "company": {
+    "name": "Brightline Electrical Ltd",
+    "company_number": "TS526704",
+    "score": 52,
+    "score_scale": "0-100",
+    "ccjs": [],
+    "defaults_last_36_months": 0,
+    "hmrc_arrears": false
+  },
+  "directors": [
+    {
+      "name": "Hannah Lloyd",
+      "personal_score": 626,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    },
+    {
+      "name": "Gareth Fraser",
+      "personal_score": 655,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    }
+  ]
+}

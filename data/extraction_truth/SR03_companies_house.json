@@ -1,0 +1,26 @@
+{
+ "pack_id": "SR03",
+ "company_name": "Lyndale Hospitality Ltd",
+ "company_number": "SY100014",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Priya Venn",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Dominic Hart",
+   "appointed": "2024-09-05"
+  },
+  {
+   "name": "Alma Rushworth",
+   "appointed": "2026-01-21"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

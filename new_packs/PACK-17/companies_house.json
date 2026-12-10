@@ -1,0 +1,45 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS526704",
+  "company_name": "Brightline Electrical Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2025-12-15",
+  "sic_codes": [
+    "43210"
+  ],
+  "sic_descriptions": [
+    "Electrical installation"
+  ],
+  "registered_office_address": {
+    "address_line_1": "120 Park Road",
+    "locality": "Southampton",
+    "postal_code": "SO14 9BN"
+  },
+  "accounts": {
+    "last_accounts": null
+  },
+  "officers": [
+    {
+      "name": "Hannah Lloyd",
+      "role": "director",
+      "appointed_on": "2025-12-15",
+      "date_of_birth": {
+        "month": 1,
+        "year": 1988
+      }
+    },
+    {
+      "name": "Gareth Fraser",
+      "role": "director",
+      "appointed_on": "2025-12-15",
+      "date_of_birth": {
+        "month": 6,
+        "year": 1991
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

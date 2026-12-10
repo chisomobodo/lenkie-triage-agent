@@ -1,0 +1,321 @@
+{
+ "synthetic": true,
+ "note": "Varied wording written 16 Nov 2026 to test the transaction tagger. Real lender names appear only as payees in invented lines; no real statements. Expected tags follow the approved soft-rule definitions. Written before running the model.",
+ "lines": [
+  {
+   "description": "RETURNED DIRECT DEBIT - ALPHA FUELS",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "DD RETURNED UNPAID - BRIGHTON UTILITIES",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "UNPAID DIRECT DEBIT 10458 PENNINE WASTE",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "UNPAID ITEM - DD REF 884211 INSUFFICIENT FUNDS",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "REFUSED DD - OAKLEY INSURANCE",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "DD DISHONOURED NSF - REDLINE TELECOM",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "CHEQUE RETURNED UNPAID 000231",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "FASTER PAYMENT FAILED - INSUFFICIENT FUNDS - ANGLIA TIMBER",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "BACS DD UNPAID: DALTON LEASING SERVICES",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "STO UNPAID - NO FUNDS - RENT",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "RETURNED DD NO MANDATE - PARKSIDE PRINT",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "REJECTED PAYMENT - INSUFFICIENT FUNDS - STANLEY CARGO",
+   "expected": "returned_payment"
+  },
+  {
+   "description": "UNPAID ITEM CHARGE",
+   "expected": "returned_payment_fee"
+  },
+  {
+   "description": "RETURNED DD FEE",
+   "expected": "returned_payment_fee"
+  },
+  {
+   "description": "CHARGE FOR UNPAID DD",
+   "expected": "returned_payment_fee"
+  },
+  {
+   "description": "REFERRED ITEM FEE",
+   "expected": "returned_payment_fee"
+  },
+  {
+   "description": "NSF FEE 2 ITEMS",
+   "expected": "returned_payment_fee"
+  },
+  {
+   "description": "DD FUNDING CIRCLE LTD LOAN",
+   "expected": "lender_repayment",
+   "lender": "Funding Circle"
+  },
+  {
+   "description": "IWOCA LTD DD",
+   "expected": "lender_repayment",
+   "lender": "iwoca"
+  },
+  {
+   "description": "FLEXIMIZE CAPITAL LOAN REPAYMENT",
+   "expected": "lender_repayment",
+   "lender": "Fleximize"
+  },
+  {
+   "description": "LIBERIS FINANCE REPAYMENT",
+   "expected": "lender_repayment",
+   "lender": "Liberis"
+  },
+  {
+   "description": "CAPIFY MCA DAILY REPAYMENT",
+   "expected": "lender_repayment",
+   "lender": "Capify"
+  },
+  {
+   "description": "THINCATS LOAN INSTALMENT",
+   "expected": "lender_repayment",
+   "lender": "ThinCats"
+  },
+  {
+   "description": "ESME LOANS 4471",
+   "expected": "lender_repayment",
+   "lender": "Esme Loans"
+  },
+  {
+   "description": "ALLICA BANK BUSINESS LOAN DD",
+   "expected": "lender_repayment",
+   "lender": "Allica Bank"
+  },
+  {
+   "description": "MARKETFINANCE INVOICE FINANCE REPAYMENT",
+   "expected": "lender_repayment",
+   "lender": "MarketFinance"
+  },
+  {
+   "description": "BIBBY FINANCIAL SERVICES REPAYMENT",
+   "expected": "lender_repayment",
+   "lender": "Bibby Financial Services"
+  },
+  {
+   "description": "CLOSE BROTHERS ASSET FINANCE DD",
+   "expected": "lender_repayment",
+   "lender": "Close Brothers"
+  },
+  {
+   "description": "ALDERMORE INVOICE FINANCE",
+   "expected": "lender_repayment",
+   "lender": "Aldermore"
+  },
+  {
+   "description": "CLEARFUNDER LOAN REPAY",
+   "expected": "lender_repayment",
+   "lender": "ClearFunder"
+  },
+  {
+   "description": "MERCHANT MONEY REPAYMENT",
+   "expected": "lender_repayment",
+   "lender": "Merchant Money"
+  },
+  {
+   "description": "UNCAPPED FINANCE DD",
+   "expected": "lender_repayment",
+   "lender": "Uncapped"
+  },
+  {
+   "description": "GROWTH STREET FACILITY DD",
+   "expected": "lender_repayment",
+   "lender": "Growth Street"
+  },
+  {
+   "description": "REVVING CAPITAL REPAYMENT",
+   "expected": "lender_repayment",
+   "lender": "Revving"
+  },
+  {
+   "description": "HUDDLE CAPITAL LOAN",
+   "expected": "lender_repayment",
+   "lender": "Huddle Capital"
+  },
+  {
+   "description": "OAKNORTH LOAN INSTALMENT",
+   "expected": "lender_repayment",
+   "lender": "OakNorth"
+  },
+  {
+   "description": "FERRATUM BUSINESS DD",
+   "expected": "lender_repayment",
+   "lender": "Ferratum"
+  },
+  {
+   "description": "BIZCAP REPAYMENT 6/12",
+   "expected": "lender_repayment",
+   "lender": "Bizcap"
+  },
+  {
+   "description": "STO TO FOLK2FOLK LOAN",
+   "expected": "lender_repayment",
+   "lender": "Folk2Folk"
+  },
+  {
+   "description": "CAPITAL ON TAP LOAN REPAYMENT",
+   "expected": "lender_repayment",
+   "lender": "Capital on Tap"
+  },
+  {
+   "description": "HMRC TIME TO PAY INSTALMENT",
+   "expected": "hmrc_evidence"
+  },
+  {
+   "description": "HMRC TTP ARRANGEMENT 3/12",
+   "expected": "hmrc_evidence"
+  },
+  {
+   "description": "HM REVENUE & CUSTOMS LATE PAYMENT PENALTY",
+   "expected": "hmrc_evidence"
+  },
+  {
+   "description": "HMRC INTEREST CHARGE",
+   "expected": "hmrc_evidence"
+  },
+  {
+   "description": "HMRC PENALTY AND INTEREST",
+   "expected": "hmrc_evidence"
+  },
+  {
+   "description": "HMRC OVERDUE VAT SETTLEMENT",
+   "expected": "hmrc_evidence"
+  },
+  {
+   "description": "HMRC LATE FILING PENALTY",
+   "expected": "hmrc_evidence"
+  },
+  {
+   "description": "AMEX CARD PAYMENT",
+   "expected": "none"
+  },
+  {
+   "description": "BARCLAYCARD BUSINESS DD",
+   "expected": "none"
+  },
+  {
+   "description": "CAPITAL ON TAP CARD PAYMENT",
+   "expected": "none"
+  },
+  {
+   "description": "DD ALPHABET LEASING VEHICLE",
+   "expected": "none"
+  },
+  {
+   "description": "LIBERTY LEASING DD",
+   "expected": "none"
+  },
+  {
+   "description": "COMMERCIAL MORTGAGE PAYMENT HALIFAX",
+   "expected": "none"
+  },
+  {
+   "description": "BANK MONTHLY ACCOUNT FEE",
+   "expected": "none"
+  },
+  {
+   "description": "OVERDRAFT INTEREST",
+   "expected": "none"
+  },
+  {
+   "description": "HMRC VAT PAYMENT",
+   "expected": "none"
+  },
+  {
+   "description": "HMRC PAYE",
+   "expected": "none"
+  },
+  {
+   "description": "HM REVENUE & CUSTOMS CORPORATION TAX",
+   "expected": "none"
+  },
+  {
+   "description": "CAPITAL PLUMBING SUPPLIES INV 2291",
+   "expected": "none"
+  },
+  {
+   "description": "FLEXIBLE OFFICE SOLUTIONS RENT",
+   "expected": "none"
+  },
+  {
+   "description": "WAGES BATCH",
+   "expected": "none"
+  },
+  {
+   "description": "SUPPLIER INV 118 MERIDIAN PACKAGING",
+   "expected": "none"
+  },
+  {
+   "description": "INSURANCE PREMIUM DD AVIVA",
+   "expected": "none"
+  },
+  {
+   "description": "ENERGY DD BRITISH GAS BUSINESS",
+   "expected": "none"
+  },
+  {
+   "description": "PAYPAL PAYMENT",
+   "expected": "none"
+  },
+  {
+   "description": "TRANSFER TO SAVINGS",
+   "expected": "none"
+  },
+  {
+   "description": "DIRECTOR DRAWINGS",
+   "expected": "none"
+  },
+  {
+   "description": "DIRECTOR LOAN ACCOUNT REPAID",
+   "expected": "none"
+  },
+  {
+   "description": "REFUND CUSTOMER RETURNED STOCK",
+   "expected": "none"
+  },
+  {
+   "description": "CHEQUE 000232 BRIDGEWATER ELECTRICAL",
+   "expected": "none"
+  },
+  {
+   "description": "RENT - UNIT 4 LANGLEY PARK",
+   "expected": "none"
+  },
+  {
+   "description": "FASTER PAYMENT OUT - FUNDING TEAM LUNCH CLUB",
+   "expected": "none"
+  },
+  {
+   "description": "DD COUNCIL BUSINESS RATES",
+   "expected": "none"
+  }
+ ]
+}

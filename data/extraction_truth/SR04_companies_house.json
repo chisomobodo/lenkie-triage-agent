@@ -1,0 +1,26 @@
+{
+ "pack_id": "SR04",
+ "company_name": "Wexcombe Retail Ltd",
+ "company_number": "SY100015",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Colm Aldridge",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Sunita Pryce",
+   "appointed": "2023-03-19"
+  },
+  {
+   "name": "Wesley Thorne",
+   "appointed": "2024-05-24"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

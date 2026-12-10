@@ -1,0 +1,26 @@
+{
+ "pack_id": "DC03",
+ "company_name": "Plover Street Florists Ltd",
+ "company_number": "SY100027",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Colm Aldridge",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Sunita Pryce",
+   "appointed": "2022-08-07"
+  },
+  {
+   "name": "Wesley Thorne",
+   "appointed": "2024-06-13"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

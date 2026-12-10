@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-13",
+  "application_date": "2026-11-30",
+  "channel": "direct",
+  "broker_firm": null,
+  "company_name": "Tidewater Bakery Ltd",
+  "company_number": "TS542542",
+  "amount_requested_gbp": 35000,
+  "purpose": "Flour and packaging for a new supermarket listing",
+  "contact": {
+    "name": "Ravi Khan",
+    "role": "Director",
+    "email": "ravi.khan@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement_scan.pdf",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

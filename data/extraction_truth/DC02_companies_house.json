@@ -1,0 +1,26 @@
+{
+ "pack_id": "DC02",
+ "company_name": "Fernlea Start-Up Ltd",
+ "company_number": "SY100026",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2026-03-16",
+ "directors": [
+  {
+   "name": "Priya Venn",
+   "appointed": "2026-03-16"
+  },
+  {
+   "name": "Dominic Hart",
+   "appointed": "2026-06-18"
+  },
+  {
+   "name": "Alma Rushworth",
+   "appointed": "2026-04-22"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

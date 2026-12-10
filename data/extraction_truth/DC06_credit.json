@@ -1,0 +1,33 @@
+{
+ "pack_id": "DC06",
+ "report_date": "2026-11-16",
+ "company_name": "Ravenscar Fitness Ltd",
+ "company_number": "SY100030",
+ "company_score": 74,
+ "director_scores": {
+  "Joss Penhallow": 88,
+  "Mira Lockhart": 73,
+  "Ellis Verity": 52
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Joss Penhallow",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Mira Lockhart",
+   "bankruptcy_or_disqualification": "Bankruptcy - 16 Nov 2023"
+  },
+  {
+   "director": "Ellis Verity",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

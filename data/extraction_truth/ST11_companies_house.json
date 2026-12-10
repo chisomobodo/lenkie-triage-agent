@@ -1,0 +1,26 @@
+{
+ "pack_id": "ST11",
+ "company_name": "Calder Mews Accountants Ltd",
+ "company_number": "SY100011",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Tomasz Wren",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Hilary Stanmore",
+   "appointed": "2024-08-26"
+  },
+  {
+   "name": "Kofi Danvers",
+   "appointed": "2022-09-16"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

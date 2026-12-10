@@ -1,0 +1,16 @@
+{
+ "pack_id": "RI05",
+ "application_date": "2026-11-16",
+ "company_name": "Newlyn Sparks Electrical Ltd",
+ "company_number": "SY100023",
+ "amount_requested": 40000,
+ "purpose": "Cover stock purchases ahead of a busy season",
+ "business_description": "Electrical contracting",
+ "submitted_by": "Calloway Business Funding (broker)",
+ "contact_name": "Alex Venn",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

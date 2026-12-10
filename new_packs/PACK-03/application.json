@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-03",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Brookline Commercial Brokers",
+  "company_name": "Westmoor Roofing Ltd",
+  "company_number": "TS463352",
+  "amount_requested_gbp": 35000,
+  "purpose": "Materials for a housing association re-roofing job",
+  "contact": {
+    "name": "Hannah Price",
+    "role": "Director",
+    "email": "hannah.price@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+ "pack_id": "ST06",
+ "report_date": "2026-11-16",
+ "company_name": "Ashgrove Cafe Group Ltd",
+ "company_number": "SY100006",
+ "company_score": 72,
+ "director_scores": {
+  "Joss Penhallow": 80,
+  "Mira Lockhart": 68,
+  "Ellis Verity": 72
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Joss Penhallow",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Mira Lockhart",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Ellis Verity",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

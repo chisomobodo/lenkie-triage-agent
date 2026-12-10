@@ -1,0 +1,16 @@
+{
+ "pack_id": "ST03",
+ "application_date": "2026-11-16",
+ "company_name": "Fenwick Dale Wholesale Ltd",
+ "company_number": "SY100003",
+ "amount_requested": 100000,
+ "purpose": "Pay subcontractors and suppliers",
+ "business_description": "Wholesale supplier of catering dry goods to restaurants",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Robin Penrose",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

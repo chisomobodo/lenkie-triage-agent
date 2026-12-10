@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-08",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Brookline Commercial Brokers",
+  "company_name": "Sable Dental Supplies Ltd",
+  "company_number": "TS495028",
+  "amount_requested_gbp": 90000,
+  "purpose": "Stock purchase ahead of a supplier price rise",
+  "contact": {
+    "name": "Grace Adeyemi",
+    "role": "Director",
+    "email": "grace.adeyemi@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

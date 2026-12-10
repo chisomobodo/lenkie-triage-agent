@@ -1,0 +1,16 @@
+{
+ "pack_id": "DC05",
+ "application_date": "2026-11-16",
+ "company_name": "Cinder Hill Bakery Ltd",
+ "company_number": "SY100029",
+ "amount_requested": 45000,
+ "purpose": "Bridge customer payment terms",
+ "business_description": "Wholesale bakery",
+ "submitted_by": "Calloway Business Funding (broker)",
+ "contact_name": "Kai Alder",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

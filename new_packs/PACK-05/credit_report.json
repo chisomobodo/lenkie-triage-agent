@@ -1,0 +1,30 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "provider": "Synthetic Credit Bureau (fictional)",
+  "report_date": "2026-11-28",
+  "company": {
+    "name": "The Copper Still Bar Group Ltd",
+    "company_number": "TS439595",
+    "score": 49,
+    "score_scale": "0-100",
+    "ccjs": [],
+    "defaults_last_36_months": 0,
+    "hmrc_arrears": true
+  },
+  "directors": [
+    {
+      "name": "Priya Nowak",
+      "personal_score": 577,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    },
+    {
+      "name": "Megan Khan",
+      "personal_score": 595,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    }
+  ]
+}

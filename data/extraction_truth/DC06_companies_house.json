@@ -1,0 +1,26 @@
+{
+ "pack_id": "DC06",
+ "company_name": "Ravenscar Fitness Ltd",
+ "company_number": "SY100030",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Joss Penhallow",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Mira Lockhart",
+   "appointed": "2026-10-04"
+  },
+  {
+   "name": "Ellis Verity",
+   "appointed": "2023-02-01"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "pack_id": "DC02",
+ "report_date": "2026-11-16",
+ "company_name": "Fernlea Start-Up Ltd",
+ "company_number": "SY100026",
+ "company_score": 69,
+ "director_scores": {
+  "Priya Venn": 87,
+  "Dominic Hart": 58,
+  "Alma Rushworth": 68
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Priya Venn",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Dominic Hart",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Alma Rushworth",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

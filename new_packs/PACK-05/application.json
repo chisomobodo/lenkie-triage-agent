@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-05",
+  "application_date": "2026-11-30",
+  "channel": "direct",
+  "broker_firm": null,
+  "company_name": "The Copper Still Bar Group Ltd",
+  "company_number": "TS439595",
+  "amount_requested_gbp": 60000,
+  "purpose": "Stock up three sites for December trading",
+  "contact": {
+    "name": "Priya Nowak",
+    "role": "Director",
+    "email": "priya.nowak@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.pdf",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

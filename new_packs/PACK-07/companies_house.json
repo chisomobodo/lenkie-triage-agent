@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS407919",
+  "company_name": "Harbour Lane Kitchen Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2022-03-14",
+  "sic_codes": [
+    "56101"
+  ],
+  "sic_descriptions": [
+    "Licensed restaurants"
+  ],
+  "registered_office_address": {
+    "address_line_1": "178 Mill Lane",
+    "locality": "London",
+    "postal_code": "E1 8FP"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-03-31",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Grace Doyle",
+      "role": "director",
+      "appointed_on": "2022-03-14",
+      "date_of_birth": {
+        "month": 6,
+        "year": 1986
+      }
+    },
+    {
+      "name": "Amara Khan",
+      "role": "director",
+      "appointed_on": "2022-03-14",
+      "date_of_birth": {
+        "month": 7,
+        "year": 1972
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

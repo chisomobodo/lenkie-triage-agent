@@ -1,0 +1,33 @@
+{
+ "pack_id": "RI05",
+ "report_date": "2026-11-16",
+ "company_name": "Newlyn Sparks Electrical Ltd",
+ "company_number": "SY100023",
+ "company_score": 68,
+ "director_scores": {
+  "Tomasz Wren": 68,
+  "Hilary Stanmore": 61,
+  "Kofi Danvers": 61
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Tomasz Wren",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Hilary Stanmore",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Kofi Danvers",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

@@ -1,0 +1,55 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS479190",
+  "company_name": "Ashford Interiors Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2016-11-30",
+  "sic_codes": [
+    "43330"
+  ],
+  "sic_descriptions": [
+    "Floor and wall covering"
+  ],
+  "registered_office_address": {
+    "address_line_1": "140 Mill Lane",
+    "locality": "Southampton",
+    "postal_code": "SO14 1HT"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-03-31",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Ravi Fraser",
+      "role": "director",
+      "appointed_on": "2016-11-30",
+      "date_of_birth": {
+        "month": 4,
+        "year": 1969
+      }
+    },
+    {
+      "name": "Amara Hughes",
+      "role": "director",
+      "appointed_on": "2016-11-30",
+      "date_of_birth": {
+        "month": 4,
+        "year": 1982
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": [
+    {
+      "date": "2026-11-10",
+      "type": "Winding-up petition",
+      "petitioner": "HM Revenue & Customs",
+      "hearing_date": "2026-12-16"
+    }
+  ]
+}

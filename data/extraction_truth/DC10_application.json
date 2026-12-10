@@ -1,0 +1,16 @@
+{
+ "pack_id": "DC10",
+ "application_date": "2026-11-16",
+ "company_name": "Pendle Row Interiors Ltd",
+ "company_number": "SY100034",
+ "amount_requested": 40000,
+ "purpose": "Bridge customer payment terms",
+ "business_description": "Furniture retail",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Sam Marsh",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

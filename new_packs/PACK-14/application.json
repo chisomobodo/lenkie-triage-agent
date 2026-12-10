@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-14",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Brookline Commercial Brokers",
+  "company_name": "Northgate Fresh Foods Ltd",
+  "company_number": "TS415838",
+  "amount_requested_gbp": 75000,
+  "purpose": "Bridge supplier payments while a large customer moves to 60-day terms",
+  "contact": {
+    "name": "Yusuf Hughes",
+    "role": "Director",
+    "email": "yusuf.hughes@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

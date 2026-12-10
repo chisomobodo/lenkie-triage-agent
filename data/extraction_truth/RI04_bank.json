@@ -1,0 +1,36 @@
+{
+ "pack_id": "RI04",
+ "months": 6,
+ "month_end_balances": {
+  "2026-05-31": 25315.0,
+  "2026-06-30": 25573.0,
+  "2026-07-31": 22708.0,
+  "2026-08-31": 22700.0,
+  "2026-09-30": 26800.0,
+  "2026-10-31": 26100.0
+ },
+ "monthly_inflows": {
+  "2026-05-31": 67913.07,
+  "2026-06-30": 62070.85,
+  "2026-07-31": 61337.52,
+  "2026-08-31": 60487.32,
+  "2026-09-30": 65993.73,
+  "2026-10-31": 67197.47
+ },
+ "annualised_inflows": 769999.92,
+ "bounced_payments_in_last_90_days": 0,
+ "distinct_lenders": [],
+ "hmrc_evidence": [],
+ "last_transaction_date": "2026-10-31",
+ "closing_balance_pages": {
+  "2026-05-31": 1,
+  "2026-06-30": 2,
+  "2026-07-31": 3,
+  "2026-08-31": 4,
+  "2026-09-30": 5,
+  "2026-10-31": 6
+ },
+ "scan_quality": "unreadable",
+ "source_file": "bank_statements.pdf",
+ "note": "Deliberately unreadable: figures below are what the document would have said; they must NOT be extractable."
+}

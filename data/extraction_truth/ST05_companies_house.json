@@ -1,0 +1,26 @@
+{
+ "pack_id": "ST05",
+ "company_name": "Marlowe Print Services Ltd",
+ "company_number": "SY100005",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Tomasz Wren",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Hilary Stanmore",
+   "appointed": "2026-09-02"
+  },
+  {
+   "name": "Kofi Danvers",
+   "appointed": "2022-02-10"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

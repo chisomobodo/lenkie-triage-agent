@@ -1,0 +1,26 @@
+{
+ "pack_id": "RI02",
+ "company_name": "Elmstead Dental Supplies Ltd",
+ "company_number": "SY100020",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Priya Venn",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Dominic Hart",
+   "appointed": "2024-10-28"
+  },
+  {
+   "name": "Alma Rushworth",
+   "appointed": "2024-07-04"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

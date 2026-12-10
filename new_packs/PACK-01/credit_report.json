@@ -1,0 +1,33 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "provider": "Synthetic Credit Bureau (fictional)",
+  "report_date": "2026-11-28",
+  "company": {
+    "name": "Kestrel Print & Signs Ltd",
+    "company_number": "TS487109",
+    "score": 66,
+    "score_scale": "0-100",
+    "ccjs": [],
+    "defaults_last_36_months": 0,
+    "hmrc_arrears": false
+  },
+  "directors": [
+    {
+      "name": "Ravi Okafor",
+      "personal_score": 841,
+      "ccjs": [],
+      "bankruptcy": {
+        "status": "discharged",
+        "discharged": "2017-03"
+      },
+      "disqualified": false
+    },
+    {
+      "name": "Ellie Turner",
+      "personal_score": 833,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "pack_id": "SR04",
+ "application_date": "2026-11-16",
+ "company_name": "Wexcombe Retail Ltd",
+ "company_number": "SY100015",
+ "amount_requested": 70000,
+ "purpose": "Fund equipment servicing and parts",
+ "business_description": "Fashion retail shop and online store",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Robin Penrose",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

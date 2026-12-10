@@ -1,0 +1,16 @@
+{
+ "pack_id": "DC06",
+ "application_date": "2026-11-16",
+ "company_name": "Ravenscar Fitness Ltd",
+ "company_number": "SY100030",
+ "amount_requested": 40000,
+ "purpose": "Pay subcontractors and suppliers",
+ "business_description": "Gym and fitness studios",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Kai Holt",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

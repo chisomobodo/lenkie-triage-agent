@@ -1,0 +1,30 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "provider": "Synthetic Credit Bureau (fictional)",
+  "report_date": "2026-11-28",
+  "company": {
+    "name": "Lucky Lantern Media Ltd",
+    "company_number": "TS471271",
+    "score": 68,
+    "score_scale": "0-100",
+    "ccjs": [],
+    "defaults_last_36_months": 0,
+    "hmrc_arrears": false
+  },
+  "directors": [
+    {
+      "name": "Rachel Patel",
+      "personal_score": 815,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    },
+    {
+      "name": "Ellie Walsh",
+      "personal_score": 692,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    }
+  ]
+}

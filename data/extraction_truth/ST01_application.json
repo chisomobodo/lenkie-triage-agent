@@ -1,0 +1,16 @@
+{
+ "pack_id": "ST01",
+ "application_date": "2026-11-16",
+ "company_name": "Harbour Lane Kitchens Ltd",
+ "company_number": "SY100001",
+ "amount_requested": 40000,
+ "purpose": "General working capital for supplier payments",
+ "business_description": "Independent restaurant and catering serving local customers",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Robin Marsh",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.json",
+ "pages": {
+  "all_fields": 1
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-11",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Arrow Business Funding",
+  "company_name": "Calder Freight Services Ltd",
+  "company_number": "TS431676",
+  "amount_requested_gbp": 250000,
+  "purpose": "Fuel and subcontractor payments for a new retail distribution contract",
+  "contact": {
+    "name": "Amara Hassan",
+    "role": "Director",
+    "email": "amara.hassan@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

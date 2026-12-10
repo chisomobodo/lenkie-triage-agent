@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-02",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Keystone Finance Partners",
+  "company_name": "Ridgeway Groundworks Ltd",
+  "company_number": "TS423757",
+  "amount_requested_gbp": 30000,
+  "purpose": "Pay plant hire and materials for two new contracts",
+  "contact": {
+    "name": "Kwame Doyle",
+    "role": "Director",
+    "email": "kwame.doyle@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

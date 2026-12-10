@@ -1,0 +1,30 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "provider": "Synthetic Credit Bureau (fictional)",
+  "report_date": "2026-11-28",
+  "company": {
+    "name": "Ashford Interiors Ltd",
+    "company_number": "TS479190",
+    "score": 15,
+    "score_scale": "0-100",
+    "ccjs": [],
+    "defaults_last_36_months": 0,
+    "hmrc_arrears": false
+  },
+  "directors": [
+    {
+      "name": "Ravi Fraser",
+      "personal_score": 796,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    },
+    {
+      "name": "Amara Hughes",
+      "personal_score": 774,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    }
+  ]
+}

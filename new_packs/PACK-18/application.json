@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-18",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Keystone Finance Partners",
+  "company_name": "Lucky Lantern Media Ltd",
+  "company_number": "TS471271",
+  "amount_requested_gbp": 50000,
+  "purpose": "Marketing services: pay for advertising campaigns",
+  "contact": {
+    "name": "Rachel Patel",
+    "role": "Director",
+    "email": "rachel.patel@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

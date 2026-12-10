@@ -1,0 +1,33 @@
+{
+ "pack_id": "ST01",
+ "report_date": "2026-11-16",
+ "company_name": "Harbour Lane Kitchens Ltd",
+ "company_number": "SY100001",
+ "company_score": 73,
+ "director_scores": {
+  "Imran Okafor-Bell": 59,
+  "Tessa Marlowe": 69,
+  "Gareth Quill": 74
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Imran Okafor-Bell",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Tessa Marlowe",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Gareth Quill",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

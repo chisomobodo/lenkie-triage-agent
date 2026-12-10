@@ -1,0 +1,26 @@
+{
+ "pack_id": "RI05",
+ "company_name": "Newlyn Sparks Electrical Ltd",
+ "company_number": "SY100023",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2025-09-16",
+ "directors": [
+  {
+   "name": "Tomasz Wren",
+   "appointed": "2025-09-16"
+  },
+  {
+   "name": "Hilary Stanmore",
+   "appointed": "2026-04-07"
+  },
+  {
+   "name": "Kofi Danvers",
+   "appointed": "2025-12-11"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

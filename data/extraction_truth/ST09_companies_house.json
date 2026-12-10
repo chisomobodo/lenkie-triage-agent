@@ -1,0 +1,26 @@
+{
+ "pack_id": "ST09",
+ "company_name": "Rowan Bridge Logistics Ltd",
+ "company_number": "SY100009",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Colm Aldridge",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Sunita Pryce",
+   "appointed": "2025-11-03"
+  },
+  {
+   "name": "Wesley Thorne",
+   "appointed": "2025-06-14"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

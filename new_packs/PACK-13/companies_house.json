@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS542542",
+  "company_name": "Tidewater Bakery Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2017-03-27",
+  "sic_codes": [
+    "10710"
+  ],
+  "sic_descriptions": [
+    "Manufacture of bread; fresh pastry goods and cakes"
+  ],
+  "registered_office_address": {
+    "address_line_1": "8 Church Street",
+    "locality": "London",
+    "postal_code": "E1 9EN"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-03-31",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Ravi Khan",
+      "role": "director",
+      "appointed_on": "2017-03-27",
+      "date_of_birth": {
+        "month": 11,
+        "year": 1976
+      }
+    },
+    {
+      "name": "Megan Doyle",
+      "role": "director",
+      "appointed_on": "2017-03-27",
+      "date_of_birth": {
+        "month": 5,
+        "year": 1976
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

@@ -1,0 +1,16 @@
+{
+ "pack_id": "DC08",
+ "application_date": "2026-11-16",
+ "company_name": "Lucky Hollow Gaming Ltd",
+ "company_number": "SY100032",
+ "amount_requested": 60000,
+ "purpose": "Pay supplier invoices",
+ "business_description": "Online sports betting and casino platform",
+ "submitted_by": "Direct application via Lenkie website",
+ "contact_name": "Jo Venn",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

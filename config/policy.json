@@ -1,0 +1,131 @@
+{
+  "policy_version": "1.0-illustrative",
+  "policy_note": "Rules and numbers come from the sample policy in the Lenkie project brief (illustrative, not Lenkie's real policy) and from the user's approved decisions (clarification-decisions.md, soft-rule-definitions-proposal.md, week3-design-proposal.md). Items marked ASSUMPTION are not stated in the brief.",
+  "required_documents": [
+    "application_form",
+    "companies_house_record",
+    "accounts",
+    "bank_statements",
+    "credit_report"
+  ],
+  "hard_rules": {
+    "uk_company": {
+      "registered_in_accepted": [
+        "United Kingdom",
+        "England and Wales",
+        "Scotland",
+        "Wales",
+        "Northern Ireland"
+      ],
+      "legal_form_must_contain": "limited company",
+      "note": "ASSUMPTION: the accepted list, the overseas examples and the legal-form wording are not in the brief. A registered-in value in the overseas list fails; a value in neither list is 'unknown' (refer), never a decline.",
+      "overseas_examples": [
+        "Ireland",
+        "Republic of Ireland",
+        "France",
+        "Germany",
+        "Spain",
+        "Italy",
+        "Netherlands",
+        "United States",
+        "USA",
+        "India",
+        "Nigeria",
+        "United Arab Emirates"
+      ]
+    },
+    "min_trading_months": 12,
+    "min_annual_revenue": 150000,
+    "ccj": {
+      "max_single": 5000,
+      "max_combined": 5000,
+      "window_months": 12,
+      "combine_per_debtor": true
+    },
+    "director_history_years": 6,
+    "company_status_keywords": [
+      "liquidation",
+      "liquidator",
+      "administration",
+      "administrator",
+      "winding-up",
+      "winding up"
+    ],
+    "excluded_sectors": [
+      "gambling",
+      "weapons",
+      "adult entertainment",
+      "cryptocurrency trading"
+    ],
+    "balance_months": 3,
+    "min_average_balance_exclusive": 0
+  },
+  "soft_rules": {
+    "revenue_fall_percent_over": 20,
+    "returned_payments_flag_at": 4,
+    "returned_payments_window_days": 90,
+    "distinct_lenders_flag_at": 3,
+    "accounts_max_age_months": 12,
+    "accounts_bank_mismatch_percent_over": 25,
+    "mismatch_skip_note": "ASSUMPTION: the accounts-vs-bank comparison is skipped when the accounts period is shorter than 12 months or the accounts are older than accounts_max_age_months (periods too far apart to compare)."
+  },
+  "routing": {
+    "senior_amount_over": 100000,
+    "senior_soft_flags_at": 2,
+    "min_bank_months": 3,
+    "min_accounts_years": 2,
+    "routed_to": {
+      "Auto-decline": "None (lead closed; plain-English reason drafted)",
+      "Request more info": "Applicant or broker (document request drafted)",
+      "Refer: standard review": "Credit analyst",
+      "Refer: senior review": "Senior analyst or credit manager"
+    }
+  },
+  "confidence": {
+    "near_threshold_percent": 10,
+    "note": "ASSUMPTION: 10% is a placeholder to tune. It changes the confidence label only, never the outcome."
+  },
+  "document_labels": {
+    "application_form": "application form",
+    "companies_house_record": "Companies House record",
+    "accounts": "accounts",
+    "bank_statements": "bank statements",
+    "credit_report": "credit report"
+  },
+  "rule_info": {
+    "uk_company": {"label": "UK limited company", "documents": ["companies_house_record"]},
+    "min_trading_months": {"label": "Trading at least 12 months", "documents": ["companies_house_record", "application_form"]},
+    "min_annual_revenue": {"label": "Annual revenue minimum", "documents": ["accounts", "bank_statements"]},
+    "ccj": {"label": "County court judgments", "documents": ["credit_report"]},
+    "director_history": {"label": "Director bankruptcy or disqualification", "documents": ["credit_report", "companies_house_record"]},
+    "company_status": {"label": "Company status", "documents": ["companies_house_record"]},
+    "excluded_sector": {"label": "Excluded sector", "documents": ["application_form"]},
+    "average_balance": {"label": "Average month-end balance", "documents": ["bank_statements"]},
+    "revenue_fall": {"label": "Revenue fall", "documents": ["accounts"]},
+    "returned_payments": {"label": "Returned payments", "documents": ["bank_statements"]},
+    "other_lenders": {"label": "Other lenders", "documents": ["bank_statements"]},
+    "hmrc_overdue": {"label": "HMRC arrears evidence", "documents": ["bank_statements"]},
+    "accounts_age": {"label": "Age of accounts", "documents": ["accounts", "application_form"]},
+    "accounts_bank_mismatch": {"label": "Accounts vs bank comparison", "documents": ["accounts", "bank_statements"]},
+    "company_details": {"label": "Company details agree across documents", "documents": ["application_form", "companies_house_record", "credit_report"]}
+  },
+  "templates": {
+    "decline": {
+      "uk_company": "Declined: the company is not a UK-registered limited company ({value}) ({document}, page {page}).",
+      "min_trading_months": "Declined: the company has traded for {value} months, below the {threshold}-month minimum ({document}, page {page}).",
+      "min_annual_revenue": "Declined: annual revenue of {value} is below the {threshold} minimum ({document}, page {page}).",
+      "ccj": "Declined: unsatisfied CCJs totalling {value} in the last 12 months exceed the {threshold} limit ({document}, page {page}).",
+      "director_history": "Declined: a director has a bankruptcy or disqualification in the last {threshold} years ({document}, page {page}).",
+      "company_status": "Declined: the company status shows {value} ({document}, page {page}).",
+      "excluded_sector": "Declined: the business description indicates an excluded sector ({value}) ({document}, page {page}).",
+      "average_balance": "Declined: the average of the last three month-end balances is {value}, which is not positive ({document}, page {page})."
+    },
+    "request_info": {
+      "missing_document": "Please provide the {value}.",
+      "unreadable_document": "Please provide a clearer copy of the {value}; the file we received could not be read.",
+      "bank_months": "Please provide at least {threshold} months of bank statements; we received {value}.",
+      "one_year_accounts": "Please provide accounts covering two consecutive years; we received one.",
+      "no_revenue_line": "Please provide accounts that show turnover (revenue); the accounts we received do not."
+    }
+  }
+}

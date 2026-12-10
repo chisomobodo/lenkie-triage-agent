@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS463352",
+  "company_name": "Westmoor Roofing Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2018-02-11",
+  "sic_codes": [
+    "43910"
+  ],
+  "sic_descriptions": [
+    "Roofing activities"
+  ],
+  "registered_office_address": {
+    "address_line_1": "59 Church Street",
+    "locality": "Birmingham",
+    "postal_code": "B1 6AQ"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-02-28",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Hannah Price",
+      "role": "director",
+      "appointed_on": "2018-02-11",
+      "date_of_birth": {
+        "month": 5,
+        "year": 1985
+      }
+    },
+    {
+      "name": "Rachel Ali",
+      "role": "director",
+      "appointed_on": "2018-02-11",
+      "date_of_birth": {
+        "month": 1,
+        "year": 1991
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

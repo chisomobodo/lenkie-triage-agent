@@ -1,0 +1,28 @@
+{
+ "pack_id": "ST05",
+ "months": 6,
+ "month_end_balances": {
+  "2026-05-31": 21719.0,
+  "2026-06-30": 23945.0,
+  "2026-07-31": 21696.0,
+  "2026-08-31": 25400.0,
+  "2026-09-30": 22900.0,
+  "2026-10-31": 20600.0
+ },
+ "monthly_inflows": {
+  "2026-05-31": 67140.45,
+  "2026-06-30": 65778.03,
+  "2026-07-31": 66120.44,
+  "2026-08-31": 63754.9,
+  "2026-09-30": 68093.58,
+  "2026-10-31": 73112.58
+ },
+ "annualised_inflows": 807999.96,
+ "bounced_payments_in_last_90_days": 0,
+ "distinct_lenders": [],
+ "hmrc_evidence": [
+  "HMRC TIME TO PAY INSTALMENT"
+ ],
+ "last_transaction_date": "2026-10-31",
+ "source_file": "bank_statements.csv"
+}

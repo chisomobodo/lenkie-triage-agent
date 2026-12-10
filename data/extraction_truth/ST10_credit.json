@@ -1,0 +1,42 @@
+{
+ "pack_id": "ST10",
+ "report_date": "2026-11-16",
+ "company_name": "Tillman Gardens Ltd",
+ "company_number": "SY100010",
+ "company_score": 64,
+ "director_scores": {
+  "Bea Lindqvist": 85,
+  "Rafi Calloway": 59,
+  "Nora Ashdown": 61
+ },
+ "ccjs": [
+  {
+   "amount": 8000,
+   "status": "satisfied",
+   "judgment_date": "2026-07-16",
+   "registered_date": "2026-07-25",
+   "against": "Tillman Gardens Ltd",
+   "against_type": "company"
+  }
+ ],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Bea Lindqvist",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Rafi Calloway",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Nora Ashdown",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

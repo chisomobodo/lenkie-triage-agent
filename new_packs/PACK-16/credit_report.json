@@ -1,0 +1,30 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "provider": "Synthetic Credit Bureau (fictional)",
+  "report_date": "2026-11-28",
+  "company": {
+    "name": "Penmar Precision Engineering Ltd",
+    "company_number": "TS447514",
+    "score": 76,
+    "score_scale": "0-100",
+    "ccjs": [],
+    "defaults_last_36_months": 0,
+    "hmrc_arrears": false
+  },
+  "directors": [
+    {
+      "name": "Priya Clarke",
+      "personal_score": 671,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    },
+    {
+      "name": "Gareth Lloyd",
+      "personal_score": 826,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    }
+  ]
+}

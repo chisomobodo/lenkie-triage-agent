@@ -1,0 +1,42 @@
+{
+ "pack_id": "DC11",
+ "report_date": "2026-11-16",
+ "company_name": "Skelder Water Services Ltd",
+ "company_number": "SY100035",
+ "company_score": 58,
+ "director_scores": {
+  "Tomasz Wren": 53,
+  "Hilary Stanmore": 81,
+  "Kofi Danvers": 77
+ },
+ "ccjs": [
+  {
+   "amount": 5500,
+   "status": "unsatisfied",
+   "judgment_date": "2026-08-16",
+   "registered_date": "2026-08-26",
+   "against": "Tomasz Wren",
+   "against_type": "director"
+  }
+ ],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Tomasz Wren",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Hilary Stanmore",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Kofi Danvers",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "scanned"
+}

@@ -1,0 +1,16 @@
+{
+ "pack_id": "RI06",
+ "application_date": "2026-11-16",
+ "company_name": "Harrow Beck Interiors Ltd",
+ "company_number": "SY100024",
+ "amount_requested": 45000,
+ "purpose": "General working capital for supplier payments",
+ "business_description": "Interior fit-out contractor",
+ "submitted_by": "Calloway Business Funding (broker)",
+ "contact_name": "Jo Penrose",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

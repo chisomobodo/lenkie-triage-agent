@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS415838",
+  "company_name": "Northgate Fresh Foods Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2019-06-02",
+  "sic_codes": [
+    "46390"
+  ],
+  "sic_descriptions": [
+    "Non-specialised wholesale of food, beverages and tobacco"
+  ],
+  "registered_office_address": {
+    "address_line_1": "175 Mill Lane",
+    "locality": "Cardiff",
+    "postal_code": "CF10 1GQ"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-04-30",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Yusuf Hughes",
+      "role": "director",
+      "appointed_on": "2019-06-02",
+      "date_of_birth": {
+        "month": 1,
+        "year": 1978
+      }
+    },
+    {
+      "name": "Laura Morgan",
+      "role": "director",
+      "appointed_on": "2019-06-02",
+      "date_of_birth": {
+        "month": 4,
+        "year": 1973
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

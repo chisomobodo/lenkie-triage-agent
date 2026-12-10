@@ -1,0 +1,26 @@
+{
+ "pack_id": "DC11",
+ "company_name": "Skelder Water Services Ltd",
+ "company_number": "SY100035",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Tomasz Wren",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Hilary Stanmore",
+   "appointed": "2025-01-24"
+  },
+  {
+   "name": "Kofi Danvers",
+   "appointed": "2022-03-24"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

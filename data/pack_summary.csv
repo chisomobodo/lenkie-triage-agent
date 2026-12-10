@@ -1,0 +1,36 @@
+﻿pack_id,expected_outcome,documents,files,bank_quality,credit_quality,accounts_quality,accounts_debt_total_note
+ST01,Standard,5,accounts.pdf | application_form.json | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,yes
+ST02,Standard,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,scanned,digital,no
+ST03,Standard,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,pdf,digital,digital,yes
+ST04,Standard,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,scanned,digital,digital,no
+ST05,Standard,5,accounts.pdf | application_form.json | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,scanned,yes
+ST06,Standard,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,no
+ST07,Standard,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,pdf,digital,digital,yes
+ST08,Standard,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,scanned,digital,no
+ST09,Standard,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,scanned,digital,digital,yes
+ST10,Standard,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,no
+ST11,Standard,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,pdf,digital,digital,yes
+SR01,Senior,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,no
+SR02,Senior,5,accounts.pdf | application_form.json | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,scanned,yes
+SR03,Senior,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,no
+SR04,Senior,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,pdf,scanned,digital,yes
+SR05,Senior,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,scanned,digital,digital,no
+SR06,Senior,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,yes
+SR07,Senior,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,no
+RI01,Request info,4,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf,pdf,missing,digital,yes
+RI02,Request info,4,application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,missing,n/a
+RI03,Request info,5,accounts.pdf | application_form.json | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,scanned,digital,digital,no
+RI04,Request info,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,unreadable,digital,digital,yes
+RI05,Request info,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,pdf,digital,digital,no
+RI06,Request info,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,scanned,yes
+DC01,Decline,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,no
+DC02,Decline,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,yes
+DC03,Decline,5,accounts.pdf | application_form.json | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,pdf,digital,scanned,no
+DC04,Decline,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,scanned,digital,digital,yes
+DC05,Decline,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,scanned,digital,no
+DC06,Decline,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,yes
+DC07,Decline,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,pdf,digital,digital,no
+DC08,Decline,5,accounts.pdf | application_form.pdf | bank_statements.csv | companies_house_record.pdf | credit_report.pdf,csv,digital,digital,yes
+DC09,Decline,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,scanned,digital,digital,no
+DC10,Decline,4,accounts.pdf | application_form.pdf | companies_house_record.pdf | credit_report.pdf,missing,digital,digital,yes
+DC11,Decline,5,accounts.pdf | application_form.pdf | bank_statements.pdf | companies_house_record.pdf | credit_report.pdf,pdf,scanned,digital,no

@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-09",
+  "application_date": "2026-11-30",
+  "channel": "direct",
+  "broker_firm": null,
+  "company_name": "Bloom & Gather Studio Ltd",
+  "company_number": "TS455433",
+  "amount_requested_gbp": 20000,
+  "purpose": "Pay wholesale flower suppliers for wedding season bookings",
+  "contact": {
+    "name": "Daniel Lloyd",
+    "role": "Director",
+    "email": "daniel.lloyd@example.com"
+  },
+  "documents_provided": [
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json",
+    "management_accounts.pdf"
+  ]
+}

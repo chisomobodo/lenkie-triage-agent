@@ -1,0 +1,26 @@
+{
+ "pack_id": "SR06",
+ "company_name": "Verity Cross Marketing Ltd",
+ "company_number": "SY100017",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Tomasz Wren",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Hilary Stanmore",
+   "appointed": "2026-04-04"
+  },
+  {
+   "name": "Kofi Danvers",
+   "appointed": "2026-03-02"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

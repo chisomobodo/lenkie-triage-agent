@@ -1,0 +1,33 @@
+{
+ "pack_id": "DC09",
+ "report_date": "2026-11-16",
+ "company_name": "Marsh End Catering Ltd",
+ "company_number": "SY100033",
+ "company_score": 83,
+ "director_scores": {
+  "Colm Aldridge": 78,
+  "Sunita Pryce": 83,
+  "Wesley Thorne": 81
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Colm Aldridge",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Sunita Pryce",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Wesley Thorne",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

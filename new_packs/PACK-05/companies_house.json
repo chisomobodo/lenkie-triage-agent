@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS439595",
+  "company_name": "The Copper Still Bar Group Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2020-10-05",
+  "sic_codes": [
+    "56302"
+  ],
+  "sic_descriptions": [
+    "Public houses and bars"
+  ],
+  "registered_office_address": {
+    "address_line_1": "115 Park Road",
+    "locality": "Leicester",
+    "postal_code": "LE1 8BQ"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-06-30",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Priya Nowak",
+      "role": "director",
+      "appointed_on": "2020-10-05",
+      "date_of_birth": {
+        "month": 2,
+        "year": 1979
+      }
+    },
+    {
+      "name": "Megan Khan",
+      "role": "director",
+      "appointed_on": "2020-10-05",
+      "date_of_birth": {
+        "month": 6,
+        "year": 1969
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

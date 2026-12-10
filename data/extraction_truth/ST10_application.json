@@ -1,0 +1,16 @@
+{
+ "pack_id": "ST10",
+ "application_date": "2026-11-16",
+ "company_name": "Tillman Gardens Ltd",
+ "company_number": "SY100010",
+ "amount_requested": 40000,
+ "purpose": "Bridge customer payment terms",
+ "business_description": "Landscape gardening and grounds maintenance",
+ "submitted_by": "Calloway Business Funding (broker)",
+ "contact_name": "Robin Penrose",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

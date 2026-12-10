@@ -1,0 +1,14 @@
+{
+  "_note": "Known UK business-finance lenders, used ONLY to standardise names and to flag unfamiliar lenders for a human. It is not Lenkie policy, not exhaustive, and the model may count a lender that is not listed (it is then flagged 'unlisted'). Compiled 16 Nov 2026 from public UK lender comparison pages (finder.com/uk, smallbusinessprices.co.uk, businessfinancing.co.uk, capitalise.com, beauhurst.com). Review before relying on it.",
+  "lenders": [
+    "Funding Circle", "iwoca", "Fleximize", "Liberis", "Capify", "ThinCats", "Esme Loans", "Allica Bank",
+    "MarketFinance", "Nucleus Commercial Finance", "LendingCrowd", "Bibby Financial Services", "Close Brothers",
+    "Aldermore", "Aspire Business Loans", "ClearFunder", "Cubefunder", "Catalyst Finance", "Growth Street",
+    "Uncapped", "Merchant Money", "Hitachi Capital", "Hope Capital", "Huddle Capital", "Folk2Folk", "Ferratum",
+    "Fair Finance", "OakNorth", "Revving", "Just Cashflow", "Calverton Finance", "Pulse Finance", "Advantedge",
+    "Bizcap", "ABC Finance"
+  ],
+  "ambiguous_product": {
+    "Capital on Tap": "Also issues business credit cards. The approved lender definition excludes credit-card repayments, so a Capital on Tap payment is only counted when the wording shows a loan; otherwise it is flagged for a human."
+  }
+}

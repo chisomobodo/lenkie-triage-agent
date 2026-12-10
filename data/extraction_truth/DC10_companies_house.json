@@ -1,0 +1,26 @@
+{
+ "pack_id": "DC10",
+ "company_name": "Pendle Row Interiors Ltd",
+ "company_number": "SY100034",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Bea Lindqvist",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Rafi Calloway",
+   "appointed": "2024-09-17"
+  },
+  {
+   "name": "Nora Ashdown",
+   "appointed": "2024-06-14"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

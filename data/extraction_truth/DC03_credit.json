@@ -1,0 +1,33 @@
+{
+ "pack_id": "DC03",
+ "report_date": "2026-11-16",
+ "company_name": "Plover Street Florists Ltd",
+ "company_number": "SY100027",
+ "company_score": 63,
+ "director_scores": {
+  "Colm Aldridge": 80,
+  "Sunita Pryce": 88,
+  "Wesley Thorne": 70
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Colm Aldridge",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Sunita Pryce",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Wesley Thorne",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

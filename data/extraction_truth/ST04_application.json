@@ -1,0 +1,16 @@
+{
+ "pack_id": "ST04",
+ "application_date": "2026-11-16",
+ "company_name": "Quillon Retail Ltd",
+ "company_number": "SY100004",
+ "amount_requested": 30000,
+ "purpose": "Cover stock purchases ahead of a busy season",
+ "business_description": "Retail shop selling homewares",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Alex Marsh",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

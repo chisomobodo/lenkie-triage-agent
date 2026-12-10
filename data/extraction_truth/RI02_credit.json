@@ -1,0 +1,33 @@
+{
+ "pack_id": "RI02",
+ "report_date": "2026-11-16",
+ "company_name": "Elmstead Dental Supplies Ltd",
+ "company_number": "SY100020",
+ "company_score": 82,
+ "director_scores": {
+  "Priya Venn": 73,
+  "Dominic Hart": 84,
+  "Alma Rushworth": 81
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Priya Venn",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Dominic Hart",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Alma Rushworth",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

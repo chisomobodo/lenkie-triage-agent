@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-17",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Keystone Finance Partners",
+  "company_name": "Brightline Electrical Ltd",
+  "company_number": "TS526704",
+  "amount_requested_gbp": 30000,
+  "purpose": "Cable and switchgear for a school refurbishment",
+  "contact": {
+    "name": "Hannah Lloyd",
+    "role": "Director",
+    "email": "hannah.lloyd@example.com"
+  },
+  "documents_provided": [
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json",
+    "management_accounts.pdf"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+ "pack_id": "ST11",
+ "report_date": "2026-11-16",
+ "company_name": "Calder Mews Accountants Ltd",
+ "company_number": "SY100011",
+ "company_score": 83,
+ "director_scores": {
+  "Tomasz Wren": 61,
+  "Hilary Stanmore": 63,
+  "Kofi Danvers": 58
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Tomasz Wren",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Hilary Stanmore",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Kofi Danvers",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS502947",
+  "company_name": "Oakfield Pet Care Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2021-01-18",
+  "sic_codes": [
+    "96090"
+  ],
+  "sic_descriptions": [
+    "Other personal service activities n.e.c."
+  ],
+  "registered_office_address": {
+    "address_line_1": "43 Park Road",
+    "locality": "Nottingham",
+    "postal_code": "NG1 1DS"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-01-31",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Chen Nowak",
+      "role": "director",
+      "appointed_on": "2021-01-18",
+      "date_of_birth": {
+        "month": 2,
+        "year": 1970
+      }
+    },
+    {
+      "name": "Imran Romano",
+      "role": "director",
+      "appointed_on": "2021-01-18",
+      "date_of_birth": {
+        "month": 4,
+        "year": 1989
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

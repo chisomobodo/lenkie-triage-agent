@@ -1,0 +1,54 @@
+{
+ "pack_id": "RI06",
+ "accounts_type": "abridged",
+ "source_quality": "scanned",
+ "period_start": "2025-04-01",
+ "period_end": "2026-03-31",
+ "turnover_current": null,
+ "turnover_prior": null,
+ "profit_before_tax_current": null,
+ "total_borrowings": 57000,
+ "borrowings_total_note_present": true,
+ "borrowings_lines": {
+  "within_one_year": 22800,
+  "after_one_year": 34200
+ },
+ "pages": {
+  "profit_and_loss": null,
+  "balance_sheet": 2
+ },
+ "current_year": {
+  "fixed_assets": 53277,
+  "stock": 14812,
+  "debtors": 36797,
+  "cash": 10712,
+  "trade_creditors": 18597,
+  "taxation": 3750,
+  "loans_within_1yr": 22800,
+  "loans_after_1yr": 34200,
+  "current_assets": 62321,
+  "creditors_within_1yr": 45147,
+  "net_current": 17174,
+  "net_assets": 36251,
+  "share_capital": 100,
+  "retained": 36151,
+  "total_borrowings": 57000
+ },
+ "prior_year": {
+  "fixed_assets": 58407,
+  "stock": 17908,
+  "debtors": 27832,
+  "cash": 15629,
+  "trade_creditors": 22086,
+  "taxation": 3750,
+  "loans_within_1yr": 25080,
+  "loans_after_1yr": 37620,
+  "current_assets": 61369,
+  "creditors_within_1yr": 50916,
+  "net_current": 10453,
+  "net_assets": 31240,
+  "share_capital": 100,
+  "retained": 31140,
+  "total_borrowings": 62700
+ }
+}

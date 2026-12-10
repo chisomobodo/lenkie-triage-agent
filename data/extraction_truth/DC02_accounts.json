@@ -1,0 +1,45 @@
+{
+ "pack_id": "DC02",
+ "accounts_type": "management",
+ "source_quality": "digital",
+ "period_start": "2026-03-16",
+ "period_end": "2026-09-30",
+ "turnover_current": 160000,
+ "turnover_prior": null,
+ "profit_before_tax_current": 9000,
+ "total_borrowings": 4000,
+ "borrowings_total_note_present": true,
+ "borrowings_lines": {
+  "within_one_year": 1600,
+  "after_one_year": 2400
+ },
+ "pages": {
+  "profit_and_loss": 2,
+  "balance_sheet": 3
+ },
+ "current_year": {
+  "turnover": 160000,
+  "cost_of_sales": 99200,
+  "gross_profit": 60800,
+  "interest_payable": 280,
+  "operating_profit": 9280,
+  "admin_expenses": 51520,
+  "profit_before_tax": 9000,
+  "fixed_assets": 33130,
+  "stock": 11575,
+  "debtors": 17783,
+  "cash": 6256,
+  "trade_creditors": 11347,
+  "taxation": 2400,
+  "loans_within_1yr": 1600,
+  "loans_after_1yr": 2400,
+  "current_assets": 35614,
+  "creditors_within_1yr": 15347,
+  "net_current": 20267,
+  "net_assets": 50997,
+  "share_capital": 100,
+  "retained": 50897,
+  "total_borrowings": 4000
+ },
+ "prior_year": null
+}

@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-04",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Brookline Commercial Brokers",
+  "company_name": "Meridian Tech Resale Ltd",
+  "company_number": "TS510866",
+  "amount_requested_gbp": 50000,
+  "purpose": "Buy refurbished laptop stock",
+  "contact": {
+    "name": "Laura Sharma",
+    "role": "Director",
+    "email": "laura.sharma@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.pdf",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

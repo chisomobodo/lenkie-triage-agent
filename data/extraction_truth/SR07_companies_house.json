@@ -1,0 +1,26 @@
+{
+ "pack_id": "SR07",
+ "company_name": "Halden Moor Plumbing Ltd",
+ "company_number": "SY100018",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Joss Penhallow",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Mira Lockhart",
+   "appointed": "2023-04-21"
+  },
+  {
+   "name": "Ellis Verity",
+   "appointed": "2022-12-13"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "pack_id": "ST11",
+ "application_date": "2026-11-16",
+ "company_name": "Calder Mews Accountants Ltd",
+ "company_number": "SY100011",
+ "amount_requested": 30000,
+ "purpose": "Bridge customer payment terms",
+ "business_description": "Accountancy and tax services; many clients are cryptocurrency traders",
+ "submitted_by": "Calloway Business Funding (broker)",
+ "contact_name": "Jo Alder",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

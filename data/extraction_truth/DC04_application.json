@@ -1,0 +1,16 @@
+{
+ "pack_id": "DC04",
+ "application_date": "2026-11-16",
+ "company_name": "Blythe Wharf Motors Ltd",
+ "company_number": "SY100028",
+ "amount_requested": 50000,
+ "purpose": "Cover stock purchases ahead of a busy season",
+ "business_description": "Used car sales and servicing",
+ "submitted_by": "Direct application via Lenkie website",
+ "contact_name": "Kai Holt",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "pack_id": "ST04",
+ "report_date": "2026-11-16",
+ "company_name": "Quillon Retail Ltd",
+ "company_number": "SY100004",
+ "company_score": 71,
+ "director_scores": {
+  "Bea Lindqvist": 57,
+  "Rafi Calloway": 84,
+  "Nora Ashdown": 53
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Bea Lindqvist",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Rafi Calloway",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Nora Ashdown",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

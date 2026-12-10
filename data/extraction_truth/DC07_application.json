@@ -1,0 +1,16 @@
+{
+ "pack_id": "DC07",
+ "application_date": "2026-11-16",
+ "company_name": "Sedgemoor Textiles Ltd",
+ "company_number": "SY100031",
+ "amount_requested": 35000,
+ "purpose": "General working capital for supplier payments",
+ "business_description": "Textile wholesale",
+ "submitted_by": "Calloway Business Funding (broker)",
+ "contact_name": "Alex Alder",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "pack_id": "ST08",
+ "company_name": "Dunmore Fabrication Ltd",
+ "company_number": "SY100008",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Priya Venn",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Dominic Hart",
+   "appointed": "2026-07-22"
+  },
+  {
+   "name": "Alma Rushworth",
+   "appointed": "2022-04-25"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

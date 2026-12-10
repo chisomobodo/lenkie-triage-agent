@@ -1,0 +1,16 @@
+{
+ "pack_id": "SR07",
+ "application_date": "2026-11-16",
+ "company_name": "Halden Moor Plumbing Ltd",
+ "company_number": "SY100018",
+ "amount_requested": 50000,
+ "purpose": "Cover stock purchases ahead of a busy season",
+ "business_description": "Plumbing and heating installation",
+ "submitted_by": "Direct application via Lenkie website",
+ "contact_name": "Alex Alder",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

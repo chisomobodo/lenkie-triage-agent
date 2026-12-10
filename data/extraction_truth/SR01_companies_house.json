@@ -1,0 +1,26 @@
+{
+ "pack_id": "SR01",
+ "company_name": "Oakhaven Foods Ltd",
+ "company_number": "SY100012",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Joss Penhallow",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Mira Lockhart",
+   "appointed": "2022-10-21"
+  },
+  {
+   "name": "Ellis Verity",
+   "appointed": "2024-09-04"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

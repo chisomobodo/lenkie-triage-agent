@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-16",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Keystone Finance Partners",
+  "company_name": "Penmar Precision Engineering Ltd",
+  "company_number": "TS447514",
+  "amount_requested_gbp": 120000,
+  "purpose": "Buy steel stock for an aerospace order",
+  "contact": {
+    "name": "Priya Clarke",
+    "role": "Director",
+    "email": "priya.clarke@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

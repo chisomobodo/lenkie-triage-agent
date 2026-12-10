@@ -1,0 +1,16 @@
+{
+ "pack_id": "SR02",
+ "application_date": "2026-11-16",
+ "company_name": "Stonebridge Wholesale Ltd",
+ "company_number": "SY100013",
+ "amount_requested": 150000,
+ "purpose": "General working capital for supplier payments",
+ "business_description": "Wholesale of building materials",
+ "submitted_by": "Calloway Business Funding (broker)",
+ "contact_name": "Jo Marsh",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.json",
+ "pages": {
+  "all_fields": 1
+ }
+}

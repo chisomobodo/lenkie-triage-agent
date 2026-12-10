@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-06",
+  "application_date": "2026-11-30",
+  "channel": "broker",
+  "broker_firm": "Brookline Commercial Brokers",
+  "company_name": "Greyfield Home Furnishings Ltd",
+  "company_number": "TS534623",
+  "amount_requested_gbp": 45000,
+  "purpose": "Pay furniture importers before the January sale",
+  "contact": {
+    "name": "Kwame Patel",
+    "role": "Director",
+    "email": "kwame.patel@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

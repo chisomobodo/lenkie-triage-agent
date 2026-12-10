@@ -1,0 +1,41 @@
+{
+ "pack_id": "SR04",
+ "months": 6,
+ "month_end_balances": {
+  "2026-05-31": 35860.0,
+  "2026-06-30": 33840.0,
+  "2026-07-31": 33097.0,
+  "2026-08-31": 37600.0,
+  "2026-09-30": 27000.0,
+  "2026-10-31": 40500.0
+ },
+ "monthly_inflows": {
+  "2026-05-31": 71848.88,
+  "2026-06-30": 73991.59,
+  "2026-07-31": 72092.06,
+  "2026-08-31": 70212.47,
+  "2026-09-30": 73567.61,
+  "2026-10-31": 79287.39
+ },
+ "annualised_inflows": 882000.0,
+ "bounced_payments_in_last_90_days": 0,
+ "distinct_lenders": [
+  "Alder Merchant Funding",
+  "Brightfin Capital",
+  "Kestrel Finance",
+  "Northway Business Loans"
+ ],
+ "hmrc_evidence": [
+  "HMRC PENALTY AND INTEREST"
+ ],
+ "last_transaction_date": "2026-10-31",
+ "closing_balance_pages": {
+  "2026-05-31": 1,
+  "2026-06-30": 2,
+  "2026-07-31": 3,
+  "2026-08-31": 4,
+  "2026-09-30": 5,
+  "2026-10-31": 6
+ },
+ "source_file": "bank_statements.pdf"
+}

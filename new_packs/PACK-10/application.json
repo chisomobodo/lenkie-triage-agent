@@ -1,0 +1,23 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "application_id": "PACK-10",
+  "application_date": "2026-11-30",
+  "channel": "direct",
+  "broker_firm": null,
+  "company_name": "Little Fern Cafe Ltd",
+  "company_number": "TS518785",
+  "amount_requested_gbp": 15000,
+  "purpose": "Replace the coffee machine and stock up",
+  "contact": {
+    "name": "Daniel Clarke",
+    "role": "Director",
+    "email": "daniel.clarke@example.com"
+  },
+  "documents_provided": [
+    "accounts.pdf",
+    "application.json",
+    "bank_statement.csv",
+    "companies_house.json",
+    "credit_report.json"
+  ]
+}

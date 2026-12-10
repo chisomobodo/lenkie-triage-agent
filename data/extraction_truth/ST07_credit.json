@@ -1,0 +1,33 @@
+{
+ "pack_id": "ST07",
+ "report_date": "2026-11-16",
+ "company_name": "Pellam Joinery Ltd",
+ "company_number": "SY100007",
+ "company_score": 58,
+ "director_scores": {
+  "Imran Okafor-Bell": 64,
+  "Tessa Marlowe": 81,
+  "Gareth Quill": 83
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Imran Okafor-Bell",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Tessa Marlowe",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Gareth Quill",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

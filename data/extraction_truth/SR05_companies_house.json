@@ -1,0 +1,26 @@
+{
+ "pack_id": "SR05",
+ "company_name": "Garrow Point Services Ltd",
+ "company_number": "SY100016",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Bea Lindqvist",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Rafi Calloway",
+   "appointed": "2022-03-07"
+  },
+  {
+   "name": "Nora Ashdown",
+   "appointed": "2025-02-19"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

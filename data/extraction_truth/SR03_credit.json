@@ -1,0 +1,33 @@
+{
+ "pack_id": "SR03",
+ "report_date": "2026-11-16",
+ "company_name": "Lyndale Hospitality Ltd",
+ "company_number": "SY100014",
+ "company_score": 79,
+ "director_scores": {
+  "Priya Venn": 62,
+  "Dominic Hart": 62,
+  "Alma Rushworth": 81
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Priya Venn",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Dominic Hart",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Alma Rushworth",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

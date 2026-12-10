@@ -1,0 +1,33 @@
+{
+ "pack_id": "DC01",
+ "report_date": "2026-11-16",
+ "company_name": "Corrib Quay Trading Ltd",
+ "company_number": "SY100025",
+ "company_score": 71,
+ "director_scores": {
+  "Imran Okafor-Bell": 73,
+  "Tessa Marlowe": 68,
+  "Gareth Quill": 55
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Imran Okafor-Bell",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Tessa Marlowe",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Gareth Quill",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

@@ -1,0 +1,16 @@
+{
+ "pack_id": "DC02",
+ "application_date": "2026-11-16",
+ "company_name": "Fernlea Start-Up Ltd",
+ "company_number": "SY100026",
+ "amount_requested": 25000,
+ "purpose": "Fund equipment servicing and parts",
+ "business_description": "Mobile coffee vans",
+ "submitted_by": "Calloway Business Funding (broker)",
+ "contact_name": "Robin Marsh",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

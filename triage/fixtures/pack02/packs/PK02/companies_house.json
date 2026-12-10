@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS423757",
+  "company_name": "Ridgeway Groundworks Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2023-08-21",
+  "sic_codes": [
+    "43120"
+  ],
+  "sic_descriptions": [
+    "Site preparation"
+  ],
+  "registered_office_address": {
+    "address_line_1": "138 Church Street",
+    "locality": "Cardiff",
+    "postal_code": "CF10 2FS"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-05-31",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Kwame Doyle",
+      "role": "director",
+      "appointed_on": "2023-08-21",
+      "date_of_birth": {
+        "month": 5,
+        "year": 1987
+      }
+    },
+    {
+      "name": "Kwame Rossi",
+      "role": "director",
+      "appointed_on": "2023-08-21",
+      "date_of_birth": {
+        "month": 2,
+        "year": 1963
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

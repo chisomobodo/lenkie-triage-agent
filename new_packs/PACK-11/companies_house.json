@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS431676",
+  "company_name": "Calder Freight Services Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2017-01-09",
+  "sic_codes": [
+    "49410"
+  ],
+  "sic_descriptions": [
+    "Freight transport by road"
+  ],
+  "registered_office_address": {
+    "address_line_1": "63 Mill Lane",
+    "locality": "Sheffield",
+    "postal_code": "S1 9HW"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-03-31",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Amara Hassan",
+      "role": "director",
+      "appointed_on": "2017-01-09",
+      "date_of_birth": {
+        "month": 5,
+        "year": 1989
+      }
+    },
+    {
+      "name": "Laura Hughes",
+      "role": "director",
+      "appointed_on": "2017-01-09",
+      "date_of_birth": {
+        "month": 9,
+        "year": 1989
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

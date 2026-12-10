@@ -1,0 +1,50 @@
+{
+ "pack_id": "ST08",
+ "report_date": "2026-11-16",
+ "company_name": "Dunmore Fabrication Ltd",
+ "company_number": "SY100008",
+ "company_score": 75,
+ "director_scores": {
+  "Priya Venn": 84,
+  "Dominic Hart": 81,
+  "Alma Rushworth": 58
+ },
+ "ccjs": [
+  {
+   "amount": 2500,
+   "status": "unsatisfied",
+   "judgment_date": "2026-06-16",
+   "registered_date": "2026-06-24",
+   "against": "Dunmore Fabrication Ltd",
+   "against_type": "company"
+  },
+  {
+   "amount": 2500,
+   "status": "unsatisfied",
+   "judgment_date": "2026-08-16",
+   "registered_date": "2026-08-31",
+   "against": "Dunmore Fabrication Ltd",
+   "against_type": "company"
+  }
+ ],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Priya Venn",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Dominic Hart",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Alma Rushworth",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "scanned"
+}

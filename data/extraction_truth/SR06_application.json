@@ -1,0 +1,16 @@
+{
+ "pack_id": "SR06",
+ "application_date": "2026-11-16",
+ "company_name": "Verity Cross Digital Ltd",
+ "company_number": "SY100017",
+ "amount_requested": 40000,
+ "purpose": "Pay subcontractors and suppliers",
+ "business_description": "Marketing and design agency",
+ "submitted_by": "Direct application via Lenkie website",
+ "contact_name": "Jo Marsh",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

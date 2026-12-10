@@ -1,0 +1,26 @@
+{
+ "pack_id": "SR02",
+ "company_name": "Stonebridge Wholesale Ltd",
+ "company_number": "SY100013",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Imran Okafor-Bell",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Tessa Marlowe",
+   "appointed": "2022-09-24"
+  },
+  {
+   "name": "Gareth Quill",
+   "appointed": "2022-08-29"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

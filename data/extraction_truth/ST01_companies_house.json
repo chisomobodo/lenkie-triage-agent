@@ -1,0 +1,26 @@
+{
+ "pack_id": "ST01",
+ "company_name": "Harbour Lane Kitchens Ltd",
+ "company_number": "SY100001",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Imran Okafor-Bell",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Tessa Marlowe",
+   "appointed": "2023-10-12"
+  },
+  {
+   "name": "Gareth Quill",
+   "appointed": "2024-05-08"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

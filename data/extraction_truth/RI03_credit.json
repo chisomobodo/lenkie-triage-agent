@@ -1,0 +1,33 @@
+{
+ "pack_id": "RI03",
+ "report_date": "2026-11-16",
+ "company_name": "Priory Gate Events Ltd",
+ "company_number": "SY100021",
+ "company_score": 67,
+ "director_scores": {
+  "Colm Aldridge": 61,
+  "Sunita Pryce": 76,
+  "Wesley Thorne": 57
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Colm Aldridge",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Sunita Pryce",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Wesley Thorne",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

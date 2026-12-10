@@ -1,0 +1,26 @@
+{
+ "pack_id": "DC07",
+ "company_name": "Sedgemoor Textiles Ltd",
+ "company_number": "SY100031",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active - winding-up petition filed",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Imran Okafor-Bell",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Tessa Marlowe",
+   "appointed": "2022-07-12"
+  },
+  {
+   "name": "Gareth Quill",
+   "appointed": "2026-07-14"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

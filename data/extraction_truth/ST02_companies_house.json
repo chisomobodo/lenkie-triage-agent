@@ -1,0 +1,26 @@
+{
+ "pack_id": "ST02",
+ "company_name": "Brindle Ridge Construction Ltd",
+ "company_number": "SY100002",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Priya Venn",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Dominic Hart",
+   "appointed": "2025-11-11"
+  },
+  {
+   "name": "Alma Rushworth",
+   "appointed": "2024-08-30"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

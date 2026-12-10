@@ -1,0 +1,26 @@
+{
+ "pack_id": "DC05",
+ "company_name": "Cinder Hill Bakery Ltd",
+ "company_number": "SY100029",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Tomasz Wren",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Hilary Stanmore",
+   "appointed": "2025-05-14"
+  },
+  {
+   "name": "Kofi Danvers",
+   "appointed": "2023-10-24"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

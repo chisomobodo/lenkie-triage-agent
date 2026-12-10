@@ -1,0 +1,16 @@
+{
+ "pack_id": "ST09",
+ "application_date": "2026-11-16",
+ "company_name": "Rowan Bridge Logistics Ltd",
+ "company_number": "SY100009",
+ "amount_requested": 55000,
+ "purpose": "General working capital for supplier payments",
+ "business_description": "Local courier and light haulage",
+ "submitted_by": "Direct application via Lenkie website",
+ "contact_name": "Sam Alder",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

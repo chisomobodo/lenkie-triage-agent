@@ -1,0 +1,26 @@
+{
+ "pack_id": "DC04",
+ "company_name": "Blythe Wharf Motors Ltd",
+ "company_number": "SY100028",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Bea Lindqvist",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Rafi Calloway",
+   "appointed": "2022-12-23"
+  },
+  {
+   "name": "Nora Ashdown",
+   "appointed": "2025-07-25"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "pack_id": "SR01",
+ "application_date": "2026-11-16",
+ "company_name": "Oakhaven Foods Ltd",
+ "company_number": "SY100012",
+ "amount_requested": 100001,
+ "purpose": "Bridge customer payment terms",
+ "business_description": "Food manufacturing and distribution",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Alex Marsh",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

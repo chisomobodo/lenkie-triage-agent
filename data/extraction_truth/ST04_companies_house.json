@@ -1,0 +1,26 @@
+{
+ "pack_id": "ST04",
+ "company_name": "Quillon Retail Ltd",
+ "company_number": "SY100004",
+ "legal_form": "Private limited company",
+ "registered_in": "United Kingdom",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Bea Lindqvist",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Rafi Calloway",
+   "appointed": "2025-08-02"
+  },
+  {
+   "name": "Nora Ashdown",
+   "appointed": "2026-06-02"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

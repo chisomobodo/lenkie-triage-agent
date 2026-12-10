@@ -1,0 +1,36 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "provider": "Synthetic Credit Bureau (fictional)",
+  "report_date": "2026-11-28",
+  "company": {
+    "name": "Westmoor Roofing Ltd",
+    "company_number": "TS463352",
+    "score": 28,
+    "score_scale": "0-100",
+    "ccjs": [
+      {
+        "date": "2026-07-18",
+        "amount": 12400,
+        "status": "unsatisfied"
+      }
+    ],
+    "defaults_last_36_months": 0,
+    "hmrc_arrears": false
+  },
+  "directors": [
+    {
+      "name": "Hannah Price",
+      "personal_score": 873,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    },
+    {
+      "name": "Rachel Ali",
+      "personal_score": 660,
+      "ccjs": [],
+      "bankruptcy": null,
+      "disqualified": false
+    }
+  ]
+}

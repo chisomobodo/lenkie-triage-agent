@@ -1,0 +1,23 @@
+{
+ "pack_id": "RI03",
+ "months": 2,
+ "month_end_balances": {
+  "2026-09-30": 10400.0,
+  "2026-10-31": 12100.0
+ },
+ "monthly_inflows": {
+  "2026-09-30": 52013.29,
+  "2026-10-31": 48986.71
+ },
+ "annualised_inflows": 606000.0,
+ "bounced_payments_in_last_90_days": 0,
+ "distinct_lenders": [],
+ "hmrc_evidence": [],
+ "last_transaction_date": "2026-10-31",
+ "closing_balance_pages": {
+  "2026-09-30": 1,
+  "2026-10-31": 2
+ },
+ "scan_quality": "scan",
+ "source_file": "bank_statements.pdf"
+}

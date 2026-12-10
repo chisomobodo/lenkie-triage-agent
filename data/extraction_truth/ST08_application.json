@@ -1,0 +1,16 @@
+{
+ "pack_id": "ST08",
+ "application_date": "2026-11-16",
+ "company_name": "Dunmore Fabrication Ltd",
+ "company_number": "SY100008",
+ "amount_requested": 45000,
+ "purpose": "General working capital for supplier payments",
+ "business_description": "Metal fabrication and welding services",
+ "submitted_by": "Direct application via Lenkie website",
+ "contact_name": "Alex Holt",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

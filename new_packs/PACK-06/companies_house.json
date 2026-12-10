@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS534623",
+  "company_name": "Greyfield Home Furnishings Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2018-09-03",
+  "sic_codes": [
+    "47591"
+  ],
+  "sic_descriptions": [
+    "Retail sale of furniture and lighting"
+  ],
+  "registered_office_address": {
+    "address_line_1": "147 Park Road",
+    "locality": "London",
+    "postal_code": "E1 5GQ"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-03-31",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Kwame Patel",
+      "role": "director",
+      "appointed_on": "2018-09-03",
+      "date_of_birth": {
+        "month": 7,
+        "year": 1982
+      }
+    },
+    {
+      "name": "Tom Price",
+      "role": "director",
+      "appointed_on": "2018-09-03",
+      "date_of_birth": {
+        "month": 8,
+        "year": 1962
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

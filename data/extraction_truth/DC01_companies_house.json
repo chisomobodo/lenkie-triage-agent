@@ -1,0 +1,26 @@
+{
+ "pack_id": "DC01",
+ "company_name": "Corrib Quay Trading Ltd",
+ "company_number": "SY100025",
+ "legal_form": "Private company limited by shares (Ireland)",
+ "registered_in": "Ireland",
+ "company_status": "Active",
+ "incorporation_date": "2021-11-16",
+ "directors": [
+  {
+   "name": "Imran Okafor-Bell",
+   "appointed": "2021-11-16"
+  },
+  {
+   "name": "Tessa Marlowe",
+   "appointed": "2022-06-18"
+  },
+  {
+   "name": "Gareth Quill",
+   "appointed": "2026-06-11"
+  }
+ ],
+ "pages": {
+  "all_fields": 1
+ }
+}

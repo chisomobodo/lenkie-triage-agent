@@ -1,0 +1,16 @@
+{
+ "pack_id": "RI02",
+ "application_date": "2026-11-16",
+ "company_name": "Elmstead Dental Supplies Ltd",
+ "company_number": "SY100020",
+ "amount_requested": 55000,
+ "purpose": "General working capital for supplier payments",
+ "business_description": "Supplier of dental consumables",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Kai Penrose",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

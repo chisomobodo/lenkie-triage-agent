@@ -1,0 +1,45 @@
+{
+ "pack_id": "RI05",
+ "accounts_type": "full",
+ "source_quality": "digital",
+ "period_start": "2025-09-16",
+ "period_end": "2026-06-30",
+ "turnover_current": 180000,
+ "turnover_prior": null,
+ "profit_before_tax_current": 15000,
+ "total_borrowings": 8000,
+ "borrowings_total_note_present": false,
+ "borrowings_lines": {
+  "within_one_year": 3200,
+  "after_one_year": 4800
+ },
+ "pages": {
+  "profit_and_loss": 2,
+  "balance_sheet": 3
+ },
+ "current_year": {
+  "turnover": 180000,
+  "cost_of_sales": 111600,
+  "gross_profit": 68400,
+  "interest_payable": 560,
+  "operating_profit": 15560,
+  "admin_expenses": 52840,
+  "profit_before_tax": 15000,
+  "fixed_assets": 35183,
+  "stock": 16988,
+  "debtors": 23310,
+  "cash": 12076,
+  "trade_creditors": 13750,
+  "taxation": 2700,
+  "loans_within_1yr": 3200,
+  "loans_after_1yr": 4800,
+  "current_assets": 52374,
+  "creditors_within_1yr": 19650,
+  "net_current": 32724,
+  "net_assets": 63107,
+  "share_capital": 100,
+  "retained": 63007,
+  "total_borrowings": 8000
+ },
+ "prior_year": null
+}

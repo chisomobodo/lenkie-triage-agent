@@ -1,0 +1,16 @@
+{
+ "pack_id": "SR03",
+ "application_date": "2026-11-16",
+ "company_name": "Lyndale Hospitality Ltd",
+ "company_number": "SY100014",
+ "amount_requested": 60000,
+ "purpose": "General working capital for supplier payments",
+ "business_description": "Pub and function venue",
+ "submitted_by": "Direct application via Lenkie website",
+ "contact_name": "Alex Holt",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

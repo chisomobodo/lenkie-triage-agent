@@ -1,0 +1,33 @@
+{
+ "pack_id": "ST09",
+ "report_date": "2026-11-16",
+ "company_name": "Rowan Bridge Logistics Ltd",
+ "company_number": "SY100009",
+ "company_score": 60,
+ "director_scores": {
+  "Colm Aldridge": 81,
+  "Sunita Pryce": 64,
+  "Wesley Thorne": 84
+ },
+ "ccjs": [],
+ "defaults": "None recorded",
+ "director_checks": [
+  {
+   "director": "Colm Aldridge",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Sunita Pryce",
+   "bankruptcy_or_disqualification": "None recorded"
+  },
+  {
+   "director": "Wesley Thorne",
+   "bankruptcy_or_disqualification": "None recorded"
+  }
+ ],
+ "pages": {
+  "scores_and_defaults": 1,
+  "ccjs_and_director_checks": 2
+ },
+ "source_quality": "digital"
+}

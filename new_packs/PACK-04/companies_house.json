@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC TEST DATA - fictional company created for the Lenkie triage project. Not a real business.",
+  "company_number": "TS510866",
+  "company_name": "Meridian Tech Resale Ltd",
+  "company_status": "active",
+  "type": "ltd",
+  "jurisdiction": "england-wales",
+  "date_of_creation": "2020-02-26",
+  "sic_codes": [
+    "47410"
+  ],
+  "sic_descriptions": [
+    "Retail sale of computers, peripheral units and software"
+  ],
+  "registered_office_address": {
+    "address_line_1": "166 High Street",
+    "locality": "Bristol",
+    "postal_code": "BS1 5GL"
+  },
+  "accounts": {
+    "last_accounts": {
+      "made_up_to": "2026-02-28",
+      "type": "full"
+    }
+  },
+  "officers": [
+    {
+      "name": "Laura Sharma",
+      "role": "director",
+      "appointed_on": "2020-02-26",
+      "date_of_birth": {
+        "month": 2,
+        "year": 1974
+      }
+    },
+    {
+      "name": "Grace Sharma",
+      "role": "director",
+      "appointed_on": "2020-02-26",
+      "date_of_birth": {
+        "month": 10,
+        "year": 1988
+      }
+    }
+  ],
+  "insolvency_history": [],
+  "gazette_notices": []
+}

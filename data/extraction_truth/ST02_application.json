@@ -1,0 +1,16 @@
+{
+ "pack_id": "ST02",
+ "application_date": "2026-11-16",
+ "company_name": "Brindle Ridge Construction Ltd",
+ "company_number": "SY100002",
+ "amount_requested": 75000,
+ "purpose": "Pay subcontractors and suppliers",
+ "business_description": "Residential building and refurbishment contractor",
+ "submitted_by": "Ashdown Finance Partners (broker)",
+ "contact_name": "Jo Penrose",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}

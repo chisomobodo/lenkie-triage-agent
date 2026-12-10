@@ -1,0 +1,18 @@
+# Generated output: results, saved model answers and the audit log
+outputs/
+uploads/
+batch_out/
+
+# Secrets: the API key lives only in the ANTHROPIC_API_KEY environment variable, never in a file
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Archives
+*.zip

@@ -1,0 +1,16 @@
+{
+ "pack_id": "RI04",
+ "application_date": "2026-11-16",
+ "company_name": "Kestrel Fold Engineering Ltd",
+ "company_number": "SY100022",
+ "amount_requested": 65000,
+ "purpose": "Pay supplier invoices",
+ "business_description": "Precision engineering parts",
+ "submitted_by": "Direct application via Lenkie website",
+ "contact_name": "Jo Venn",
+ "contact_email": "finance@example.invalid",
+ "source_file": "application_form.pdf",
+ "pages": {
+  "all_fields": 1
+ }
+}
